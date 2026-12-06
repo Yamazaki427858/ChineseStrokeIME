@@ -4,667 +4,833 @@
   "emojis": [
     {
       "e": "😀",
-      "n": "grinning face"
+      "n": "grinning face",
+      "z": "大笑"
     },
     {
       "e": "😃",
-      "n": "grinning face with big eyes"
+      "n": "grinning face with big eyes",
+      "z": "大眼笑臉"
     },
     {
       "e": "😄",
-      "n": "grinning face with smiling eyes"
+      "n": "grinning face with smiling eyes",
+      "z": "笑瞇瞇臉"
     },
     {
       "e": "😁",
-      "n": "beaming face with smiling eyes"
+      "n": "beaming face with smiling eyes",
+      "z": "喜悅笑臉"
     },
     {
       "e": "😆",
-      "n": "grinning squinting face"
+      "n": "grinning squinting face",
+      "z": "瞇眼笑臉"
     },
     {
       "e": "😅",
-      "n": "grinning face with sweat"
+      "n": "grinning face with sweat",
+      "z": "流汗笑臉"
     },
     {
       "e": "🤣",
-      "n": "rolling on the floor laughing"
+      "n": "rolling on the floor laughing",
+      "z": "笑翻地"
     },
     {
       "e": "😂",
-      "n": "face with tears of joy"
+      "n": "face with tears of joy",
+      "z": "笑出淚的臉"
     },
     {
       "e": "🙂",
-      "n": "slightly smiling face"
+      "n": "slightly smiling face",
+      "z": "微笑臉"
     },
     {
       "e": "🙃",
-      "n": "upside-down face"
+      "n": "upside-down face",
+      "z": "倒過臉"
     },
     {
       "e": "🫠",
-      "n": "melting face"
+      "n": "melting face",
+      "z": "融化臉"
     },
     {
       "e": "😉",
-      "n": "winking face"
+      "n": "winking face",
+      "z": "眨眼臉"
     },
     {
       "e": "😊",
-      "n": "smiling face with smiling eyes"
+      "n": "smiling face with smiling eyes",
+      "z": "瞇眼笑臉"
     },
     {
       "e": "😇",
-      "n": "smiling face with halo"
+      "n": "smiling face with halo",
+      "z": "天使笑臉"
     },
     {
       "e": "🥰",
-      "n": "smiling face with hearts"
+      "n": "smiling face with hearts",
+      "z": "幸福笑臉"
     },
     {
       "e": "😍",
-      "n": "smiling face with heart-eyes"
+      "n": "smiling face with heart-eyes",
+      "z": "愛心眼笑臉"
     },
     {
       "e": "🤩",
-      "n": "star-struck"
+      "n": "star-struck",
+      "z": "明星臉"
     },
     {
       "e": "😘",
-      "n": "face blowing a kiss"
+      "n": "face blowing a kiss",
+      "z": "飛吻臉"
     },
     {
       "e": "😗",
-      "n": "kissing face"
+      "n": "kissing face",
+      "z": "吻臉"
     },
     {
       "e": "☺️",
-      "n": "smiling face"
+      "n": "smiling face",
+      "z": "微笑臉"
     },
     {
       "e": "😚",
-      "n": "kissing face with closed eyes"
+      "n": "kissing face with closed eyes",
+      "z": "閉眼吻臉"
     },
     {
       "e": "😙",
-      "n": "kissing face with smiling eyes"
+      "n": "kissing face with smiling eyes",
+      "z": "笑眼吻臉"
     },
     {
       "e": "🥲",
-      "n": "smiling face with tear"
+      "n": "smiling face with tear",
+      "z": "帶淚笑臉"
     },
     {
       "e": "😋",
-      "n": "face savoring food"
+      "n": "face savoring food",
+      "z": "美味臉"
     },
     {
       "e": "😛",
-      "n": "face with tongue"
+      "n": "face with tongue",
+      "z": "吐舌臉"
     },
     {
       "e": "😜",
-      "n": "winking face with tongue"
+      "n": "winking face with tongue",
+      "z": "眨眼吐舌臉"
     },
     {
       "e": "🤪",
-      "n": "zany face"
+      "n": "zany face",
+      "z": "搞怪臉"
     },
     {
       "e": "😝",
-      "n": "squinting face with tongue"
+      "n": "squinting face with tongue",
+      "z": "瞇眼吐舌臉"
     },
     {
       "e": "🤑",
-      "n": "money-mouth face"
+      "n": "money-mouth face",
+      "z": "摳錢臉"
     },
     {
       "e": "🤗",
-      "n": "smiling face with open hands"
+      "n": "smiling face with open hands",
+      "z": "歡呼笑臉"
     },
     {
       "e": "🤭",
-      "n": "face with hand over mouth"
+      "n": "face with hand over mouth",
+      "z": "掩口臉"
     },
     {
       "e": "🫢",
-      "n": "face with open eyes and hand over mouth"
+      "n": "face with open eyes and hand over mouth",
+      "z": "睜眼掩口臉"
     },
     {
       "e": "🫣",
-      "n": "face with peeking eye"
+      "n": "face with peeking eye",
+      "z": "偷看臉"
     },
     {
       "e": "🤫",
-      "n": "shushing face"
+      "n": "shushing face",
+      "z": "噓聲臉"
     },
     {
       "e": "🤔",
-      "n": "thinking face"
+      "n": "thinking face",
+      "z": "思考臉"
     },
     {
       "e": "🫡",
-      "n": "saluting face"
+      "n": "saluting face",
+      "z": "敬禮臉"
     },
     {
       "e": "🤐",
-      "n": "zipper-mouth face"
+      "n": "zipper-mouth face",
+      "z": "拉鍊嘴臉"
     },
     {
       "e": "🤨",
-      "n": "face with raised eyebrow"
+      "n": "face with raised eyebrow",
+      "z": "挑眉臉"
     },
     {
       "e": "😐",
-      "n": "neutral face"
+      "n": "neutral face",
+      "z": "無感臉"
     },
     {
       "e": "😑",
-      "n": "expressionless face"
+      "n": "expressionless face",
+      "z": "無表情臉"
     },
     {
       "e": "😶",
-      "n": "face without mouth"
+      "n": "face without mouth",
+      "z": "無嘴臉"
     },
     {
       "e": "🫥",
-      "n": "dotted line face"
+      "n": "dotted line face",
+      "z": "虛線臉"
     },
     {
       "e": "😶‍🌫️",
-      "n": "face in clouds"
+      "n": "face in clouds",
+      "z": "雲中臉"
     },
     {
       "e": "😏",
-      "n": "smirking face"
+      "n": "smirking face",
+      "z": "壞笑臉"
     },
     {
       "e": "😒",
-      "n": "unamused face"
+      "n": "unamused face",
+      "z": "不爽臉"
     },
     {
       "e": "🙄",
-      "n": "face with rolling eyes"
+      "n": "face with rolling eyes",
+      "z": "翻白眼臉"
     },
     {
       "e": "😬",
-      "n": "grimacing face"
+      "n": "grimacing face",
+      "z": "咧嘴臉"
     },
     {
       "e": "😮‍💨",
-      "n": "face exhaling"
+      "n": "face exhaling",
+      "z": "呼氣臉"
     },
     {
       "e": "🤥",
-      "n": "lying face"
+      "n": "lying face",
+      "z": "說謊臉"
     },
     {
       "e": "🫨",
-      "n": "shaking face"
+      "n": "shaking face",
+      "z": "發抖臉"
     },
     {
       "e": "😌",
-      "n": "relieved face"
+      "n": "relieved face",
+      "z": "放松臉"
     },
     {
       "e": "😔",
-      "n": "pensive face"
+      "n": "pensive face",
+      "z": "沉思臉"
     },
     {
       "e": "😪",
-      "n": "sleepy face"
+      "n": "sleepy face",
+      "z": "睡意臉"
     },
     {
       "e": "🤤",
-      "n": "drooling face"
+      "n": "drooling face",
+      "z": "流口水臉"
     },
     {
       "e": "😴",
-      "n": "sleeping face"
+      "n": "sleeping face",
+      "z": "睡眠臉"
     },
     {
       "e": "😷",
-      "n": "face with medical mask"
+      "n": "face with medical mask",
+      "z": "口罩臉"
     },
     {
       "e": "🤒",
-      "n": "face with thermometer"
+      "n": "face with thermometer",
+      "z": "體溫計臉"
     },
     {
       "e": "🤕",
-      "n": "face with head-bandage"
+      "n": "face with head-bandage",
+      "z": "包頭臉"
     },
     {
       "e": "🤢",
-      "n": "nauseated face"
+      "n": "nauseated face",
+      "z": "噁心臉"
     },
     {
       "e": "🤮",
-      "n": "face vomiting"
+      "n": "face vomiting",
+      "z": "吐臉"
     },
     {
       "e": "🤧",
-      "n": "sneezing face"
+      "n": "sneezing face",
+      "z": "噴嚏臉"
     },
     {
       "e": "🥵",
-      "n": "hot face"
+      "n": "hot face",
+      "z": "發燙臉"
     },
     {
       "e": "🥶",
-      "n": "cold face"
+      "n": "cold face",
+      "z": "冷臉"
     },
     {
       "e": "🥴",
-      "n": "woozy face"
+      "n": "woozy face",
+      "z": "暈頭臉"
     },
     {
       "e": "😵",
-      "n": "face with crossed-out eyes"
+      "n": "face with crossed-out eyes",
+      "z": "叉眼臉"
     },
     {
       "e": "😵‍💫",
-      "n": "face with spiral eyes"
+      "n": "face with spiral eyes",
+      "z": "螺旋眼臉"
     },
     {
       "e": "🤯",
-      "n": "exploding head"
+      "n": "exploding head",
+      "z": "爆頭臉"
     },
     {
       "e": "🤠",
-      "n": "cowboy hat face"
+      "n": "cowboy hat face",
+      "z": "牛仔帽臉"
     },
     {
       "e": "🥳",
-      "n": "partying face"
+      "n": "partying face",
+      "z": "派對臉"
     },
     {
       "e": "🥸",
-      "n": "disguised face"
+      "n": "disguised face",
+      "z": "偽裝臉"
     },
     {
       "e": "😎",
-      "n": "smiling face with sunglasses"
+      "n": "smiling face with sunglasses",
+      "z": "墨鏡笑臉"
     },
     {
       "e": "🤓",
-      "n": "nerd face"
+      "n": "nerd face",
+      "z": "書呆臉"
     },
     {
       "e": "🧐",
-      "n": "face with monocle"
+      "n": "face with monocle",
+      "z": "單片眼鏡臉"
     },
     {
       "e": "😕",
-      "n": "confused face"
+      "n": "confused face",
+      "z": "疑惑臉"
     },
     {
       "e": "🫤",
-      "n": "face with diagonal mouth"
+      "n": "face with diagonal mouth",
+      "z": "斜嘴臉"
     },
     {
       "e": "😟",
-      "n": "worried face"
+      "n": "worried face",
+      "z": "擔心臉"
     },
     {
       "e": "🙁",
-      "n": "slightly frowning face"
+      "n": "slightly frowning face",
+      "z": "微皺眉臉"
     },
     {
       "e": "☹️",
-      "n": "frowning face"
+      "n": "frowning face",
+      "z": "皺眉臉"
     },
     {
       "e": "😮",
-      "n": "face with open mouth"
+      "n": "face with open mouth",
+      "z": "張嘴臉"
     },
     {
       "e": "😯",
-      "n": "hushed face"
+      "n": "hushed face",
+      "z": "緘默臉"
     },
     {
       "e": "😲",
-      "n": "astonished face"
+      "n": "astonished face",
+      "z": "驚嘆臉"
     },
     {
       "e": "😳",
-      "n": "flushed face"
+      "n": "flushed face",
+      "z": "飛紅臉"
     },
     {
       "e": "🥺",
-      "n": "pleading face"
+      "n": "pleading face",
+      "z": "哀求臉"
     },
     {
       "e": "🥹",
-      "n": "face holding back tears"
+      "n": "face holding back tears",
+      "z": "容淚臉"
     },
     {
       "e": "😦",
-      "n": "frowning face with open mouth"
+      "n": "frowning face with open mouth",
+      "z": "張嘴皺眉臉"
     },
     {
       "e": "😧",
-      "n": "anguished face"
+      "n": "anguished face",
+      "z": "痛苦臉"
     },
     {
       "e": "😨",
-      "n": "fearful face"
+      "n": "fearful face",
+      "z": "害怕臉"
     },
     {
       "e": "😰",
-      "n": "anxious face with sweat"
+      "n": "anxious face with sweat",
+      "z": "焦慮汗臉"
     },
     {
       "e": "😥",
-      "n": "sad but relieved face"
+      "n": "sad but relieved face",
+      "z": "苦笑"
     },
     {
       "e": "😢",
-      "n": "crying face"
+      "n": "crying face",
+      "z": "哭臉"
     },
     {
       "e": "😭",
-      "n": "loudly crying face"
+      "n": "loudly crying face",
+      "z": "大哭臉"
     },
     {
       "e": "😱",
-      "n": "face screaming in fear"
+      "n": "face screaming in fear",
+      "z": "驚恐尖叫臉"
     },
     {
       "e": "😖",
-      "n": "confounded face"
+      "n": "confounded face",
+      "z": "困惑臉"
     },
     {
       "e": "😣",
-      "n": "persevering face"
+      "n": "persevering face",
+      "z": "忍耐臉"
     },
     {
       "e": "😞",
-      "n": "disappointed face"
+      "n": "disappointed face",
+      "z": "失望臉"
     },
     {
       "e": "😓",
-      "n": "downcast face with sweat"
+      "n": "downcast face with sweat",
+      "z": "垂頭汗臉"
     },
     {
       "e": "😩",
-      "n": "weary face"
+      "n": "weary face",
+      "z": "疲倦臉"
     },
     {
       "e": "😫",
-      "n": "tired face"
+      "n": "tired face",
+      "z": "疲倦臉"
     },
     {
       "e": "🥱",
-      "n": "yawning face"
+      "n": "yawning face",
+      "z": "打呵欠臉"
     },
     {
       "e": "😤",
-      "n": "face with steam from nose"
+      "n": "face with steam from nose",
+      "z": "鼻孔冒氣臉"
     },
     {
       "e": "😡",
-      "n": "enraged face"
+      "n": "enraged face",
+      "z": "狂怒臉"
     },
     {
       "e": "😠",
-      "n": "angry face"
+      "n": "angry face",
+      "z": "怒臉"
     },
     {
       "e": "🤬",
-      "n": "face with symbols on mouth"
+      "n": "face with symbols on mouth",
+      "z": "封口符號臉"
     },
     {
       "e": "😈",
-      "n": "smiling face with horns"
+      "n": "smiling face with horns",
+      "z": "小惡魔臉"
     },
     {
       "e": "👿",
-      "n": "angry face with horns"
+      "n": "angry face with horns",
+      "z": "帶角怒臉"
     },
     {
       "e": "💀",
-      "n": "skull"
+      "n": "skull",
+      "z": "骷髏頭"
     },
     {
       "e": "☠️",
-      "n": "skull and crossbones"
+      "n": "skull and crossbones",
+      "z": "骷髏交叉骨"
     },
     {
       "e": "💩",
-      "n": "pile of poo"
+      "n": "pile of poo",
+      "z": "大便便"
     },
     {
       "e": "🤡",
-      "n": "clown face"
+      "n": "clown face",
+      "z": "小丑臉"
     },
     {
       "e": "👹",
-      "n": "ogre"
+      "n": "ogre",
+      "z": "食人魔"
     },
     {
       "e": "👺",
-      "n": "goblin"
+      "n": "goblin",
+      "z": "小妖"
     },
     {
       "e": "👻",
-      "n": "ghost"
+      "n": "ghost",
+      "z": "幽靈"
     },
     {
       "e": "👽",
-      "n": "alien"
+      "n": "alien",
+      "z": "外星人"
     },
     {
       "e": "👾",
-      "n": "alien monster"
+      "n": "alien monster",
+      "z": "外星怪獸"
     },
     {
       "e": "🤖",
-      "n": "robot"
+      "n": "robot",
+      "z": "機器人"
     },
     {
       "e": "😺",
-      "n": "grinning cat"
+      "n": "grinning cat",
+      "z": "笑貓"
     },
     {
       "e": "😸",
-      "n": "grinning cat with smiling eyes"
+      "n": "grinning cat with smiling eyes",
+      "z": "眯眼笑貓"
     },
     {
       "e": "😹",
-      "n": "cat with tears of joy"
+      "n": "cat with tears of joy",
+      "z": "幸福貓臉"
     },
     {
       "e": "😻",
-      "n": "smiling cat with heart-eyes"
+      "n": "smiling cat with heart-eyes",
+      "z": "愛心眼笑貓"
     },
     {
       "e": "😼",
-      "n": "cat with wry smile"
+      "n": "cat with wry smile",
+      "z": "苦笑貓臉"
     },
     {
       "e": "😽",
-      "n": "kissing cat"
+      "n": "kissing cat",
+      "z": "親親貓"
     },
     {
       "e": "🙀",
-      "n": "weary cat"
+      "n": "weary cat",
+      "z": "疲倦貓"
     },
     {
       "e": "😿",
-      "n": "crying cat"
+      "n": "crying cat",
+      "z": "哭貓"
     },
     {
       "e": "😾",
-      "n": "pouting cat"
+      "n": "pouting cat",
+      "z": "嘟嘴貓"
     },
     {
       "e": "🙈",
-      "n": "see-no-evil monkey"
+      "n": "see-no-evil monkey",
+      "z": "勿看猴"
     },
     {
       "e": "🙉",
-      "n": "hear-no-evil monkey"
+      "n": "hear-no-evil monkey",
+      "z": "勿聞猴"
     },
     {
       "e": "🙊",
-      "n": "speak-no-evil monkey"
+      "n": "speak-no-evil monkey",
+      "z": "勿說猴"
     },
     {
       "e": "💌",
-      "n": "love letter"
+      "n": "love letter",
+      "z": "情書"
     },
     {
       "e": "💘",
-      "n": "heart with arrow"
+      "n": "heart with arrow",
+      "z": "一見鍾情"
     },
     {
       "e": "💝",
-      "n": "heart with ribbon"
+      "n": "heart with ribbon",
+      "z": "絲帶心"
     },
     {
       "e": "💖",
-      "n": "sparkling heart"
+      "n": "sparkling heart",
+      "z": "閃閃的心"
     },
     {
       "e": "💗",
-      "n": "growing heart"
+      "n": "growing heart",
+      "z": "成長的心"
     },
     {
       "e": "💓",
-      "n": "beating heart"
+      "n": "beating heart",
+      "z": "跳動的心"
     },
     {
       "e": "💞",
-      "n": "revolving hearts"
+      "n": "revolving hearts",
+      "z": "旋轉的心"
     },
     {
       "e": "💕",
-      "n": "two hearts"
+      "n": "two hearts",
+      "z": "兩顆心"
     },
     {
       "e": "💟",
-      "n": "heart decoration"
+      "n": "heart decoration",
+      "z": "心型裝飾"
     },
     {
       "e": "❣️",
-      "n": "heart exclamation"
+      "n": "heart exclamation",
+      "z": "驚嘆心"
     },
     {
       "e": "💔",
-      "n": "broken heart"
+      "n": "broken heart",
+      "z": "碎心"
     },
     {
       "e": "❤️‍🔥",
-      "n": "heart on fire"
+      "n": "heart on fire",
+      "z": "燃燒的心"
     },
     {
       "e": "❤️‍🩹",
-      "n": "mending heart"
+      "n": "mending heart",
+      "z": "復合的心"
     },
     {
       "e": "❤️",
-      "n": "red heart"
+      "n": "red heart",
+      "z": "紅心"
     },
     {
       "e": "🩷",
-      "n": "pink heart"
+      "n": "pink heart",
+      "z": "粉紅心"
     },
     {
       "e": "🧡",
-      "n": "orange heart"
+      "n": "orange heart",
+      "z": "橘心"
     },
     {
       "e": "💛",
-      "n": "yellow heart"
+      "n": "yellow heart",
+      "z": "黃心"
     },
     {
       "e": "💚",
-      "n": "green heart"
+      "n": "green heart",
+      "z": "綠心"
     },
     {
       "e": "💙",
-      "n": "blue heart"
+      "n": "blue heart",
+      "z": "藍心"
     },
     {
       "e": "🩵",
-      "n": "light blue heart"
+      "n": "light blue heart",
+      "z": "淺藍心"
     },
     {
       "e": "💜",
-      "n": "purple heart"
+      "n": "purple heart",
+      "z": "紫心"
     },
     {
       "e": "🤎",
-      "n": "brown heart"
+      "n": "brown heart",
+      "z": "棕心"
     },
     {
       "e": "🖤",
-      "n": "black heart"
+      "n": "black heart",
+      "z": "黑心"
     },
     {
       "e": "🩶",
-      "n": "grey heart"
+      "n": "grey heart",
+      "z": "灰心"
     },
     {
       "e": "🤍",
-      "n": "white heart"
+      "n": "white heart",
+      "z": "白心"
     },
     {
       "e": "💋",
-      "n": "kiss mark"
+      "n": "kiss mark",
+      "z": "吻痕"
     },
     {
       "e": "💯",
-      "n": "hundred points"
+      "n": "hundred points",
+      "z": "一百分"
     },
     {
       "e": "💢",
-      "n": "anger symbol"
+      "n": "anger symbol",
+      "z": "怒氣符號"
     },
     {
       "e": "💥",
-      "n": "collision"
+      "n": "collision",
+      "z": "碰撞"
     },
     {
       "e": "💫",
-      "n": "dizzy"
+      "n": "dizzy",
+      "z": "頭暈"
     },
     {
       "e": "💦",
-      "n": "sweat droplets"
+      "n": "sweat droplets",
+      "z": "汗滴"
     },
     {
       "e": "💨",
-      "n": "dashing away"
+      "n": "dashing away",
+      "z": "疾速逃走"
     },
     {
       "e": "🕳️",
-      "n": "hole"
+      "n": "hole",
+      "z": "洞"
     },
     {
       "e": "💬",
-      "n": "speech balloon"
+      "n": "speech balloon",
+      "z": "對話框"
     },
     {
       "e": "👁️‍🗨️",
-      "n": "eye in speech bubble"
+      "n": "eye in speech bubble",
+      "z": "對話框中的眼睛"
     },
     {
       "e": "🗨️",
-      "n": "left speech bubble"
+      "n": "left speech bubble",
+      "z": "左語框"
     },
     {
       "e": "🗯️",
-      "n": "right anger bubble"
+      "n": "right anger bubble",
+      "z": "怒氣框"
     },
     {
       "e": "💭",
-      "n": "thought balloon"
+      "n": "thought balloon",
+      "z": "想念框"
     },
     {
       "e": "💤",
-      "n": "ZZZ"
+      "n": "ZZZ",
+      "z": "睡眠zzz"
     }
   ]
 }

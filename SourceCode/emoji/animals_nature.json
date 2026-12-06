@@ -4,631 +4,788 @@
   "emojis": [
     {
       "e": "🐵",
-      "n": "monkey face"
+      "n": "monkey face",
+      "z": "猴臉"
     },
     {
       "e": "🐒",
-      "n": "monkey"
+      "n": "monkey",
+      "z": "猴子"
     },
     {
       "e": "🦍",
-      "n": "gorilla"
+      "n": "gorilla",
+      "z": "大猩猩"
     },
     {
       "e": "🦧",
-      "n": "orangutan"
+      "n": "orangutan",
+      "z": "猩猩"
     },
     {
       "e": "🐶",
-      "n": "dog face"
+      "n": "dog face",
+      "z": "狗臉"
     },
     {
       "e": "🐕",
-      "n": "dog"
+      "n": "dog",
+      "z": "狗"
     },
     {
       "e": "🦮",
-      "n": "guide dog"
+      "n": "guide dog",
+      "z": "導盲犬"
     },
     {
       "e": "🐕‍🦺",
-      "n": "service dog"
+      "n": "service dog",
+      "z": "服務犬"
     },
     {
       "e": "🐩",
-      "n": "poodle"
+      "n": "poodle",
+      "z": "貴賓犬"
     },
     {
       "e": "🐺",
-      "n": "wolf"
+      "n": "wolf",
+      "z": "狼"
     },
     {
       "e": "🦊",
-      "n": "fox"
+      "n": "fox",
+      "z": "狐狸"
     },
     {
       "e": "🦝",
-      "n": "raccoon"
+      "n": "raccoon",
+      "z": "浣熊"
     },
     {
       "e": "🐱",
-      "n": "cat face"
+      "n": "cat face",
+      "z": "貓臉"
     },
     {
       "e": "🐈",
-      "n": "cat"
+      "n": "cat",
+      "z": "貓"
     },
     {
       "e": "🐈‍⬛",
-      "n": "black cat"
+      "n": "black cat",
+      "z": "黑貓"
     },
     {
       "e": "🦁",
-      "n": "lion"
+      "n": "lion",
+      "z": "獅子"
     },
     {
       "e": "🐯",
-      "n": "tiger face"
+      "n": "tiger face",
+      "z": "虎臉"
     },
     {
       "e": "🐅",
-      "n": "tiger"
+      "n": "tiger",
+      "z": "老虎"
     },
     {
       "e": "🐆",
-      "n": "leopard"
+      "n": "leopard",
+      "z": "豹"
     },
     {
       "e": "🐴",
-      "n": "horse face"
+      "n": "horse face",
+      "z": "馬臉"
     },
     {
       "e": "🫎",
-      "n": "moose"
+      "n": "moose",
+      "z": "駝鹿"
     },
     {
       "e": "🫏",
-      "n": "donkey"
+      "n": "donkey",
+      "z": "驢子"
     },
     {
       "e": "🐎",
-      "n": "horse"
+      "n": "horse",
+      "z": "馬"
     },
     {
       "e": "🦄",
-      "n": "unicorn"
+      "n": "unicorn",
+      "z": "獨角獸"
     },
     {
       "e": "🦓",
-      "n": "zebra"
+      "n": "zebra",
+      "z": "斑馬"
     },
     {
       "e": "🦌",
-      "n": "deer"
+      "n": "deer",
+      "z": "鹿"
     },
     {
       "e": "🦬",
-      "n": "bison"
+      "n": "bison",
+      "z": "野牛"
     },
     {
       "e": "🐮",
-      "n": "cow face"
+      "n": "cow face",
+      "z": "牛臉"
     },
     {
       "e": "🐂",
-      "n": "ox"
+      "n": "ox",
+      "z": "公牛"
     },
     {
       "e": "🐃",
-      "n": "water buffalo"
+      "n": "water buffalo",
+      "z": "水牛"
     },
     {
       "e": "🐄",
-      "n": "cow"
+      "n": "cow",
+      "z": "牛"
     },
     {
       "e": "🐷",
-      "n": "pig face"
+      "n": "pig face",
+      "z": "豬臉"
     },
     {
       "e": "🐖",
-      "n": "pig"
+      "n": "pig",
+      "z": "豬"
     },
     {
       "e": "🐗",
-      "n": "boar"
+      "n": "boar",
+      "z": "野豬"
     },
     {
       "e": "🐽",
-      "n": "pig nose"
+      "n": "pig nose",
+      "z": "豬鼻"
     },
     {
       "e": "🐏",
-      "n": "ram"
+      "n": "ram",
+      "z": "公羊"
     },
     {
       "e": "🐑",
-      "n": "ewe"
+      "n": "ewe",
+      "z": "母羊"
     },
     {
       "e": "🐐",
-      "n": "goat"
+      "n": "goat",
+      "z": "山羊"
     },
     {
       "e": "🐪",
-      "n": "camel"
+      "n": "camel",
+      "z": "駱駝"
     },
     {
       "e": "🐫",
-      "n": "two-hump camel"
+      "n": "two-hump camel",
+      "z": "雙峰駝"
     },
     {
       "e": "🦙",
-      "n": "llama"
+      "n": "llama",
+      "z": "羊駝"
     },
     {
       "e": "🦒",
-      "n": "giraffe"
+      "n": "giraffe",
+      "z": "長頸鹿"
     },
     {
       "e": "🐘",
-      "n": "elephant"
+      "n": "elephant",
+      "z": "大象"
     },
     {
       "e": "🦣",
-      "n": "mammoth"
+      "n": "mammoth",
+      "z": "猛獁象"
     },
     {
       "e": "🦏",
-      "n": "rhinoceros"
+      "n": "rhinoceros",
+      "z": "犀牛"
     },
     {
       "e": "🦛",
-      "n": "hippopotamus"
+      "n": "hippopotamus",
+      "z": "河馬"
     },
     {
       "e": "🐭",
-      "n": "mouse face"
+      "n": "mouse face",
+      "z": "鼠臉"
     },
     {
       "e": "🐁",
-      "n": "mouse"
+      "n": "mouse",
+      "z": "老鼠"
     },
     {
       "e": "🐀",
-      "n": "rat"
+      "n": "rat",
+      "z": "鼠"
     },
     {
       "e": "🐹",
-      "n": "hamster"
+      "n": "hamster",
+      "z": "倉鼠"
     },
     {
       "e": "🐰",
-      "n": "rabbit face"
+      "n": "rabbit face",
+      "z": "兔臉"
     },
     {
       "e": "🐇",
-      "n": "rabbit"
+      "n": "rabbit",
+      "z": "兔子"
     },
     {
       "e": "🐿️",
-      "n": "chipmunk"
+      "n": "chipmunk",
+      "z": "花栗鼠"
     },
     {
       "e": "🦫",
-      "n": "beaver"
+      "n": "beaver",
+      "z": "海狸"
     },
     {
       "e": "🦔",
-      "n": "hedgehog"
+      "n": "hedgehog",
+      "z": "刺蝟"
     },
     {
       "e": "🦇",
-      "n": "bat"
+      "n": "bat",
+      "z": "蝙蝠"
     },
     {
       "e": "🐻",
-      "n": "bear"
+      "n": "bear",
+      "z": "熊"
     },
     {
       "e": "🐻‍❄️",
-      "n": "polar bear"
+      "n": "polar bear",
+      "z": "北極熊"
     },
     {
       "e": "🐨",
-      "n": "koala"
+      "n": "koala",
+      "z": "無尾熊"
     },
     {
       "e": "🐼",
-      "n": "panda"
+      "n": "panda",
+      "z": "貓熊"
     },
     {
       "e": "🦥",
-      "n": "sloth"
+      "n": "sloth",
+      "z": "樹懶"
     },
     {
       "e": "🦦",
-      "n": "otter"
+      "n": "otter",
+      "z": "水獺"
     },
     {
       "e": "🦨",
-      "n": "skunk"
+      "n": "skunk",
+      "z": "臭鼬"
     },
     {
       "e": "🦘",
-      "n": "kangaroo"
+      "n": "kangaroo",
+      "z": "袋鼠"
     },
     {
       "e": "🦡",
-      "n": "badger"
+      "n": "badger",
+      "z": "獾"
     },
     {
       "e": "🐾",
-      "n": "paw prints"
+      "n": "paw prints",
+      "z": "爪印"
     },
     {
       "e": "🦃",
-      "n": "turkey"
+      "n": "turkey",
+      "z": "火雞"
     },
     {
       "e": "🐔",
-      "n": "chicken"
+      "n": "chicken",
+      "z": "雞"
     },
     {
       "e": "🐓",
-      "n": "rooster"
+      "n": "rooster",
+      "z": "公雞"
     },
     {
       "e": "🐣",
-      "n": "hatching chick"
+      "n": "hatching chick",
+      "z": "孵化中小雞"
     },
     {
       "e": "🐤",
-      "n": "baby chick"
+      "n": "baby chick",
+      "z": "小雞"
     },
     {
       "e": "🐥",
-      "n": "front-facing baby chick"
+      "n": "front-facing baby chick",
+      "z": "破殼小雞"
     },
     {
       "e": "🐦",
-      "n": "bird"
+      "n": "bird",
+      "z": "鳥"
     },
     {
       "e": "🐧",
-      "n": "penguin"
+      "n": "penguin",
+      "z": "企鵝"
     },
     {
       "e": "🕊️",
-      "n": "dove"
+      "n": "dove",
+      "z": "鴿子"
     },
     {
       "e": "🦅",
-      "n": "eagle"
+      "n": "eagle",
+      "z": "老鷹"
     },
     {
       "e": "🦆",
-      "n": "duck"
+      "n": "duck",
+      "z": "鴨子"
     },
     {
       "e": "🦢",
-      "n": "swan"
+      "n": "swan",
+      "z": "天鵝"
     },
     {
       "e": "🦉",
-      "n": "owl"
+      "n": "owl",
+      "z": "貓頭鷹"
     },
     {
       "e": "🦤",
-      "n": "dodo"
+      "n": "dodo",
+      "z": "渡渡鳥"
     },
     {
       "e": "🪶",
-      "n": "feather"
+      "n": "feather",
+      "z": "羽毛"
     },
     {
       "e": "🦩",
-      "n": "flamingo"
+      "n": "flamingo",
+      "z": "火烈鳥"
     },
     {
       "e": "🦚",
-      "n": "peacock"
+      "n": "peacock",
+      "z": "孔雀"
     },
     {
       "e": "🦜",
-      "n": "parrot"
+      "n": "parrot",
+      "z": "鸚鵡"
     },
     {
       "e": "🪽",
-      "n": "wing"
+      "n": "wing",
+      "z": "翅膀"
     },
     {
       "e": "🐦‍⬛",
-      "n": "black bird"
+      "n": "black bird",
+      "z": "黑鳥"
     },
     {
       "e": "🪿",
-      "n": "goose"
+      "n": "goose",
+      "z": "鵝"
     },
     {
       "e": "🐸",
-      "n": "frog"
+      "n": "frog",
+      "z": "青蛙"
     },
     {
       "e": "🐊",
-      "n": "crocodile"
+      "n": "crocodile",
+      "z": "鱷魚"
     },
     {
       "e": "🐢",
-      "n": "turtle"
+      "n": "turtle",
+      "z": "乌龜"
     },
     {
       "e": "🦎",
-      "n": "lizard"
+      "n": "lizard",
+      "z": "蜥蜴"
     },
     {
       "e": "🐍",
-      "n": "snake"
+      "n": "snake",
+      "z": "蛇"
     },
     {
       "e": "🐲",
-      "n": "dragon face"
+      "n": "dragon face",
+      "z": "龍頭臉"
     },
     {
       "e": "🐉",
-      "n": "dragon"
+      "n": "dragon",
+      "z": "龍"
     },
     {
       "e": "🦕",
-      "n": "sauropod"
+      "n": "sauropod",
+      "z": "蜥脚類恐龍"
     },
     {
       "e": "🦖",
-      "n": "T-Rex"
+      "n": "T-Rex",
+      "z": "暴龍"
     },
     {
       "e": "🐳",
-      "n": "spouting whale"
+      "n": "spouting whale",
+      "z": "噴水鯨魚"
     },
     {
       "e": "🐋",
-      "n": "whale"
+      "n": "whale",
+      "z": "鯨魚"
     },
     {
       "e": "🐬",
-      "n": "dolphin"
+      "n": "dolphin",
+      "z": "海豚"
     },
     {
       "e": "🦭",
-      "n": "seal"
+      "n": "seal",
+      "z": "海豹"
     },
     {
       "e": "🐟",
-      "n": "fish"
+      "n": "fish",
+      "z": "魚"
     },
     {
       "e": "🐠",
-      "n": "tropical fish"
+      "n": "tropical fish",
+      "z": "热帶魚"
     },
     {
       "e": "🐡",
-      "n": "blowfish"
+      "n": "blowfish",
+      "z": "河豚"
     },
     {
       "e": "🦈",
-      "n": "shark"
+      "n": "shark",
+      "z": "鯊魚"
     },
     {
       "e": "🐙",
-      "n": "octopus"
+      "n": "octopus",
+      "z": "章魚"
     },
     {
       "e": "🐚",
-      "n": "spiral shell"
+      "n": "spiral shell",
+      "z": "螺旋貝殼"
     },
     {
       "e": "🪸",
-      "n": "coral"
+      "n": "coral",
+      "z": "珊瑚"
     },
     {
       "e": "🪼",
-      "n": "jellyfish"
+      "n": "jellyfish",
+      "z": "水母"
     },
     {
       "e": "🦀",
-      "n": "crab"
+      "n": "crab",
+      "z": "螃蟹"
     },
     {
       "e": "🦞",
-      "n": "lobster"
+      "n": "lobster",
+      "z": "龍蝦"
     },
     {
       "e": "🦐",
-      "n": "shrimp"
+      "n": "shrimp",
+      "z": "蝦子"
     },
     {
       "e": "🦑",
-      "n": "squid"
+      "n": "squid",
+      "z": "魷魚"
     },
     {
       "e": "🦪",
-      "n": "oyster"
+      "n": "oyster",
+      "z": "牡蠣"
     },
     {
       "e": "🐌",
-      "n": "snail"
+      "n": "snail",
+      "z": "蝸牛"
     },
     {
       "e": "🦋",
-      "n": "butterfly"
+      "n": "butterfly",
+      "z": "蝴蝶"
     },
     {
       "e": "🐛",
-      "n": "bug"
+      "n": "bug",
+      "z": "蟲子"
     },
     {
       "e": "🐜",
-      "n": "ant"
+      "n": "ant",
+      "z": "螞蟻"
     },
     {
       "e": "🐝",
-      "n": "honeybee"
+      "n": "honeybee",
+      "z": "蜜蜂"
     },
     {
       "e": "🪲",
-      "n": "beetle"
+      "n": "beetle",
+      "z": "甲蟲"
     },
     {
       "e": "🐞",
-      "n": "lady beetle"
+      "n": "lady beetle",
+      "z": "瓢虫"
     },
     {
       "e": "🦗",
-      "n": "cricket"
+      "n": "cricket",
+      "z": "蟋蟀"
     },
     {
       "e": "🪳",
-      "n": "cockroach"
+      "n": "cockroach",
+      "z": "蟑螂"
     },
     {
       "e": "🕷️",
-      "n": "spider"
+      "n": "spider",
+      "z": "蜘蛛"
     },
     {
       "e": "🕸️",
-      "n": "spider web"
+      "n": "spider web",
+      "z": "蜘蛛網"
     },
     {
       "e": "🦂",
-      "n": "scorpion"
+      "n": "scorpion",
+      "z": "蝎子"
     },
     {
       "e": "🦟",
-      "n": "mosquito"
+      "n": "mosquito",
+      "z": "蚊子"
     },
     {
       "e": "🪰",
-      "n": "fly"
+      "n": "fly",
+      "z": "蒼蠅"
     },
     {
       "e": "🪱",
-      "n": "worm"
+      "n": "worm",
+      "z": "蟲"
     },
     {
       "e": "🦠",
-      "n": "microbe"
+      "n": "microbe",
+      "z": "微生物"
     },
     {
       "e": "💐",
-      "n": "bouquet"
+      "n": "bouquet",
+      "z": "花束"
     },
     {
       "e": "🌸",
-      "n": "cherry blossom"
+      "n": "cherry blossom",
+      "z": "櫻花"
     },
     {
       "e": "💮",
-      "n": "white flower"
+      "n": "white flower",
+      "z": "白花"
     },
     {
       "e": "🪷",
-      "n": "lotus"
+      "n": "lotus",
+      "z": "蓮花"
     },
     {
       "e": "🏵️",
-      "n": "rosette"
+      "n": "rosette",
+      "z": "花形飾章"
     },
     {
       "e": "🌹",
-      "n": "rose"
+      "n": "rose",
+      "z": "玫瑰"
     },
     {
       "e": "🥀",
-      "n": "wilted flower"
+      "n": "wilted flower",
+      "z": "枯萎的花"
     },
     {
       "e": "🌺",
-      "n": "hibiscus"
+      "n": "hibiscus",
+      "z": "芙蓉"
     },
     {
       "e": "🌻",
-      "n": "sunflower"
+      "n": "sunflower",
+      "z": "向日葵"
     },
     {
       "e": "🌼",
-      "n": "blossom"
+      "n": "blossom",
+      "z": "開花"
     },
     {
       "e": "🌷",
-      "n": "tulip"
+      "n": "tulip",
+      "z": "鬱金香"
     },
     {
       "e": "🪻",
-      "n": "hyacinth"
+      "n": "hyacinth",
+      "z": "風信子"
     },
     {
       "e": "🌱",
-      "n": "seedling"
+      "n": "seedling",
+      "z": "幼苗"
     },
     {
       "e": "🪴",
-      "n": "potted plant"
+      "n": "potted plant",
+      "z": "盆栽"
     },
     {
       "e": "🌲",
-      "n": "evergreen tree"
+      "n": "evergreen tree",
+      "z": "常青樹"
     },
     {
       "e": "🌳",
-      "n": "deciduous tree"
+      "n": "deciduous tree",
+      "z": "落葉樹"
     },
     {
       "e": "🌴",
-      "n": "palm tree"
+      "n": "palm tree",
+      "z": "棕櫚樹"
     },
     {
       "e": "🌵",
-      "n": "cactus"
+      "n": "cactus",
+      "z": "仙人掌"
     },
     {
       "e": "🌾",
-      "n": "sheaf of rice"
+      "n": "sheaf of rice",
+      "z": "稻穗"
     },
     {
       "e": "🌿",
-      "n": "herb"
+      "n": "herb",
+      "z": "藥草"
     },
     {
       "e": "☘️",
-      "n": "shamrock"
+      "n": "shamrock",
+      "z": "苜蓿草"
     },
     {
       "e": "🍀",
-      "n": "four leaf clover"
+      "n": "four leaf clover",
+      "z": "四葉草"
     },
     {
       "e": "🍁",
-      "n": "maple leaf"
+      "n": "maple leaf",
+      "z": "楓葉"
     },
     {
       "e": "🍂",
-      "n": "fallen leaf"
+      "n": "fallen leaf",
+      "z": "落葉"
     },
     {
       "e": "🍃",
-      "n": "leaf fluttering in wind"
+      "n": "leaf fluttering in wind",
+      "z": "風中落葉"
     },
     {
       "e": "🪹",
-      "n": "empty nest"
+      "n": "empty nest",
+      "z": "空巢"
     },
     {
       "e": "🪺",
-      "n": "nest with eggs"
+      "n": "nest with eggs",
+      "z": "巢與蛋"
     },
     {
       "e": "🍄",
-      "n": "mushroom"
+      "n": "mushroom",
+      "z": "蘑菇"
     }
   ]
 }

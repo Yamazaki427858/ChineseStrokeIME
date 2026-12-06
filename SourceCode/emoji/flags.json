@@ -4,23 +4,28 @@
   "emojis": [
     {
       "e": "🏁",
-      "n": "chequered flag"
+      "n": "chequered flag",
+      "z": "方格旗"
     },
     {
       "e": "🚩",
-      "n": "triangular flag"
+      "n": "triangular flag",
+      "z": "三角旗"
     },
     {
       "e": "🎌",
-      "n": "crossed flags"
+      "n": "crossed flags",
+      "z": "交叉旗"
     },
     {
       "e": "🏴",
-      "n": "black flag"
+      "n": "black flag",
+      "z": "黑旗"
     },
     {
       "e": "🏳️",
-      "n": "white flag"
+      "n": "white flag",
+      "z": "白旗"
     }
   ]
 }

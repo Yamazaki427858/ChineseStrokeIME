@@ -5,1765 +5,2128 @@
     {
       "e": "👋",
       "n": "waving hand",
+      "z": "揮手",
       "skin": true
     },
     {
       "e": "🤚",
       "n": "raised back of hand",
+      "z": "手背朝上",
       "skin": true
     },
     {
       "e": "🖐️",
       "n": "hand with fingers splayed",
+      "z": "張開的手",
       "skin": true
     },
     {
       "e": "✋",
       "n": "raised hand",
+      "z": "舉手",
       "skin": true
     },
     {
       "e": "🖖",
       "n": "vulcan salute",
+      "z": "瓦肯手勢",
       "skin": true
     },
     {
       "e": "🫱",
       "n": "rightwards hand",
+      "z": "右指手",
       "skin": true
     },
     {
       "e": "🫲",
       "n": "leftwards hand",
+      "z": "左指手",
       "skin": true
     },
     {
       "e": "🫳",
       "n": "palm down hand",
+      "z": "手心朝下手",
       "skin": true
     },
     {
       "e": "🫴",
       "n": "palm up hand",
+      "z": "手心朝上手",
       "skin": true
     },
     {
       "e": "🫷",
       "n": "leftwards pushing hand",
+      "z": "左推手",
       "skin": true
     },
     {
       "e": "🫸",
       "n": "rightwards pushing hand",
+      "z": "右推手",
       "skin": true
     },
     {
       "e": "👌",
       "n": "OK hand",
+      "z": "OK手勢",
       "skin": true
     },
     {
       "e": "🤌",
       "n": "pinched fingers",
+      "z": "捏手指",
       "skin": true
     },
     {
       "e": "🤏",
       "n": "pinching hand",
+      "z": "捏手",
       "skin": true
     },
     {
       "e": "✌️",
       "n": "victory hand",
+      "z": "勝利手勢",
       "skin": true
     },
     {
       "e": "🤞",
       "n": "crossed fingers",
+      "z": "交叉手指",
       "skin": true
     },
     {
       "e": "🫰",
       "n": "hand with index finger and thumb crossed",
+      "z": "交叉手指手勢",
       "skin": true
     },
     {
       "e": "🤟",
       "n": "love-you gesture",
+      "z": "愛心手勢",
       "skin": true
     },
     {
       "e": "🤘",
       "n": "sign of the horns",
+      "z": "牛角手勢",
       "skin": true
     },
     {
       "e": "🤙",
       "n": "call me hand",
+      "z": "打電話手勢",
       "skin": true
     },
     {
       "e": "👈",
       "n": "backhand index pointing left",
+      "z": "向左指",
       "skin": true
     },
     {
       "e": "👉",
       "n": "backhand index pointing right",
+      "z": "向右指",
       "skin": true
     },
     {
       "e": "👆",
       "n": "backhand index pointing up",
+      "z": "向上指",
       "skin": true
     },
     {
       "e": "🖕",
       "n": "middle finger",
+      "z": "中指",
       "skin": true
     },
     {
       "e": "👇",
       "n": "backhand index pointing down",
+      "z": "向下指",
       "skin": true
     },
     {
       "e": "☝️",
       "n": "index pointing up",
+      "z": "食指朝上",
       "skin": true
     },
     {
       "e": "🫵",
       "n": "index pointing at the viewer",
+      "z": "指著觀眾",
       "skin": true
     },
     {
       "e": "👍",
       "n": "thumbs up",
+      "z": "豎起拇指",
       "skin": true
     },
     {
       "e": "👎",
       "n": "thumbs down",
+      "z": "倒讚",
       "skin": true
     },
     {
       "e": "✊",
       "n": "raised fist",
+      "z": "舉拳",
       "skin": true
     },
     {
       "e": "👊",
       "n": "oncoming fist",
+      "z": "迎面拳頭",
       "skin": true
     },
     {
       "e": "🤛",
       "n": "left-facing fist",
+      "z": "左拳",
       "skin": true
     },
     {
       "e": "🤜",
       "n": "right-facing fist",
+      "z": "右拳",
       "skin": true
     },
     {
       "e": "👏",
       "n": "clapping hands",
+      "z": "拍手",
       "skin": true
     },
     {
       "e": "🙌",
       "n": "raising hands",
+      "z": "高舉雙手",
       "skin": true
     },
     {
       "e": "🫶",
       "n": "heart hands",
+      "z": "比心手勢",
       "skin": true
     },
     {
       "e": "👐",
       "n": "open hands",
+      "z": "張開手",
       "skin": true
     },
     {
       "e": "🤲",
       "n": "palms up together",
+      "z": "合十向上",
       "skin": true
     },
     {
       "e": "🤝",
       "n": "handshake",
+      "z": "握手",
       "skin": true
     },
     {
       "e": "🙏",
       "n": "folded hands",
+      "z": "合掌",
       "skin": true
     },
     {
       "e": "✍️",
       "n": "writing hand",
+      "z": "寫字手",
       "skin": true
     },
     {
       "e": "💅",
       "n": "nail polish",
+      "z": "指甲油",
       "skin": true
     },
     {
       "e": "🤳",
       "n": "selfie",
+      "z": "自拍",
       "skin": true
     },
     {
       "e": "💪",
       "n": "flexed biceps",
+      "z": "二頭肌",
       "skin": true
     },
     {
       "e": "🦾",
-      "n": "mechanical arm"
+      "n": "mechanical arm",
+      "z": "機械手臂"
     },
     {
       "e": "🦿",
-      "n": "mechanical leg"
+      "n": "mechanical leg",
+      "z": "機械腿"
     },
     {
       "e": "🦵",
       "n": "leg",
+      "z": "腿",
       "skin": true
     },
     {
       "e": "🦶",
       "n": "foot",
+      "z": "腳",
       "skin": true
     },
     {
       "e": "👂",
       "n": "ear",
+      "z": "耳朵",
       "skin": true
     },
     {
       "e": "🦻",
       "n": "ear with hearing aid",
+      "z": "助聽耳朵",
       "skin": true
     },
     {
       "e": "👃",
       "n": "nose",
+      "z": "鼻子",
       "skin": true
     },
     {
       "e": "🧠",
-      "n": "brain"
+      "n": "brain",
+      "z": "大腦"
     },
     {
       "e": "🫀",
-      "n": "anatomical heart"
+      "n": "anatomical heart",
+      "z": "解剖心臟"
     },
     {
       "e": "🫁",
-      "n": "lungs"
+      "n": "lungs",
+      "z": "肺"
     },
     {
       "e": "🦷",
-      "n": "tooth"
+      "n": "tooth",
+      "z": "牙齒"
     },
     {
       "e": "🦴",
-      "n": "bone"
+      "n": "bone",
+      "z": "骨頭"
     },
     {
       "e": "👀",
-      "n": "eyes"
+      "n": "eyes",
+      "z": "雙眼"
     },
     {
       "e": "👁️",
-      "n": "eye"
+      "n": "eye",
+      "z": "眼睛"
     },
     {
       "e": "👅",
-      "n": "tongue"
+      "n": "tongue",
+      "z": "舌頭"
     },
     {
       "e": "👄",
-      "n": "mouth"
+      "n": "mouth",
+      "z": "嘴"
     },
     {
       "e": "🫦",
-      "n": "biting lip"
+      "n": "biting lip",
+      "z": "咬唇"
     },
     {
       "e": "👶",
       "n": "baby",
+      "z": "嬰兒",
       "skin": true
     },
     {
       "e": "🧒",
       "n": "child",
+      "z": "小孩",
       "skin": true
     },
     {
       "e": "👦",
       "n": "boy",
+      "z": "男孩",
       "skin": true
     },
     {
       "e": "👧",
       "n": "girl",
+      "z": "女孩",
       "skin": true
     },
     {
       "e": "🧑",
       "n": "person",
+      "z": "人",
       "skin": true
     },
     {
       "e": "👱",
       "n": "person blond hair",
+      "z": "金髮",
       "skin": true
     },
     {
       "e": "👨",
       "n": "man",
+      "z": "男人",
       "skin": true
     },
     {
       "e": "🧔",
       "n": "person beard",
+      "z": "鬍子",
       "skin": true
     },
     {
       "e": "🧔‍♂️",
       "n": "man beard",
+      "z": "鬍子男",
       "skin": true
     },
     {
       "e": "🧔‍♀️",
       "n": "woman beard",
+      "z": "鬍子女",
       "skin": true
     },
     {
       "e": "👨‍🦰",
       "n": "man red hair",
+      "z": "紅髮男",
       "skin": true
     },
     {
       "e": "👨‍🦱",
       "n": "man curly hair",
+      "z": "捲髮男",
       "skin": true
     },
     {
       "e": "👨‍🦳",
       "n": "man white hair",
+      "z": "白髮男",
       "skin": true
     },
     {
       "e": "👨‍🦲",
       "n": "man bald",
+      "z": "禿頭男",
       "skin": true
     },
     {
       "e": "👩",
       "n": "woman",
+      "z": "女人",
       "skin": true
     },
     {
       "e": "👩‍🦰",
       "n": "woman red hair",
+      "z": "紅髮女",
       "skin": true
     },
     {
       "e": "🧑‍🦰",
       "n": "person red hair",
+      "z": "紅髮",
       "skin": true
     },
     {
       "e": "👩‍🦱",
       "n": "woman curly hair",
+      "z": "捲髮女",
       "skin": true
     },
     {
       "e": "🧑‍🦱",
       "n": "person curly hair",
+      "z": "捲髮",
       "skin": true
     },
     {
       "e": "👩‍🦳",
       "n": "woman white hair",
+      "z": "白髮女",
       "skin": true
     },
     {
       "e": "🧑‍🦳",
       "n": "person white hair",
+      "z": "白髮",
       "skin": true
     },
     {
       "e": "👩‍🦲",
       "n": "woman bald",
+      "z": "禿頭女",
       "skin": true
     },
     {
       "e": "🧑‍🦲",
       "n": "person bald",
+      "z": "禿頭",
       "skin": true
     },
     {
       "e": "👱‍♀️",
       "n": "woman blond hair",
+      "z": "金髮女",
       "skin": true
     },
     {
       "e": "👱‍♂️",
       "n": "man blond hair",
+      "z": "金髮男",
       "skin": true
     },
     {
       "e": "🧓",
       "n": "older person",
+      "z": "年長者",
       "skin": true
     },
     {
       "e": "👴",
       "n": "old man",
+      "z": "老人",
       "skin": true
     },
     {
       "e": "👵",
       "n": "old woman",
+      "z": "老婦人",
       "skin": true
     },
     {
       "e": "🙍",
       "n": "person frowning",
+      "z": "皺眉",
       "skin": true
     },
     {
       "e": "🙍‍♂️",
       "n": "man frowning",
+      "z": "男皺眉",
       "skin": true
     },
     {
       "e": "🙍‍♀️",
       "n": "woman frowning",
+      "z": "女皺眉",
       "skin": true
     },
     {
       "e": "🙎",
       "n": "person pouting",
+      "z": "嘟嘴",
       "skin": true
     },
     {
       "e": "🙎‍♂️",
       "n": "man pouting",
+      "z": "男嘟嘴",
       "skin": true
     },
     {
       "e": "🙎‍♀️",
       "n": "woman pouting",
+      "z": "女嘟嘴",
       "skin": true
     },
     {
       "e": "🙅",
       "n": "person gesturing NO",
+      "z": "拒絕手勢",
       "skin": true
     },
     {
       "e": "🙅‍♂️",
       "n": "man gesturing NO",
+      "z": "男拒絕手勢",
       "skin": true
     },
     {
       "e": "🙅‍♀️",
       "n": "woman gesturing NO",
+      "z": "女拒絕手勢",
       "skin": true
     },
     {
       "e": "🙆",
       "n": "person gesturing OK",
+      "z": "OK手勢",
       "skin": true
     },
     {
       "e": "🙆‍♂️",
       "n": "man gesturing OK",
+      "z": "男OK手勢",
       "skin": true
     },
     {
       "e": "🙆‍♀️",
       "n": "woman gesturing OK",
+      "z": "女OK手勢",
       "skin": true
     },
     {
       "e": "💁",
       "n": "person tipping hand",
+      "z": "勾指尖",
       "skin": true
     },
     {
       "e": "💁‍♂️",
       "n": "man tipping hand",
+      "z": "男勾指尖",
       "skin": true
     },
     {
       "e": "💁‍♀️",
       "n": "woman tipping hand",
+      "z": "女勾指尖",
       "skin": true
     },
     {
       "e": "🙋",
       "n": "person raising hand",
+      "z": "舉手",
       "skin": true
     },
     {
       "e": "🙋‍♂️",
       "n": "man raising hand",
+      "z": "男舉手",
       "skin": true
     },
     {
       "e": "🙋‍♀️",
       "n": "woman raising hand",
+      "z": "女舉手",
       "skin": true
     },
     {
       "e": "🧏",
       "n": "deaf person",
+      "z": "聾人",
       "skin": true
     },
     {
       "e": "🧏‍♂️",
       "n": "deaf man",
+      "z": "聾男",
       "skin": true
     },
     {
       "e": "🧏‍♀️",
       "n": "deaf woman",
+      "z": "聾女",
       "skin": true
     },
     {
       "e": "🙇",
       "n": "person bowing",
+      "z": "鞠躬",
       "skin": true
     },
     {
       "e": "🙇‍♂️",
       "n": "man bowing",
+      "z": "男鞠躬",
       "skin": true
     },
     {
       "e": "🙇‍♀️",
       "n": "woman bowing",
+      "z": "女鞠躬",
       "skin": true
     },
     {
       "e": "🤦",
       "n": "person facepalming",
+      "z": "摀臉",
       "skin": true
     },
     {
       "e": "🤦‍♂️",
       "n": "man facepalming",
+      "z": "男摀臉",
       "skin": true
     },
     {
       "e": "🤦‍♀️",
       "n": "woman facepalming",
+      "z": "女摀臉",
       "skin": true
     },
     {
       "e": "🤷",
       "n": "person shrugging",
+      "z": "聳肩",
       "skin": true
     },
     {
       "e": "🤷‍♂️",
       "n": "man shrugging",
+      "z": "男聳肩",
       "skin": true
     },
     {
       "e": "🤷‍♀️",
       "n": "woman shrugging",
+      "z": "女聳肩",
       "skin": true
     },
     {
       "e": "🧑‍⚕️",
       "n": "health worker",
+      "z": "醫護人員",
       "skin": true
     },
     {
       "e": "👨‍⚕️",
       "n": "man health worker",
+      "z": "男醫護",
       "skin": true
     },
     {
       "e": "👩‍⚕️",
       "n": "woman health worker",
+      "z": "女醫護",
       "skin": true
     },
     {
       "e": "🧑‍🎓",
       "n": "student",
+      "z": "學生",
       "skin": true
     },
     {
       "e": "👨‍🎓",
       "n": "man student",
+      "z": "男學生",
       "skin": true
     },
     {
       "e": "👩‍🎓",
       "n": "woman student",
+      "z": "女學生",
       "skin": true
     },
     {
       "e": "🧑‍🏫",
       "n": "teacher",
+      "z": "教師",
       "skin": true
     },
     {
       "e": "👨‍🏫",
       "n": "man teacher",
+      "z": "男教師",
       "skin": true
     },
     {
       "e": "👩‍🏫",
       "n": "woman teacher",
+      "z": "女教師",
       "skin": true
     },
     {
       "e": "🧑‍⚖️",
       "n": "judge",
+      "z": "法官",
       "skin": true
     },
     {
       "e": "👨‍⚖️",
       "n": "man judge",
+      "z": "男法官",
       "skin": true
     },
     {
       "e": "👩‍⚖️",
       "n": "woman judge",
+      "z": "女法官",
       "skin": true
     },
     {
       "e": "🧑‍🌾",
       "n": "farmer",
+      "z": "農夫",
       "skin": true
     },
     {
       "e": "👨‍🌾",
       "n": "man farmer",
+      "z": "男農夫",
       "skin": true
     },
     {
       "e": "👩‍🌾",
       "n": "woman farmer",
+      "z": "女農夫",
       "skin": true
     },
     {
       "e": "🧑‍🍳",
       "n": "cook",
+      "z": "厨師",
       "skin": true
     },
     {
       "e": "👨‍🍳",
       "n": "man cook",
+      "z": "男厨師",
       "skin": true
     },
     {
       "e": "👩‍🍳",
       "n": "woman cook",
+      "z": "女厨師",
       "skin": true
     },
     {
       "e": "🧑‍🔧",
       "n": "mechanic",
+      "z": "技工",
       "skin": true
     },
     {
       "e": "👨‍🔧",
       "n": "man mechanic",
+      "z": "男技工",
       "skin": true
     },
     {
       "e": "👩‍🔧",
       "n": "woman mechanic",
+      "z": "女技工",
       "skin": true
     },
     {
       "e": "🧑‍🏭",
       "n": "factory worker",
+      "z": "工廠工人",
       "skin": true
     },
     {
       "e": "👨‍🏭",
       "n": "man factory worker",
+      "z": "男工廠工人",
       "skin": true
     },
     {
       "e": "👩‍🏭",
       "n": "woman factory worker",
+      "z": "女工廠工人",
       "skin": true
     },
     {
       "e": "🧑‍💼",
       "n": "office worker",
+      "z": "上班族",
       "skin": true
     },
     {
       "e": "👨‍💼",
       "n": "man office worker",
+      "z": "男上班族",
       "skin": true
     },
     {
       "e": "👩‍💼",
       "n": "woman office worker",
+      "z": "女上班族",
       "skin": true
     },
     {
       "e": "🧑‍🔬",
       "n": "scientist",
+      "z": "科學家",
       "skin": true
     },
     {
       "e": "👨‍🔬",
       "n": "man scientist",
+      "z": "男科學家",
       "skin": true
     },
     {
       "e": "👩‍🔬",
       "n": "woman scientist",
+      "z": "女科學家",
       "skin": true
     },
     {
       "e": "🧑‍💻",
       "n": "technologist",
+      "z": "科技人",
       "skin": true
     },
     {
       "e": "👨‍💻",
       "n": "man technologist",
+      "z": "男科技人",
       "skin": true
     },
     {
       "e": "👩‍💻",
       "n": "woman technologist",
+      "z": "女科技人",
       "skin": true
     },
     {
       "e": "🧑‍🎤",
       "n": "singer",
+      "z": "歌手",
       "skin": true
     },
     {
       "e": "👨‍🎤",
       "n": "man singer",
+      "z": "男歌手",
       "skin": true
     },
     {
       "e": "👩‍🎤",
       "n": "woman singer",
+      "z": "女歌手",
       "skin": true
     },
     {
       "e": "🧑‍🎨",
       "n": "artist",
+      "z": "畫家",
       "skin": true
     },
     {
       "e": "👨‍🎨",
       "n": "man artist",
+      "z": "男畫家",
       "skin": true
     },
     {
       "e": "👩‍🎨",
       "n": "woman artist",
+      "z": "女畫家",
       "skin": true
     },
     {
       "e": "🧑‍✈️",
       "n": "pilot",
+      "z": "飛行員",
       "skin": true
     },
     {
       "e": "👨‍✈️",
       "n": "man pilot",
+      "z": "男飛行員",
       "skin": true
     },
     {
       "e": "👩‍✈️",
       "n": "woman pilot",
+      "z": "女飛行員",
       "skin": true
     },
     {
       "e": "🧑‍🚀",
       "n": "astronaut",
+      "z": "太空人",
       "skin": true
     },
     {
       "e": "👨‍🚀",
       "n": "man astronaut",
+      "z": "男太空人",
       "skin": true
     },
     {
       "e": "👩‍🚀",
       "n": "woman astronaut",
+      "z": "女太空人",
       "skin": true
     },
     {
       "e": "🧑‍🚒",
       "n": "firefighter",
+      "z": "消防員",
       "skin": true
     },
     {
       "e": "👨‍🚒",
       "n": "man firefighter",
+      "z": "男消防員",
       "skin": true
     },
     {
       "e": "👩‍🚒",
       "n": "woman firefighter",
+      "z": "女消防員",
       "skin": true
     },
     {
       "e": "👮",
       "n": "police officer",
+      "z": "警察",
       "skin": true
     },
     {
       "e": "👮‍♂️",
       "n": "man police officer",
+      "z": "男警察",
       "skin": true
     },
     {
       "e": "👮‍♀️",
       "n": "woman police officer",
+      "z": "女警察",
       "skin": true
     },
     {
       "e": "🕵️",
       "n": "detective",
+      "z": "偵探",
       "skin": true
     },
     {
       "e": "🕵️‍♂️",
       "n": "man detective",
+      "z": "男偵探",
       "skin": true
     },
     {
       "e": "🕵️‍♀️",
       "n": "woman detective",
+      "z": "女偵探",
       "skin": true
     },
     {
       "e": "💂",
       "n": "guard",
+      "z": "衛兵",
       "skin": true
     },
     {
       "e": "💂‍♂️",
       "n": "man guard",
+      "z": "男衛兵",
       "skin": true
     },
     {
       "e": "💂‍♀️",
       "n": "woman guard",
+      "z": "女衛兵",
       "skin": true
     },
     {
       "e": "🥷",
       "n": "ninja",
+      "z": "忍者",
       "skin": true
     },
     {
       "e": "👷",
       "n": "construction worker",
+      "z": "建築工人",
       "skin": true
     },
     {
       "e": "👷‍♂️",
       "n": "man construction worker",
+      "z": "男建築工人",
       "skin": true
     },
     {
       "e": "👷‍♀️",
       "n": "woman construction worker",
+      "z": "女建築工人",
       "skin": true
     },
     {
       "e": "🫅",
       "n": "person with crown",
+      "z": "戴皇冠的人",
       "skin": true
     },
     {
       "e": "🤴",
       "n": "prince",
+      "z": "王子",
       "skin": true
     },
     {
       "e": "👸",
       "n": "princess",
+      "z": "公主",
       "skin": true
     },
     {
       "e": "👳",
       "n": "person wearing turban",
+      "z": "戴頭巾",
       "skin": true
     },
     {
       "e": "👳‍♂️",
       "n": "man wearing turban",
+      "z": "男戴頭巾",
       "skin": true
     },
     {
       "e": "👳‍♀️",
       "n": "woman wearing turban",
+      "z": "女戴頭巾",
       "skin": true
     },
     {
       "e": "👲",
       "n": "person with skullcap",
+      "z": "戴小帽的人",
       "skin": true
     },
     {
       "e": "🧕",
       "n": "woman with headscarf",
+      "z": "戴頭巾女",
       "skin": true
     },
     {
       "e": "🤵",
       "n": "person in tuxedo",
+      "z": "燕尾服",
       "skin": true
     },
     {
       "e": "🤵‍♂️",
       "n": "man in tuxedo",
+      "z": "男燕尾服",
       "skin": true
     },
     {
       "e": "🤵‍♀️",
       "n": "woman in tuxedo",
+      "z": "女燕尾服",
       "skin": true
     },
     {
       "e": "👰",
       "n": "person with veil",
+      "z": "戴面紗的人",
       "skin": true
     },
     {
       "e": "👰‍♂️",
       "n": "man with veil",
+      "z": "戴面紗男",
       "skin": true
     },
     {
       "e": "👰‍♀️",
       "n": "woman with veil",
+      "z": "戴面紗女",
       "skin": true
     },
     {
       "e": "🤰",
       "n": "pregnant woman",
+      "z": "孕婦",
       "skin": true
     },
     {
       "e": "🫃",
       "n": "pregnant man",
+      "z": "懷孕期男",
       "skin": true
     },
     {
       "e": "🫄",
       "n": "pregnant person",
+      "z": "懷孕期人",
       "skin": true
     },
     {
       "e": "🤱",
       "n": "breast-feeding",
+      "z": "哺乳",
       "skin": true
     },
     {
       "e": "👩‍🍼",
       "n": "woman feeding baby",
+      "z": "女餵奶",
       "skin": true
     },
     {
       "e": "👨‍🍼",
       "n": "man feeding baby",
+      "z": "男餵奶",
       "skin": true
     },
     {
       "e": "🧑‍🍼",
       "n": "person feeding baby",
+      "z": "餵奶",
       "skin": true
     },
     {
       "e": "👼",
       "n": "baby angel",
+      "z": "天使娃娃",
       "skin": true
     },
     {
       "e": "🎅",
       "n": "Santa Claus",
+      "z": "耶誕老公公",
       "skin": true
     },
     {
       "e": "🤶",
       "n": "Mrs. Claus",
+      "z": "耶誕老婆婆",
       "skin": true
     },
     {
       "e": "🧑‍🎄",
       "n": "Mx Claus",
+      "z": "耶誕先生（中性）",
       "skin": true
     },
     {
       "e": "🦸",
       "n": "superhero",
+      "z": "超級英雄",
       "skin": true
     },
     {
       "e": "🦸‍♂️",
       "n": "man superhero",
+      "z": "男超級英雄",
       "skin": true
     },
     {
       "e": "🦸‍♀️",
       "n": "woman superhero",
+      "z": "女超級英雄",
       "skin": true
     },
     {
       "e": "🦹",
       "n": "supervillain",
+      "z": "終極反派",
       "skin": true
     },
     {
       "e": "🦹‍♂️",
       "n": "man supervillain",
+      "z": "男反派",
       "skin": true
     },
     {
       "e": "🦹‍♀️",
       "n": "woman supervillain",
+      "z": "女反派",
       "skin": true
     },
     {
       "e": "🧙",
       "n": "mage",
+      "z": "魔法師",
       "skin": true
     },
     {
       "e": "🧙‍♂️",
       "n": "man mage",
+      "z": "男魔法師",
       "skin": true
     },
     {
       "e": "🧙‍♀️",
       "n": "woman mage",
+      "z": "女魔法師",
       "skin": true
     },
     {
       "e": "🧚",
       "n": "fairy",
+      "z": "仙子",
       "skin": true
     },
     {
       "e": "🧚‍♂️",
       "n": "man fairy",
+      "z": "男仙子",
       "skin": true
     },
     {
       "e": "🧚‍♀️",
       "n": "woman fairy",
+      "z": "女仙子",
       "skin": true
     },
     {
       "e": "🧛",
       "n": "vampire",
+      "z": "吸血鬼",
       "skin": true
     },
     {
       "e": "🧛‍♂️",
       "n": "man vampire",
+      "z": "男吸血鬼",
       "skin": true
     },
     {
       "e": "🧛‍♀️",
       "n": "woman vampire",
+      "z": "女吸血鬼",
       "skin": true
     },
     {
       "e": "🧜",
       "n": "merperson",
+      "z": "中性人魚",
       "skin": true
     },
     {
       "e": "🧜‍♂️",
       "n": "merman",
+      "z": "人魚",
       "skin": true
     },
     {
       "e": "🧜‍♀️",
       "n": "mermaid",
+      "z": "美人魚",
       "skin": true
     },
     {
       "e": "🧝",
       "n": "elf",
+      "z": "精靈",
       "skin": true
     },
     {
       "e": "🧝‍♂️",
       "n": "man elf",
+      "z": "男精靈",
       "skin": true
     },
     {
       "e": "🧝‍♀️",
       "n": "woman elf",
+      "z": "女精靈",
       "skin": true
     },
     {
       "e": "🧞",
-      "n": "genie"
+      "n": "genie",
+      "z": "燈神"
     },
     {
       "e": "🧞‍♂️",
-      "n": "man genie"
+      "n": "man genie",
+      "z": "男燈神"
     },
     {
       "e": "🧞‍♀️",
-      "n": "woman genie"
+      "n": "woman genie",
+      "z": "女燈神"
     },
     {
       "e": "🧟",
-      "n": "zombie"
+      "n": "zombie",
+      "z": "殭屍"
     },
     {
       "e": "🧟‍♂️",
-      "n": "man zombie"
+      "n": "man zombie",
+      "z": "男殭屍"
     },
     {
       "e": "🧟‍♀️",
-      "n": "woman zombie"
+      "n": "woman zombie",
+      "z": "女殭屍"
     },
     {
       "e": "🧌",
-      "n": "troll"
+      "n": "troll",
+      "z": "巨魔"
     },
     {
       "e": "💆",
       "n": "person getting massage",
+      "z": "按摩",
       "skin": true
     },
     {
       "e": "💆‍♂️",
       "n": "man getting massage",
+      "z": "男按摩",
       "skin": true
     },
     {
       "e": "💆‍♀️",
       "n": "woman getting massage",
+      "z": "女按摩",
       "skin": true
     },
     {
       "e": "💇",
       "n": "person getting haircut",
+      "z": "理髮",
       "skin": true
     },
     {
       "e": "💇‍♂️",
       "n": "man getting haircut",
+      "z": "男理髮",
       "skin": true
     },
     {
       "e": "💇‍♀️",
       "n": "woman getting haircut",
+      "z": "女理髮",
       "skin": true
     },
     {
       "e": "🚶",
       "n": "person walking",
+      "z": "走路",
       "skin": true
     },
     {
       "e": "🚶‍♂️",
       "n": "man walking",
+      "z": "男走路",
       "skin": true
     },
     {
       "e": "🚶‍♀️",
       "n": "woman walking",
+      "z": "女走路",
       "skin": true
     },
     {
       "e": "🧍",
       "n": "person standing",
+      "z": "站姿",
       "skin": true
     },
     {
       "e": "🧍‍♂️",
       "n": "man standing",
+      "z": "男站姿",
       "skin": true
     },
     {
       "e": "🧍‍♀️",
       "n": "woman standing",
+      "z": "女站姿",
       "skin": true
     },
     {
       "e": "🧎",
       "n": "person kneeling",
+      "z": "跪姿",
       "skin": true
     },
     {
       "e": "🧎‍♂️",
       "n": "man kneeling",
+      "z": "男跪姿",
       "skin": true
     },
     {
       "e": "🧎‍♀️",
       "n": "woman kneeling",
+      "z": "女跪姿",
       "skin": true
     },
     {
       "e": "🧑‍🦯",
       "n": "person with white cane",
+      "z": "白手杖者",
       "skin": true
     },
     {
       "e": "👨‍🦯",
       "n": "man with white cane",
+      "z": "白手杖男",
       "skin": true
     },
     {
       "e": "👩‍🦯",
       "n": "woman with white cane",
+      "z": "白手杖女",
       "skin": true
     },
     {
       "e": "🧑‍🦼",
       "n": "person in motorized wheelchair",
+      "z": "電動輪椅",
       "skin": true
     },
     {
       "e": "👨‍🦼",
       "n": "man in motorized wheelchair",
+      "z": "電動輪椅男",
       "skin": true
     },
     {
       "e": "👩‍🦼",
       "n": "woman in motorized wheelchair",
+      "z": "電動輪椅女",
       "skin": true
     },
     {
       "e": "🧑‍🦽",
       "n": "person in manual wheelchair",
+      "z": "手動輪椅",
       "skin": true
     },
     {
       "e": "👨‍🦽",
       "n": "man in manual wheelchair",
+      "z": "手動輪椅男",
       "skin": true
     },
     {
       "e": "👩‍🦽",
       "n": "woman in manual wheelchair",
+      "z": "手動輪椅女",
       "skin": true
     },
     {
       "e": "🏃",
       "n": "person running",
+      "z": "跑步",
       "skin": true
     },
     {
       "e": "🏃‍♂️",
       "n": "man running",
+      "z": "男跑步",
       "skin": true
     },
     {
       "e": "🏃‍♀️",
       "n": "woman running",
+      "z": "女跑步",
       "skin": true
     },
     {
       "e": "💃",
       "n": "woman dancing",
+      "z": "女舞者",
       "skin": true
     },
     {
       "e": "🕺",
       "n": "man dancing",
+      "z": "男舞者",
       "skin": true
     },
     {
       "e": "🕴️",
       "n": "person in suit levitating",
+      "z": "西裝浮空人",
       "skin": true
     },
     {
       "e": "👯",
       "n": "people with bunny ears",
+      "z": "兔耳的人",
       "skin": true
     },
     {
       "e": "👯‍♂️",
       "n": "men with bunny ears",
+      "z": "兔耳男人",
       "skin": true
     },
     {
       "e": "👯‍♀️",
       "n": "women with bunny ears",
+      "z": "兔耳女人",
       "skin": true
     },
     {
       "e": "🧖",
       "n": "person in steamy room",
+      "z": "蒸氣室",
       "skin": true
     },
     {
       "e": "🧖‍♂️",
       "n": "man in steamy room",
+      "z": "男蒸氣室",
       "skin": true
     },
     {
       "e": "🧖‍♀️",
       "n": "woman in steamy room",
+      "z": "女蒸氣室",
       "skin": true
     },
     {
       "e": "🧗",
       "n": "person climbing",
+      "z": "攀爬",
       "skin": true
     },
     {
       "e": "🧗‍♂️",
       "n": "man climbing",
+      "z": "男攀爬",
       "skin": true
     },
     {
       "e": "🧗‍♀️",
       "n": "woman climbing",
+      "z": "女攀爬",
       "skin": true
     },
     {
       "e": "🤺",
-      "n": "person fencing"
+      "n": "person fencing",
+      "z": "擊劍"
     },
     {
       "e": "🏇",
       "n": "horse racing",
+      "z": "賽馬",
       "skin": true
     },
     {
       "e": "⛷️",
-      "n": "skier"
+      "n": "skier",
+      "z": "滑雪者"
     },
     {
       "e": "🏂",
       "n": "snowboarder",
+      "z": "單板滑雪者",
       "skin": true
     },
     {
       "e": "🏌️",
       "n": "person golfing",
+      "z": "打高爾夫",
       "skin": true
     },
     {
       "e": "🏌️‍♂️",
       "n": "man golfing",
+      "z": "男打高爾夫",
       "skin": true
     },
     {
       "e": "🏌️‍♀️",
       "n": "woman golfing",
+      "z": "女打高爾夫",
       "skin": true
     },
     {
       "e": "🏄",
       "n": "person surfing",
+      "z": "衝浪",
       "skin": true
     },
     {
       "e": "🏄‍♂️",
       "n": "man surfing",
+      "z": "男衝浪",
       "skin": true
     },
     {
       "e": "🏄‍♀️",
       "n": "woman surfing",
+      "z": "女衝浪",
       "skin": true
     },
     {
       "e": "🚣",
       "n": "person rowing boat",
+      "z": "划船",
       "skin": true
     },
     {
       "e": "🚣‍♂️",
       "n": "man rowing boat",
+      "z": "男划船",
       "skin": true
     },
     {
       "e": "🚣‍♀️",
       "n": "woman rowing boat",
+      "z": "女划船",
       "skin": true
     },
     {
       "e": "🏊",
       "n": "person swimming",
+      "z": "游泳",
       "skin": true
     },
     {
       "e": "🏊‍♂️",
       "n": "man swimming",
+      "z": "男游泳",
       "skin": true
     },
     {
       "e": "🏊‍♀️",
       "n": "woman swimming",
+      "z": "女游泳",
       "skin": true
     },
     {
       "e": "⛹️",
       "n": "person bouncing ball",
+      "z": "拍球",
       "skin": true
     },
     {
       "e": "⛹️‍♂️",
       "n": "man bouncing ball",
+      "z": "男拍球",
       "skin": true
     },
     {
       "e": "⛹️‍♀️",
       "n": "woman bouncing ball",
+      "z": "女拍球",
       "skin": true
     },
     {
       "e": "🏋️",
       "n": "person lifting weights",
+      "z": "舉重",
       "skin": true
     },
     {
       "e": "🏋️‍♂️",
       "n": "man lifting weights",
+      "z": "男舉重",
       "skin": true
     },
     {
       "e": "🏋️‍♀️",
       "n": "woman lifting weights",
+      "z": "女舉重",
       "skin": true
     },
     {
       "e": "🚴",
       "n": "person biking",
+      "z": "騎士",
       "skin": true
     },
     {
       "e": "🚴‍♂️",
       "n": "man biking",
+      "z": "男騎士",
       "skin": true
     },
     {
       "e": "🚴‍♀️",
       "n": "woman biking",
+      "z": "女騎士",
       "skin": true
     },
     {
       "e": "🚵",
       "n": "person mountain biking",
+      "z": "越野自行車",
       "skin": true
     },
     {
       "e": "🚵‍♂️",
       "n": "man mountain biking",
+      "z": "男越野自行車",
       "skin": true
     },
     {
       "e": "🚵‍♀️",
       "n": "woman mountain biking",
+      "z": "女越野自行車",
       "skin": true
     },
     {
       "e": "🤸",
       "n": "person cartwheeling",
+      "z": "翻筋斗",
       "skin": true
     },
     {
       "e": "🤸‍♂️",
       "n": "man cartwheeling",
+      "z": "男翻筋斗",
       "skin": true
     },
     {
       "e": "🤸‍♀️",
       "n": "woman cartwheeling",
+      "z": "女翻筋斗",
       "skin": true
     },
     {
       "e": "🤼",
       "n": "people wrestling",
+      "z": "角力的人",
       "skin": true
     },
     {
       "e": "🤼‍♂️",
       "n": "men wrestling",
+      "z": "男人角力",
       "skin": true
     },
     {
       "e": "🤼‍♀️",
       "n": "women wrestling",
+      "z": "女人角力",
       "skin": true
     },
     {
       "e": "🤽",
       "n": "person playing water polo",
+      "z": "打水球",
       "skin": true
     },
     {
       "e": "🤽‍♂️",
       "n": "man playing water polo",
+      "z": "男打水球",
       "skin": true
     },
     {
       "e": "🤽‍♀️",
       "n": "woman playing water polo",
+      "z": "女打水球",
       "skin": true
     },
     {
       "e": "🤾",
       "n": "person playing handball",
+      "z": "打手球",
       "skin": true
     },
     {
       "e": "🤾‍♂️",
       "n": "man playing handball",
+      "z": "男打手球",
       "skin": true
     },
     {
       "e": "🤾‍♀️",
       "n": "woman playing handball",
+      "z": "女打手球",
       "skin": true
     },
     {
       "e": "🤹",
       "n": "person juggling",
+      "z": "雜技",
       "skin": true
     },
     {
       "e": "🤹‍♂️",
       "n": "man juggling",
+      "z": "男雜技",
       "skin": true
     },
     {
       "e": "🤹‍♀️",
       "n": "woman juggling",
+      "z": "女雜技",
       "skin": true
     },
     {
       "e": "🧘",
       "n": "person in lotus position",
+      "z": "蓮花坐",
       "skin": true
     },
     {
       "e": "🧘‍♂️",
       "n": "man in lotus position",
+      "z": "男蓮花坐",
       "skin": true
     },
     {
       "e": "🧘‍♀️",
       "n": "woman in lotus position",
+      "z": "女蓮花坐",
       "skin": true
     },
     {
       "e": "🛀",
       "n": "person taking bath",
+      "z": "洗澡",
       "skin": true
     },
     {
       "e": "🛌",
       "n": "person in bed",
+      "z": "在床上",
       "skin": true
     },
     {
       "e": "🧑‍🤝‍🧑",
       "n": "people holding hands",
+      "z": "牽手的人",
       "skin": true
     },
     {
       "e": "👭",
       "n": "women holding hands",
+      "z": "牽手女人",
       "skin": true
     },
     {
       "e": "👫",
       "n": "woman and man holding hands",
+      "z": "男女牽手",
       "skin": true
     },
     {
       "e": "👬",
       "n": "men holding hands",
+      "z": "牽手男人",
       "skin": true
     },
     {
       "e": "💏",
       "n": "kiss",
+      "z": "吻",
       "skin": true
     },
     {
       "e": "👩‍❤️‍💋‍👨",
       "n": "kiss woman, man",
+      "z": "男女接吻",
       "skin": true
     },
     {
       "e": "👨‍❤️‍💋‍👨",
       "n": "kiss man, man",
+      "z": "男男接吻",
       "skin": true
     },
     {
       "e": "👩‍❤️‍💋‍👩",
       "n": "kiss woman, woman",
+      "z": "女女接吻",
       "skin": true
     },
     {
       "e": "💑",
       "n": "couple with heart",
+      "z": "情侶比心",
       "skin": true
     },
     {
       "e": "👩‍❤️‍👨",
       "n": "couple with heart woman, man",
+      "z": "男女情侶",
       "skin": true
     },
     {
       "e": "👨‍❤️‍👨",
       "n": "couple with heart man, man",
+      "z": "男男情侶",
       "skin": true
     },
     {
       "e": "👩‍❤️‍👩",
       "n": "couple with heart woman, woman",
+      "z": "女女情侶",
       "skin": true
     },
     {
       "e": "👨‍👩‍👦",
-      "n": "family man, woman, boy"
+      "n": "family man, woman, boy",
+      "z": "家庭（父母與男孩）"
     },
     {
       "e": "👨‍👩‍👧",
-      "n": "family man, woman, girl"
+      "n": "family man, woman, girl",
+      "z": "家庭（父母與女孩）"
     },
     {
       "e": "👨‍👩‍👧‍👦",
-      "n": "family man, woman, girl, boy"
+      "n": "family man, woman, girl, boy",
+      "z": "家庭（父母與兒女）"
     },
     {
       "e": "👨‍👩‍👦‍👦",
-      "n": "family man, woman, boy, boy"
+      "n": "family man, woman, boy, boy",
+      "z": "家庭（父母與兩男孩）"
     },
     {
       "e": "👨‍👩‍👧‍👧",
-      "n": "family man, woman, girl, girl"
+      "n": "family man, woman, girl, girl",
+      "z": "家庭（父母與兩女孩）"
     },
     {
       "e": "👨‍👨‍👦",
-      "n": "family man, man, boy"
+      "n": "family man, man, boy",
+      "z": "家庭（兩爸爸與男孩）"
     },
     {
       "e": "👨‍👨‍👧",
-      "n": "family man, man, girl"
+      "n": "family man, man, girl",
+      "z": "家庭（兩爸爸與女孩）"
     },
     {
       "e": "👨‍👨‍👧‍👦",
-      "n": "family man, man, girl, boy"
+      "n": "family man, man, girl, boy",
+      "z": "家庭（兩爸爸與兒女）"
     },
     {
       "e": "👨‍👨‍👦‍👦",
-      "n": "family man, man, boy, boy"
+      "n": "family man, man, boy, boy",
+      "z": "家庭（兩爸爸與兩男孩）"
     },
     {
       "e": "👨‍👨‍👧‍👧",
-      "n": "family man, man, girl, girl"
+      "n": "family man, man, girl, girl",
+      "z": "家庭（兩爸爸與兩女孩）"
     },
     {
       "e": "👩‍👩‍👦",
-      "n": "family woman, woman, boy"
+      "n": "family woman, woman, boy",
+      "z": "家庭（兩媽媽與男孩）"
     },
     {
       "e": "👩‍👩‍👧",
-      "n": "family woman, woman, girl"
+      "n": "family woman, woman, girl",
+      "z": "家庭（兩媽媽與女孩）"
     },
     {
       "e": "👩‍👩‍👧‍👦",
-      "n": "family woman, woman, girl, boy"
+      "n": "family woman, woman, girl, boy",
+      "z": "家庭（兩媽媽與兒女）"
     },
     {
       "e": "👩‍👩‍👦‍👦",
-      "n": "family woman, woman, boy, boy"
+      "n": "family woman, woman, boy, boy",
+      "z": "家庭（兩媽媽與兩男孩）"
     },
     {
       "e": "👩‍👩‍👧‍👧",
-      "n": "family woman, woman, girl, girl"
+      "n": "family woman, woman, girl, girl",
+      "z": "家庭（兩媽媽與兩女孩）"
     },
     {
       "e": "👨‍👦",
-      "n": "family man, boy"
+      "n": "family man, boy",
+      "z": "家庭（爸爸與男孩）"
     },
     {
       "e": "👨‍👦‍👦",
-      "n": "family man, boy, boy"
+      "n": "family man, boy, boy",
+      "z": "家庭（爸爸與兩男孩）"
     },
     {
       "e": "👨‍👧",
-      "n": "family man, girl"
+      "n": "family man, girl",
+      "z": "家庭（爸爸與女孩）"
     },
     {
       "e": "👨‍👧‍👦",
-      "n": "family man, girl, boy"
+      "n": "family man, girl, boy",
+      "z": "家庭（爸爸與兒女）"
     },
     {
       "e": "👨‍👧‍👧",
-      "n": "family man, girl, girl"
+      "n": "family man, girl, girl",
+      "z": "家庭（爸爸與兩女孩）"
     },
     {
       "e": "👩‍👦",
-      "n": "family woman, boy"
+      "n": "family woman, boy",
+      "z": "家庭（媽媽與男孩）"
     },
     {
       "e": "👩‍👦‍👦",
-      "n": "family woman, boy, boy"
+      "n": "family woman, boy, boy",
+      "z": "家庭（媽媽與兩男孩）"
     },
     {
       "e": "👩‍👧",
-      "n": "family woman, girl"
+      "n": "family woman, girl",
+      "z": "家庭（媽媽與女孩）"
     },
     {
       "e": "👩‍👧‍👦",
-      "n": "family woman, girl, boy"
+      "n": "family woman, girl, boy",
+      "z": "家庭（媽媽與兒女）"
     },
     {
       "e": "👩‍👧‍👧",
-      "n": "family woman, girl, girl"
+      "n": "family woman, girl, girl",
+      "z": "家庭（媽媽與兩女孩）"
     },
     {
       "e": "🗣️",
-      "n": "speaking head"
+      "n": "speaking head",
+      "z": "說話的頭"
     },
     {
       "e": "👤",
-      "n": "bust in silhouette"
+      "n": "bust in silhouette",
+      "z": "半身剪影"
     },
     {
       "e": "👥",
-      "n": "busts in silhouette"
+      "n": "busts in silhouette",
+      "z": "半身群剪影"
     },
     {
       "e": "🫂",
-      "n": "people hugging"
+      "n": "people hugging",
+      "z": "擁抱的人"
     },
     {
       "e": "👪",
-      "n": "family"
+      "n": "family",
+      "z": "家庭"
     },
     {
       "e": "👣",
-      "n": "footprints"
+      "n": "footprints",
+      "z": "腳印"
     }
   ]
 }

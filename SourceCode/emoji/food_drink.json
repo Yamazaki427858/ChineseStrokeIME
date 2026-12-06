@@ -4,515 +4,643 @@
   "emojis": [
     {
       "e": "🍇",
-      "n": "grapes"
+      "n": "grapes",
+      "z": "葡萄"
     },
     {
       "e": "🍈",
-      "n": "melon"
+      "n": "melon",
+      "z": "甜瓜"
     },
     {
       "e": "🍉",
-      "n": "watermelon"
+      "n": "watermelon",
+      "z": "西瓜"
     },
     {
       "e": "🍊",
-      "n": "tangerine"
+      "n": "tangerine",
+      "z": "橘子"
     },
     {
       "e": "🍋",
-      "n": "lemon"
+      "n": "lemon",
+      "z": "檸檬"
     },
     {
       "e": "🍌",
-      "n": "banana"
+      "n": "banana",
+      "z": "香蕉"
     },
     {
       "e": "🍍",
-      "n": "pineapple"
+      "n": "pineapple",
+      "z": "菠蘿"
     },
     {
       "e": "🥭",
-      "n": "mango"
+      "n": "mango",
+      "z": "芒果"
     },
     {
       "e": "🍎",
-      "n": "red apple"
+      "n": "red apple",
+      "z": "紅蘋果"
     },
     {
       "e": "🍏",
-      "n": "green apple"
+      "n": "green apple",
+      "z": "青蘋果"
     },
     {
       "e": "🍐",
-      "n": "pear"
+      "n": "pear",
+      "z": "梨"
     },
     {
       "e": "🍑",
-      "n": "peach"
+      "n": "peach",
+      "z": "桃子"
     },
     {
       "e": "🍒",
-      "n": "cherries"
+      "n": "cherries",
+      "z": "櫻桃"
     },
     {
       "e": "🍓",
-      "n": "strawberry"
+      "n": "strawberry",
+      "z": "草莓"
     },
     {
       "e": "🫐",
-      "n": "blueberries"
+      "n": "blueberries",
+      "z": "藍莓"
     },
     {
       "e": "🥝",
-      "n": "kiwi fruit"
+      "n": "kiwi fruit",
+      "z": "奇異果"
     },
     {
       "e": "🍅",
-      "n": "tomato"
+      "n": "tomato",
+      "z": "番茄"
     },
     {
       "e": "🫒",
-      "n": "olive"
+      "n": "olive",
+      "z": "橄欖"
     },
     {
       "e": "🥥",
-      "n": "coconut"
+      "n": "coconut",
+      "z": "椰子"
     },
     {
       "e": "🥑",
-      "n": "avocado"
+      "n": "avocado",
+      "z": "酪梨"
     },
     {
       "e": "🍆",
-      "n": "eggplant"
+      "n": "eggplant",
+      "z": "茄子"
     },
     {
       "e": "🥔",
-      "n": "potato"
+      "n": "potato",
+      "z": "馬鈴薯"
     },
     {
       "e": "🥕",
-      "n": "carrot"
+      "n": "carrot",
+      "z": "胡蘿卜"
     },
     {
       "e": "🌽",
-      "n": "ear of corn"
+      "n": "ear of corn",
+      "z": "玉米"
     },
     {
       "e": "🌶️",
-      "n": "hot pepper"
+      "n": "hot pepper",
+      "z": "辣椒"
     },
     {
       "e": "🫑",
-      "n": "bell pepper"
+      "n": "bell pepper",
+      "z": "甜椒"
     },
     {
       "e": "🥒",
-      "n": "cucumber"
+      "n": "cucumber",
+      "z": "小黃瓜"
     },
     {
       "e": "🥬",
-      "n": "leafy green"
+      "n": "leafy green",
+      "z": "綠葉菜"
     },
     {
       "e": "🥦",
-      "n": "broccoli"
+      "n": "broccoli",
+      "z": "花椰菜"
     },
     {
       "e": "🧄",
-      "n": "garlic"
+      "n": "garlic",
+      "z": "大蒜"
     },
     {
       "e": "🧅",
-      "n": "onion"
+      "n": "onion",
+      "z": "洋蔥"
     },
     {
       "e": "🥜",
-      "n": "peanuts"
+      "n": "peanuts",
+      "z": "花生"
     },
     {
       "e": "🫘",
-      "n": "beans"
+      "n": "beans",
+      "z": "豆子"
     },
     {
       "e": "🌰",
-      "n": "chestnut"
+      "n": "chestnut",
+      "z": "栗子"
     },
     {
       "e": "🫚",
-      "n": "ginger root"
+      "n": "ginger root",
+      "z": "姜"
     },
     {
       "e": "🫛",
-      "n": "pea pod"
+      "n": "pea pod",
+      "z": "豌豆莢"
     },
     {
       "e": "🍞",
-      "n": "bread"
+      "n": "bread",
+      "z": "麵包"
     },
     {
       "e": "🥐",
-      "n": "croissant"
+      "n": "croissant",
+      "z": "可頌"
     },
     {
       "e": "🥖",
-      "n": "baguette bread"
+      "n": "baguette bread",
+      "z": "法式長棍麵包"
     },
     {
       "e": "🫓",
-      "n": "flatbread"
+      "n": "flatbread",
+      "z": "薄餅"
     },
     {
       "e": "🥨",
-      "n": "pretzel"
+      "n": "pretzel",
+      "z": "蝴蝶餅"
     },
     {
       "e": "🥯",
-      "n": "bagel"
+      "n": "bagel",
+      "z": "貝果"
     },
     {
       "e": "🥞",
-      "n": "pancakes"
+      "n": "pancakes",
+      "z": "薄煎餅"
     },
     {
       "e": "🧇",
-      "n": "waffle"
+      "n": "waffle",
+      "z": "華夫餅"
     },
     {
       "e": "🧀",
-      "n": "cheese wedge"
+      "n": "cheese wedge",
+      "z": "乳酪角"
     },
     {
       "e": "🍖",
-      "n": "meat on bone"
+      "n": "meat on bone",
+      "z": "帶骨肉"
     },
     {
       "e": "🍗",
-      "n": "poultry leg"
+      "n": "poultry leg",
+      "z": "雞腿"
     },
     {
       "e": "🥩",
-      "n": "cut of meat"
+      "n": "cut of meat",
+      "z": "肉塊"
     },
     {
       "e": "🥓",
-      "n": "bacon"
+      "n": "bacon",
+      "z": "培根"
     },
     {
       "e": "🍔",
-      "n": "hamburger"
+      "n": "hamburger",
+      "z": "漢堡包"
     },
     {
       "e": "🍟",
-      "n": "french fries"
+      "n": "french fries",
+      "z": "薯條"
     },
     {
       "e": "🍕",
-      "n": "pizza"
+      "n": "pizza",
+      "z": "披薩"
     },
     {
       "e": "🌭",
-      "n": "hot dog"
+      "n": "hot dog",
+      "z": "熱狗"
     },
     {
       "e": "🥪",
-      "n": "sandwich"
+      "n": "sandwich",
+      "z": "三明治"
     },
     {
       "e": "🌮",
-      "n": "taco"
+      "n": "taco",
+      "z": "墨西哥塔可"
     },
     {
       "e": "🌯",
-      "n": "burrito"
+      "n": "burrito",
+      "z": "墨西哥捲餅"
     },
     {
       "e": "🫔",
-      "n": "tamale"
+      "n": "tamale",
+      "z": "塔馬利"
     },
     {
       "e": "🥙",
-      "n": "stuffed flatbread"
+      "n": "stuffed flatbread",
+      "z": "夾餡餅"
     },
     {
       "e": "🧆",
-      "n": "falafel"
+      "n": "falafel",
+      "z": "炸鷹嘴豆丸"
     },
     {
       "e": "🥚",
-      "n": "egg"
+      "n": "egg",
+      "z": "蛋"
     },
     {
       "e": "🍳",
-      "n": "cooking"
+      "n": "cooking",
+      "z": "烹飪"
     },
     {
       "e": "🥘",
-      "n": "shallow pan of food"
+      "n": "shallow pan of food",
+      "z": "淺盤食物"
     },
     {
       "e": "🍲",
-      "n": "pot of food"
+      "n": "pot of food",
+      "z": "烹飪鍋"
     },
     {
       "e": "🫕",
-      "n": "fondue"
+      "n": "fondue",
+      "z": "起司火鍋"
     },
     {
       "e": "🥣",
-      "n": "bowl with spoon"
+      "n": "bowl with spoon",
+      "z": "湯匙碗"
     },
     {
       "e": "🥗",
-      "n": "green salad"
+      "n": "green salad",
+      "z": "沙拉"
     },
     {
       "e": "🍿",
-      "n": "popcorn"
+      "n": "popcorn",
+      "z": "爆米花"
     },
     {
       "e": "🧈",
-      "n": "butter"
+      "n": "butter",
+      "z": "奶油"
     },
     {
       "e": "🧂",
-      "n": "salt"
+      "n": "salt",
+      "z": "鹽"
     },
     {
       "e": "🥫",
-      "n": "canned food"
+      "n": "canned food",
+      "z": "罐頭食品"
     },
     {
       "e": "🍱",
-      "n": "bento box"
+      "n": "bento box",
+      "z": "便當盒"
     },
     {
       "e": "🍘",
-      "n": "rice cracker"
+      "n": "rice cracker",
+      "z": "仙貝"
     },
     {
       "e": "🍙",
-      "n": "rice ball"
+      "n": "rice ball",
+      "z": "飯糰"
     },
     {
       "e": "🍚",
-      "n": "cooked rice"
+      "n": "cooked rice",
+      "z": "白飯"
     },
     {
       "e": "🍛",
-      "n": "curry rice"
+      "n": "curry rice",
+      "z": "咖哩飯"
     },
     {
       "e": "🍜",
-      "n": "steaming bowl"
+      "n": "steaming bowl",
+      "z": "熱氣湯碗"
     },
     {
       "e": "🍝",
-      "n": "spaghetti"
+      "n": "spaghetti",
+      "z": "義大利麵"
     },
     {
       "e": "🍠",
-      "n": "roasted sweet potato"
+      "n": "roasted sweet potato",
+      "z": "烤地瓜"
     },
     {
       "e": "🍢",
-      "n": "oden"
+      "n": "oden",
+      "z": "關東煮"
     },
     {
       "e": "🍣",
-      "n": "sushi"
+      "n": "sushi",
+      "z": "壽司"
     },
     {
       "e": "🍤",
-      "n": "fried shrimp"
+      "n": "fried shrimp",
+      "z": "炸蝦"
     },
     {
       "e": "🍥",
-      "n": "fish cake with swirl"
+      "n": "fish cake with swirl",
+      "z": "魚板"
     },
     {
       "e": "🥮",
-      "n": "moon cake"
+      "n": "moon cake",
+      "z": "月餅"
     },
     {
       "e": "🍡",
-      "n": "dango"
+      "n": "dango",
+      "z": "日式糰子"
     },
     {
       "e": "🥟",
-      "n": "dumpling"
+      "n": "dumpling",
+      "z": "餃子"
     },
     {
       "e": "🥠",
-      "n": "fortune cookie"
+      "n": "fortune cookie",
+      "z": "吉事餅"
     },
     {
       "e": "🥡",
-      "n": "takeout box"
+      "n": "takeout box",
+      "z": "外帶盒"
     },
     {
       "e": "🍦",
-      "n": "soft ice cream"
+      "n": "soft ice cream",
+      "z": "霜淇淋"
     },
     {
       "e": "🍧",
-      "n": "shaved ice"
+      "n": "shaved ice",
+      "z": "刨冰"
     },
     {
       "e": "🍨",
-      "n": "ice cream"
+      "n": "ice cream",
+      "z": "冰淇淋"
     },
     {
       "e": "🍩",
-      "n": "doughnut"
+      "n": "doughnut",
+      "z": "甜甜圈"
     },
     {
       "e": "🍪",
-      "n": "cookie"
+      "n": "cookie",
+      "z": "餅干"
     },
     {
       "e": "🎂",
-      "n": "birthday cake"
+      "n": "birthday cake",
+      "z": "生日蛋糕"
     },
     {
       "e": "🍰",
-      "n": "shortcake"
+      "n": "shortcake",
+      "z": "草莓蛋糕"
     },
     {
       "e": "🧁",
-      "n": "cupcake"
+      "n": "cupcake",
+      "z": "紙杯蛋糕"
     },
     {
       "e": "🥧",
-      "n": "pie"
+      "n": "pie",
+      "z": "派"
     },
     {
       "e": "🍫",
-      "n": "chocolate bar"
+      "n": "chocolate bar",
+      "z": "巧克力"
     },
     {
       "e": "🍬",
-      "n": "candy"
+      "n": "candy",
+      "z": "糖果"
     },
     {
       "e": "🍭",
-      "n": "lollipop"
+      "n": "lollipop",
+      "z": "棒棒糖"
     },
     {
       "e": "🍮",
-      "n": "custard"
+      "n": "custard",
+      "z": "布丁"
     },
     {
       "e": "🍯",
-      "n": "honey pot"
+      "n": "honey pot",
+      "z": "蜂蜜罐"
     },
     {
       "e": "🍼",
-      "n": "baby bottle"
+      "n": "baby bottle",
+      "z": "奶瓶"
     },
     {
       "e": "🥛",
-      "n": "glass of milk"
+      "n": "glass of milk",
+      "z": "牛奶杯"
     },
     {
       "e": "☕",
-      "n": "hot beverage"
+      "n": "hot beverage",
+      "z": "熱飲"
     },
     {
       "e": "🫖",
-      "n": "teapot"
+      "n": "teapot",
+      "z": "茶壺"
     },
     {
       "e": "🍵",
-      "n": "teacup without handle"
+      "n": "teacup without handle",
+      "z": "茶杯"
     },
     {
       "e": "🍶",
-      "n": "sake"
+      "n": "sake",
+      "z": "清酒"
     },
     {
       "e": "🍾",
-      "n": "bottle with popping cork"
+      "n": "bottle with popping cork",
+      "z": "開瓶的瓶子"
     },
     {
       "e": "🍷",
-      "n": "wine glass"
+      "n": "wine glass",
+      "z": "葡萄酒杯"
     },
     {
       "e": "🍸",
-      "n": "cocktail glass"
+      "n": "cocktail glass",
+      "z": "雞尾酒杯"
     },
     {
       "e": "🍹",
-      "n": "tropical drink"
+      "n": "tropical drink",
+      "z": " tropical 飲料"
     },
     {
       "e": "🍺",
-      "n": "beer mug"
+      "n": "beer mug",
+      "z": "啤酒杯"
     },
     {
       "e": "🍻",
-      "n": "clinking beer mugs"
+      "n": "clinking beer mugs",
+      "z": "碰啤酒杯"
     },
     {
       "e": "🥂",
-      "n": "clinking glasses"
+      "n": "clinking glasses",
+      "z": "碰杯"
     },
     {
       "e": "🥃",
-      "n": "tumbler glass"
+      "n": "tumbler glass",
+      "z": "玻璃杯"
     },
     {
       "e": "🫗",
-      "n": "pouring liquid"
+      "n": "pouring liquid",
+      "z": "倒液體"
     },
     {
       "e": "🥤",
-      "n": "cup with straw"
+      "n": "cup with straw",
+      "z": "吸管杯"
     },
     {
       "e": "🧋",
-      "n": "bubble tea"
+      "n": "bubble tea",
+      "z": "珍珠奶茶"
     },
     {
       "e": "🧃",
-      "n": "beverage box"
+      "n": "beverage box",
+      "z": "飲料盒"
     },
     {
       "e": "🧉",
-      "n": "mate"
+      "n": "mate",
+      "z": "馬黛茶"
     },
     {
       "e": "🧊",
-      "n": "ice"
+      "n": "ice",
+      "z": "冰"
     },
     {
       "e": "🥢",
-      "n": "chopsticks"
+      "n": "chopsticks",
+      "z": "筷子"
     },
     {
       "e": "🍽️",
-      "n": "fork and knife with plate"
+      "n": "fork and knife with plate",
+      "z": "刀叉與餐盤"
     },
     {
       "e": "🍴",
-      "n": "fork and knife"
+      "n": "fork and knife",
+      "z": "刀叉"
     },
     {
       "e": "🥄",
-      "n": "spoon"
+      "n": "spoon",
+      "z": "湯匙"
     },
     {
       "e": "🔪",
-      "n": "kitchen knife"
+      "n": "kitchen knife",
+      "z": "厨刀"
     },
     {
       "e": "🫙",
-      "n": "jar"
+      "n": "jar",
+      "z": "罐子"
     },
     {
       "e": "🏺",
-      "n": "amphora"
+      "n": "amphora",
+      "z": "雙耳瓶"
     }
   ]
 }

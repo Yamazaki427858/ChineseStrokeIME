@@ -4,895 +4,1118 @@
   "emojis": [
     {
       "e": "🏧",
-      "n": "ATM sign"
+      "n": "ATM sign",
+      "z": "ATM指標"
     },
     {
       "e": "🚮",
-      "n": "litter in bin sign"
+      "n": "litter in bin sign",
+      "z": "垃圾入桶"
     },
     {
       "e": "🚰",
-      "n": "potable water"
+      "n": "potable water",
+      "z": "飲用水"
     },
     {
       "e": "♿",
-      "n": "wheelchair symbol"
+      "n": "wheelchair symbol",
+      "z": "輪椅符號"
     },
     {
       "e": "🚹",
-      "n": "men’s room"
+      "n": "men’s room",
+      "z": "男廁"
     },
     {
       "e": "🚺",
-      "n": "women’s room"
+      "n": "women’s room",
+      "z": "女廁"
     },
     {
       "e": "🚻",
-      "n": "restroom"
+      "n": "restroom",
+      "z": "洗手間"
     },
     {
       "e": "🚼",
-      "n": "baby symbol"
+      "n": "baby symbol",
+      "z": "嬰兒符號"
     },
     {
       "e": "🚾",
-      "n": "water closet"
+      "n": "water closet",
+      "z": "洗手間"
     },
     {
       "e": "🛂",
-      "n": "passport control"
+      "n": "passport control",
+      "z": "護照管制"
     },
     {
       "e": "🛃",
-      "n": "customs"
+      "n": "customs",
+      "z": "海關"
     },
     {
       "e": "🛄",
-      "n": "baggage claim"
+      "n": "baggage claim",
+      "z": "行李轉盤"
     },
     {
       "e": "🛅",
-      "n": "left luggage"
+      "n": "left luggage",
+      "z": "大件行李"
     },
     {
       "e": "⚠️",
-      "n": "warning"
+      "n": "warning",
+      "z": "警告"
     },
     {
       "e": "🚸",
-      "n": "children crossing"
+      "n": "children crossing",
+      "z": "學童過馬路"
     },
     {
       "e": "⛔",
-      "n": "no entry"
+      "n": "no entry",
+      "z": "禁止進入"
     },
     {
       "e": "🚫",
-      "n": "prohibited"
+      "n": "prohibited",
+      "z": "禁止"
     },
     {
       "e": "🚳",
-      "n": "no bicycles"
+      "n": "no bicycles",
+      "z": "禁自行車"
     },
     {
       "e": "🚭",
-      "n": "no smoking"
+      "n": "no smoking",
+      "z": "禁止吸菸"
     },
     {
       "e": "🚯",
-      "n": "no littering"
+      "n": "no littering",
+      "z": "禁止亂丟垃圾"
     },
     {
       "e": "🚱",
-      "n": "non-potable water"
+      "n": "non-potable water",
+      "z": "非飲用水"
     },
     {
       "e": "🚷",
-      "n": "no pedestrians"
+      "n": "no pedestrians",
+      "z": "禁止行人"
     },
     {
       "e": "📵",
-      "n": "no mobile phones"
+      "n": "no mobile phones",
+      "z": "禁止講手機"
     },
     {
       "e": "🔞",
-      "n": "no one under eighteen"
+      "n": "no one under eighteen",
+      "z": "十八歲以下"
     },
     {
       "e": "☢️",
-      "n": "radioactive"
+      "n": "radioactive",
+      "z": "放射性"
     },
     {
       "e": "☣️",
-      "n": "biohazard"
+      "n": "biohazard",
+      "z": "生物危害"
     },
     {
       "e": "⬆️",
-      "n": "up arrow"
+      "n": "up arrow",
+      "z": "上箭頭"
     },
     {
       "e": "↗️",
-      "n": "up-right arrow"
+      "n": "up-right arrow",
+      "z": "右上箭頭"
     },
     {
       "e": "➡️",
-      "n": "right arrow"
+      "n": "right arrow",
+      "z": "右箭頭"
     },
     {
       "e": "↘️",
-      "n": "down-right arrow"
+      "n": "down-right arrow",
+      "z": "右下箭頭"
     },
     {
       "e": "⬇️",
-      "n": "down arrow"
+      "n": "down arrow",
+      "z": "下箭頭"
     },
     {
       "e": "↙️",
-      "n": "down-left arrow"
+      "n": "down-left arrow",
+      "z": "左下箭頭"
     },
     {
       "e": "⬅️",
-      "n": "left arrow"
+      "n": "left arrow",
+      "z": "左箭頭"
     },
     {
       "e": "↖️",
-      "n": "up-left arrow"
+      "n": "up-left arrow",
+      "z": "左上箭頭"
     },
     {
       "e": "↕️",
-      "n": "up-down arrow"
+      "n": "up-down arrow",
+      "z": "上下箭頭"
     },
     {
       "e": "↔️",
-      "n": "left-right arrow"
+      "n": "left-right arrow",
+      "z": "左右箭頭"
     },
     {
       "e": "↩️",
-      "n": "right arrow curving left"
+      "n": "right arrow curving left",
+      "z": "左轉右箭頭"
     },
     {
       "e": "↪️",
-      "n": "left arrow curving right"
+      "n": "left arrow curving right",
+      "z": "右轉左箭頭"
     },
     {
       "e": "⤴️",
-      "n": "right arrow curving up"
+      "n": "right arrow curving up",
+      "z": "上轉右箭頭"
     },
     {
       "e": "⤵️",
-      "n": "right arrow curving down"
+      "n": "right arrow curving down",
+      "z": "下轉箭頭"
     },
     {
       "e": "🔃",
-      "n": "clockwise vertical arrows"
+      "n": "clockwise vertical arrows",
+      "z": "順時針垂直箭頭"
     },
     {
       "e": "🔄",
-      "n": "counterclockwise arrows button"
+      "n": "counterclockwise arrows button",
+      "z": "逆時針箭頭按鈕"
     },
     {
       "e": "🔙",
-      "n": "BACK arrow"
+      "n": "BACK arrow",
+      "z": "BACK鍵"
     },
     {
       "e": "🔚",
-      "n": "END arrow"
+      "n": "END arrow",
+      "z": "END鍵"
     },
     {
       "e": "🔛",
-      "n": "ON! arrow"
+      "n": "ON! arrow",
+      "z": "ON鍵"
     },
     {
       "e": "🔜",
-      "n": "SOON arrow"
+      "n": "SOON arrow",
+      "z": "SOON鍵"
     },
     {
       "e": "🔝",
-      "n": "TOP arrow"
+      "n": "TOP arrow",
+      "z": "TOP鍵"
     },
     {
       "e": "🛐",
-      "n": "place of worship"
+      "n": "place of worship",
+      "z": "宗教場所"
     },
     {
       "e": "⚛️",
-      "n": "atom symbol"
+      "n": "atom symbol",
+      "z": "原子符號"
     },
     {
       "e": "🕉️",
-      "n": "om"
+      "n": "om",
+      "z": "Om 字"
     },
     {
       "e": "✡️",
-      "n": "star of David"
+      "n": "star of David",
+      "z": "大衛之星"
     },
     {
       "e": "☸️",
-      "n": "wheel of dharma"
+      "n": "wheel of dharma",
+      "z": "法輪"
     },
     {
       "e": "☯️",
-      "n": "yin yang"
+      "n": "yin yang",
+      "z": "陰陽"
     },
     {
       "e": "✝️",
-      "n": "latin cross"
+      "n": "latin cross",
+      "z": "十字架"
     },
     {
       "e": "☦️",
-      "n": "orthodox cross"
+      "n": "orthodox cross",
+      "z": "東正教十字架"
     },
     {
       "e": "☪️",
-      "n": "star and crescent"
+      "n": "star and crescent",
+      "z": "星月"
     },
     {
       "e": "☮️",
-      "n": "peace symbol"
+      "n": "peace symbol",
+      "z": "和平符號"
     },
     {
       "e": "🕎",
-      "n": "menorah"
+      "n": "menorah",
+      "z": "燭台"
     },
     {
       "e": "🔯",
-      "n": "dotted six-pointed star"
+      "n": "dotted six-pointed star",
+      "z": "虛線六角星"
     },
     {
       "e": "🪯",
-      "n": "khanda"
+      "n": "khanda",
+      "z": "喀達刀"
     },
     {
       "e": "♈",
-      "n": "Aries"
+      "n": "Aries",
+      "z": "牡羊座"
     },
     {
       "e": "♉",
-      "n": "Taurus"
+      "n": "Taurus",
+      "z": "金牛座"
     },
     {
       "e": "♊",
-      "n": "Gemini"
+      "n": "Gemini",
+      "z": "雙子座"
     },
     {
       "e": "♋",
-      "n": "Cancer"
+      "n": "Cancer",
+      "z": "巨蟹座"
     },
     {
       "e": "♌",
-      "n": "Leo"
+      "n": "Leo",
+      "z": "獅子座"
     },
     {
       "e": "♍",
-      "n": "Virgo"
+      "n": "Virgo",
+      "z": "處女座"
     },
     {
       "e": "♎",
-      "n": "Libra"
+      "n": "Libra",
+      "z": "天秤座"
     },
     {
       "e": "♏",
-      "n": "Scorpio"
+      "n": "Scorpio",
+      "z": "天蠍座"
     },
     {
       "e": "♐",
-      "n": "Sagittarius"
+      "n": "Sagittarius",
+      "z": "射手座"
     },
     {
       "e": "♑",
-      "n": "Capricorn"
+      "n": "Capricorn",
+      "z": "摩羯座"
     },
     {
       "e": "♒",
-      "n": "Aquarius"
+      "n": "Aquarius",
+      "z": "寶瓶座"
     },
     {
       "e": "♓",
-      "n": "Pisces"
+      "n": "Pisces",
+      "z": "雙魚座"
     },
     {
       "e": "⛎",
-      "n": "Ophiuchus"
+      "n": "Ophiuchus",
+      "z": "蛇夫座"
     },
     {
       "e": "🔀",
-      "n": "shuffle tracks button"
+      "n": "shuffle tracks button",
+      "z": "隨機播放鍵"
     },
     {
       "e": "🔁",
-      "n": "repeat button"
+      "n": "repeat button",
+      "z": "重複鍵"
     },
     {
       "e": "🔂",
-      "n": "repeat single button"
+      "n": "repeat single button",
+      "z": "單曲重複鍵"
     },
     {
       "e": "▶️",
-      "n": "play button"
+      "n": "play button",
+      "z": "播放鍵"
     },
     {
       "e": "⏩",
-      "n": "fast-forward button"
+      "n": "fast-forward button",
+      "z": "快進按鈕"
     },
     {
       "e": "⏭️",
-      "n": "next track button"
+      "n": "next track button",
+      "z": "下一曲鍵"
     },
     {
       "e": "⏯️",
-      "n": "play or pause button"
+      "n": "play or pause button",
+      "z": "播放暫停鍵"
     },
     {
       "e": "◀️",
-      "n": "reverse button"
+      "n": "reverse button",
+      "z": "倒退鍵"
     },
     {
       "e": "⏪",
-      "n": "fast reverse button"
+      "n": "fast reverse button",
+      "z": "快退鍵"
     },
     {
       "e": "⏮️",
-      "n": "last track button"
+      "n": "last track button",
+      "z": "上一曲鍵"
     },
     {
       "e": "🔼",
-      "n": "upwards button"
+      "n": "upwards button",
+      "z": "向上按鈕"
     },
     {
       "e": "⏫",
-      "n": "fast up button"
+      "n": "fast up button",
+      "z": "快上鍵"
     },
     {
       "e": "🔽",
-      "n": "downwards button"
+      "n": "downwards button",
+      "z": "向下按鈕"
     },
     {
       "e": "⏬",
-      "n": "fast down button"
+      "n": "fast down button",
+      "z": "快下鍵"
     },
     {
       "e": "⏸️",
-      "n": "pause button"
+      "n": "pause button",
+      "z": "暫停鍵"
     },
     {
       "e": "⏹️",
-      "n": "stop button"
+      "n": "stop button",
+      "z": "停止鍵"
     },
     {
       "e": "⏺️",
-      "n": "record button"
+      "n": "record button",
+      "z": "錄制鍵"
     },
     {
       "e": "⏏️",
-      "n": "eject button"
+      "n": "eject button",
+      "z": "退片按鈕"
     },
     {
       "e": "🎦",
-      "n": "cinema"
+      "n": "cinema",
+      "z": "電影院"
     },
     {
       "e": "🔅",
-      "n": "dim button"
+      "n": "dim button",
+      "z": "微暗按鈕"
     },
     {
       "e": "🔆",
-      "n": "bright button"
+      "n": "bright button",
+      "z": "明亮按鈕"
     },
     {
       "e": "📶",
-      "n": "antenna bars"
+      "n": "antenna bars",
+      "z": "訊號強度"
     },
     {
       "e": "🛜",
-      "n": "wireless"
+      "n": "wireless",
+      "z": "無線"
     },
     {
       "e": "📳",
-      "n": "vibration mode"
+      "n": "vibration mode",
+      "z": "震動模式"
     },
     {
       "e": "📴",
-      "n": "mobile phone off"
+      "n": "mobile phone off",
+      "z": "關機手機"
     },
     {
       "e": "♀️",
-      "n": "female sign"
+      "n": "female sign",
+      "z": "女性符號"
     },
     {
       "e": "♂️",
-      "n": "male sign"
+      "n": "male sign",
+      "z": "男性符號"
     },
     {
       "e": "⚧️",
-      "n": "transgender symbol"
+      "n": "transgender symbol",
+      "z": "跨性別符號"
     },
     {
       "e": "✖️",
-      "n": "multiply"
+      "n": "multiply",
+      "z": "乘號"
     },
     {
       "e": "➕",
-      "n": "plus"
+      "n": "plus",
+      "z": "加號"
     },
     {
       "e": "➖",
-      "n": "minus"
+      "n": "minus",
+      "z": "減號"
     },
     {
       "e": "➗",
-      "n": "divide"
+      "n": "divide",
+      "z": "除號"
     },
     {
       "e": "🟰",
-      "n": "heavy equals sign"
+      "n": "heavy equals sign",
+      "z": "雙等號"
     },
     {
       "e": "♾️",
-      "n": "infinity"
+      "n": "infinity",
+      "z": "無限"
     },
     {
       "e": "‼️",
-      "n": "double exclamation mark"
+      "n": "double exclamation mark",
+      "z": "雙驚嘆號"
     },
     {
       "e": "⁉️",
-      "n": "exclamation question mark"
+      "n": "exclamation question mark",
+      "z": "驚嘆問號"
     },
     {
       "e": "❓",
-      "n": "red question mark"
+      "n": "red question mark",
+      "z": "問號"
     },
     {
       "e": "❔",
-      "n": "white question mark"
+      "n": "white question mark",
+      "z": "白問號"
     },
     {
       "e": "❕",
-      "n": "white exclamation mark"
+      "n": "white exclamation mark",
+      "z": "白驚嘆號"
     },
     {
       "e": "❗",
-      "n": "red exclamation mark"
+      "n": "red exclamation mark",
+      "z": "驚嘆號"
     },
     {
       "e": "〰️",
-      "n": "wavy dash"
+      "n": "wavy dash",
+      "z": "波浪號"
     },
     {
       "e": "💱",
-      "n": "currency exchange"
+      "n": "currency exchange",
+      "z": "換匯"
     },
     {
       "e": "💲",
-      "n": "heavy dollar sign"
+      "n": "heavy dollar sign",
+      "z": "雙錢號"
     },
     {
       "e": "⚕️",
-      "n": "medical symbol"
+      "n": "medical symbol",
+      "z": "醫學符號"
     },
     {
       "e": "♻️",
-      "n": "recycling symbol"
+      "n": "recycling symbol",
+      "z": "回收符號"
     },
     {
       "e": "⚜️",
-      "n": "fleur-de-lis"
+      "n": "fleur-de-lis",
+      "z": "鳶尾花紋章"
     },
     {
       "e": "🔱",
-      "n": "trident emblem"
+      "n": "trident emblem",
+      "z": "三叉戟徽"
     },
     {
       "e": "📛",
-      "n": "name badge"
+      "n": "name badge",
+      "z": "名牌"
     },
     {
       "e": "🔰",
-      "n": "Japanese symbol for beginner"
+      "n": "Japanese symbol for beginner",
+      "z": "初符號"
     },
     {
       "e": "⭕",
-      "n": "hollow red circle"
+      "n": "hollow red circle",
+      "z": "空心紅圈"
     },
     {
       "e": "✅",
-      "n": "check mark button"
+      "n": "check mark button",
+      "z": "勾號按鈕"
     },
     {
       "e": "☑️",
-      "n": "check box with check"
+      "n": "check box with check",
+      "z": "勾選方塊"
     },
     {
       "e": "✔️",
-      "n": "check mark"
+      "n": "check mark",
+      "z": "勾號"
     },
     {
       "e": "❌",
-      "n": "cross mark"
+      "n": "cross mark",
+      "z": "叉號"
     },
     {
       "e": "❎",
-      "n": "cross mark button"
+      "n": "cross mark button",
+      "z": "叉號按鈕"
     },
     {
       "e": "➰",
-      "n": "curly loop"
+      "n": "curly loop",
+      "z": "曲線圈"
     },
     {
       "e": "➿",
-      "n": "double curly loop"
+      "n": "double curly loop",
+      "z": "雙曲線圈"
     },
     {
       "e": "〽️",
-      "n": "part alternation mark"
+      "n": "part alternation mark",
+      "z": "交替標記"
     },
     {
       "e": "✳️",
-      "n": "eight-spoked asterisk"
+      "n": "eight-spoked asterisk",
+      "z": "八輻花符號"
     },
     {
       "e": "✴️",
-      "n": "eight-pointed star"
+      "n": "eight-pointed star",
+      "z": "八角星"
     },
     {
       "e": "❇️",
-      "n": "sparkle"
+      "n": "sparkle",
+      "z": "微光"
     },
     {
       "e": "©️",
-      "n": "copyright"
+      "n": "copyright",
+      "z": "版權"
     },
     {
       "e": "®️",
-      "n": "registered"
+      "n": "registered",
+      "z": "註冊商標"
     },
     {
       "e": "™️",
-      "n": "trade mark"
+      "n": "trade mark",
+      "z": "商標"
     },
     {
       "e": "#️⃣",
-      "n": "keycap #"
+      "n": "keycap #",
+      "z": "#鍵"
     },
     {
       "e": "*️⃣",
-      "n": "keycap *"
+      "n": "keycap *",
+      "z": "*鍵"
     },
     {
       "e": "0️⃣",
-      "n": "keycap 0"
+      "n": "keycap 0",
+      "z": "0鍵"
     },
     {
       "e": "1️⃣",
-      "n": "keycap 1"
+      "n": "keycap 1",
+      "z": "1鍵"
     },
     {
       "e": "2️⃣",
-      "n": "keycap 2"
+      "n": "keycap 2",
+      "z": "2鍵"
     },
     {
       "e": "3️⃣",
-      "n": "keycap 3"
+      "n": "keycap 3",
+      "z": "3鍵"
     },
     {
       "e": "4️⃣",
-      "n": "keycap 4"
+      "n": "keycap 4",
+      "z": "4鍵"
     },
     {
       "e": "5️⃣",
-      "n": "keycap 5"
+      "n": "keycap 5",
+      "z": "5鍵"
     },
     {
       "e": "6️⃣",
-      "n": "keycap 6"
+      "n": "keycap 6",
+      "z": "6鍵"
     },
     {
       "e": "7️⃣",
-      "n": "keycap 7"
+      "n": "keycap 7",
+      "z": "7鍵"
     },
     {
       "e": "8️⃣",
-      "n": "keycap 8"
+      "n": "keycap 8",
+      "z": "8鍵"
     },
     {
       "e": "9️⃣",
-      "n": "keycap 9"
+      "n": "keycap 9",
+      "z": "9鍵"
     },
     {
       "e": "🔟",
-      "n": "keycap 10"
+      "n": "keycap 10",
+      "z": "10鍵"
     },
     {
       "e": "🔠",
-      "n": "input latin uppercase"
+      "n": "input latin uppercase",
+      "z": "輸入大寫字母"
     },
     {
       "e": "🔡",
-      "n": "input latin lowercase"
+      "n": "input latin lowercase",
+      "z": "輸入小寫字母"
     },
     {
       "e": "🔢",
-      "n": "input numbers"
+      "n": "input numbers",
+      "z": "輸入數字"
     },
     {
       "e": "🔣",
-      "n": "input symbols"
+      "n": "input symbols",
+      "z": "輸入符號"
     },
     {
       "e": "🔤",
-      "n": "input latin letters"
+      "n": "input latin letters",
+      "z": "輸入英文字母"
     },
     {
       "e": "🅰️",
-      "n": "A button (blood type)"
+      "n": "A button (blood type)",
+      "z": "A型血按鈕"
     },
     {
       "e": "🆎",
-      "n": "AB button (blood type)"
+      "n": "AB button (blood type)",
+      "z": "AB型血按鈕"
     },
     {
       "e": "🅱️",
-      "n": "B button (blood type)"
+      "n": "B button (blood type)",
+      "z": "B型血按鈕"
     },
     {
       "e": "🆑",
-      "n": "CL button"
+      "n": "CL button",
+      "z": "CL鍵"
     },
     {
       "e": "🆒",
-      "n": "COOL button"
+      "n": "COOL button",
+      "z": "COOL鍵"
     },
     {
       "e": "🆓",
-      "n": "FREE button"
+      "n": "FREE button",
+      "z": "FREE鍵"
     },
     {
       "e": "ℹ️",
-      "n": "information"
+      "n": "information",
+      "z": "資訊"
     },
     {
       "e": "🆔",
-      "n": "ID button"
+      "n": "ID button",
+      "z": "ID鍵"
     },
     {
       "e": "Ⓜ️",
-      "n": "circled M"
+      "n": "circled M",
+      "z": "圓圈M"
     },
     {
       "e": "🆕",
-      "n": "NEW button"
+      "n": "NEW button",
+      "z": "NEW鍵"
     },
     {
       "e": "🆖",
-      "n": "NG button"
+      "n": "NG button",
+      "z": "NG鍵"
     },
     {
       "e": "🅾️",
-      "n": "O button (blood type)"
+      "n": "O button (blood type)",
+      "z": "O型血按鈕"
     },
     {
       "e": "🆗",
-      "n": "OK button"
+      "n": "OK button",
+      "z": "OK鍵"
     },
     {
       "e": "🅿️",
-      "n": "P button"
+      "n": "P button",
+      "z": "P鍵"
     },
     {
       "e": "🆘",
-      "n": "SOS button"
+      "n": "SOS button",
+      "z": "SOS鍵"
     },
     {
       "e": "🆙",
-      "n": "UP! button"
+      "n": "UP! button",
+      "z": "UP鍵"
     },
     {
       "e": "🆚",
-      "n": "VS button"
+      "n": "VS button",
+      "z": "VS鍵"
     },
     {
       "e": "🈁",
-      "n": "Japanese “here” button"
+      "n": "Japanese “here” button",
+      "z": "此"
     },
     {
       "e": "🈂️",
-      "n": "Japanese “service charge” button"
+      "n": "Japanese “service charge” button",
+      "z": "服務費"
     },
     {
       "e": "🈷️",
-      "n": "Japanese “monthly amount” button"
+      "n": "Japanese “monthly amount” button",
+      "z": "月勘"
     },
     {
       "e": "🈶",
-      "n": "Japanese “not free of charge” button"
+      "n": "Japanese “not free of charge” button",
+      "z": "有料"
     },
     {
       "e": "🈯",
-      "n": "Japanese “reserved” button"
+      "n": "Japanese “reserved” button",
+      "z": "替"
     },
     {
       "e": "🉐",
-      "n": "Japanese “bargain” button"
+      "n": "Japanese “bargain” button",
+      "z": "得盤"
     },
     {
       "e": "🈹",
-      "n": "Japanese “discount” button"
+      "n": "Japanese “discount” button",
+      "z": "值切"
     },
     {
       "e": "🈚",
-      "n": "Japanese “free of charge” button"
+      "n": "Japanese “free of charge” button",
+      "z": "免費"
     },
     {
       "e": "🈲",
-      "n": "Japanese “prohibited” button"
+      "n": "Japanese “prohibited” button",
+      "z": "指"
     },
     {
       "e": "🉑",
-      "n": "Japanese “acceptable” button"
+      "n": "Japanese “acceptable” button",
+      "z": "可"
     },
     {
       "e": "🈸",
-      "n": "Japanese “application” button"
+      "n": "Japanese “application” button",
+      "z": ".apply"
     },
     {
       "e": "🈴",
-      "n": "Japanese “passing grade” button"
+      "n": "Japanese “passing grade” button",
+      "z": "可決"
     },
     {
       "e": "🈳",
-      "n": "Japanese “vacancy” button"
+      "n": "Japanese “vacancy” button",
+      "z": "空"
     },
     {
       "e": "㊗️",
-      "n": "Japanese “congratulations” button"
+      "n": "Japanese “congratulations” button",
+      "z": "祝"
     },
     {
       "e": "㊙️",
-      "n": "Japanese “secret” button"
+      "n": "Japanese “secret” button",
+      "z": "秘"
     },
     {
       "e": "🈺",
-      "n": "Japanese “open for business” button"
+      "n": "Japanese “open for business” button",
+      "z": "營"
     },
     {
       "e": "🈵",
-      "n": "Japanese “no vacancy” button"
+      "n": "Japanese “no vacancy” button",
+      "z": "空室"
     },
     {
       "e": "🔴",
-      "n": "red circle"
+      "n": "red circle",
+      "z": "紅色圓形"
     },
     {
       "e": "🟠",
-      "n": "orange circle"
+      "n": "orange circle",
+      "z": "橘色圓形"
     },
     {
       "e": "🟡",
-      "n": "yellow circle"
+      "n": "yellow circle",
+      "z": "黃色圓形"
     },
     {
       "e": "🟢",
-      "n": "green circle"
+      "n": "green circle",
+      "z": "綠色圓形"
     },
     {
       "e": "🔵",
-      "n": "blue circle"
+      "n": "blue circle",
+      "z": "藍色圓形"
     },
     {
       "e": "🟣",
-      "n": "purple circle"
+      "n": "purple circle",
+      "z": "紫色圓形"
     },
     {
       "e": "🟤",
-      "n": "brown circle"
+      "n": "brown circle",
+      "z": "棕色圓形"
     },
     {
       "e": "⚫",
-      "n": "black circle"
+      "n": "black circle",
+      "z": "黑色圓形"
     },
     {
       "e": "⚪",
-      "n": "white circle"
+      "n": "white circle",
+      "z": "白色圓形"
     },
     {
       "e": "🟥",
-      "n": "red square"
+      "n": "red square",
+      "z": "紅色正方形"
     },
     {
       "e": "🟧",
-      "n": "orange square"
+      "n": "orange square",
+      "z": "橘色正方形"
     },
     {
       "e": "🟨",
-      "n": "yellow square"
+      "n": "yellow square",
+      "z": "黃色正方形"
     },
     {
       "e": "🟩",
-      "n": "green square"
+      "n": "green square",
+      "z": "綠色正方形"
     },
     {
       "e": "🟦",
-      "n": "blue square"
+      "n": "blue square",
+      "z": "藍色正方形"
     },
     {
       "e": "🟪",
-      "n": "purple square"
+      "n": "purple square",
+      "z": "紫色正方形"
     },
     {
       "e": "🟫",
-      "n": "brown square"
+      "n": "brown square",
+      "z": "棕色正方形"
     },
     {
       "e": "⬛",
-      "n": "black large square"
+      "n": "black large square",
+      "z": "黑色大正方形"
     },
     {
       "e": "⬜",
-      "n": "white large square"
+      "n": "white large square",
+      "z": "白色大正方形"
     },
     {
       "e": "◼️",
-      "n": "black medium square"
+      "n": "black medium square",
+      "z": "黑色中正方形"
     },
     {
       "e": "◻️",
-      "n": "white medium square"
+      "n": "white medium square",
+      "z": "白色中正方形"
     },
     {
       "e": "◾",
-      "n": "black medium-small square"
+      "n": "black medium-small square",
+      "z": "黑色中小正方形"
     },
     {
       "e": "◽",
-      "n": "white medium-small square"
+      "n": "white medium-small square",
+      "z": "白色中小正方形"
     },
     {
       "e": "▪️",
-      "n": "black small square"
+      "n": "black small square",
+      "z": "黑色小正方形"
     },
     {
       "e": "▫️",
-      "n": "white small square"
+      "n": "white small square",
+      "z": "白色小正方形"
     },
     {
       "e": "🔶",
-      "n": "large orange diamond"
+      "n": "large orange diamond",
+      "z": "大橘菱形"
     },
     {
       "e": "🔷",
-      "n": "large blue diamond"
+      "n": "large blue diamond",
+      "z": "大藍菱形"
     },
     {
       "e": "🔸",
-      "n": "small orange diamond"
+      "n": "small orange diamond",
+      "z": "小橘菱形"
     },
     {
       "e": "🔹",
-      "n": "small blue diamond"
+      "n": "small blue diamond",
+      "z": "小藍菱形"
     },
     {
       "e": "🔺",
-      "n": "red triangle pointed up"
+      "n": "red triangle pointed up",
+      "z": "上三角形"
     },
     {
       "e": "🔻",
-      "n": "red triangle pointed down"
+      "n": "red triangle pointed down",
+      "z": "下三角形"
     },
     {
       "e": "💠",
-      "n": "diamond with a dot"
+      "n": "diamond with a dot",
+      "z": "有點菱形"
     },
     {
       "e": "🔘",
-      "n": "radio button"
+      "n": "radio button",
+      "z": "單選鈕"
     },
     {
       "e": "🔳",
-      "n": "white square button"
+      "n": "white square button",
+      "z": "白色方塊按鈕"
     },
     {
       "e": "🔲",
-      "n": "black square button"
+      "n": "black square button",
+      "z": "黑色方塊按鈕"
     }
   ]
 }

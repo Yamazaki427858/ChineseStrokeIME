@@ -4,343 +4,428 @@
   "emojis": [
     {
       "e": "🎃",
-      "n": "jack-o-lantern"
+      "n": "jack-o-lantern",
+      "z": "南瓜燈"
     },
     {
       "e": "🎄",
-      "n": "Christmas tree"
+      "n": "Christmas tree",
+      "z": "聖誕樹"
     },
     {
       "e": "🎆",
-      "n": "fireworks"
+      "n": "fireworks",
+      "z": "煙火"
     },
     {
       "e": "🎇",
-      "n": "sparkler"
+      "n": "sparkler",
+      "z": "手持煙火"
     },
     {
       "e": "🧨",
-      "n": "firecracker"
+      "n": "firecracker",
+      "z": "鞭炮"
     },
     {
       "e": "✨",
-      "n": "sparkles"
+      "n": "sparkles",
+      "z": "閃亮星星"
     },
     {
       "e": "🎈",
-      "n": "balloon"
+      "n": "balloon",
+      "z": "氣球"
     },
     {
       "e": "🎉",
-      "n": "party popper"
+      "n": "party popper",
+      "z": "慶典拉炮"
     },
     {
       "e": "🎊",
-      "n": "confetti ball"
+      "n": "confetti ball",
+      "z": "彩球"
     },
     {
       "e": "🎋",
-      "n": "tanabata tree"
+      "n": "tanabata tree",
+      "z": "七夕樹"
     },
     {
       "e": "🎍",
-      "n": "pine decoration"
+      "n": "pine decoration",
+      "z": "松裝飾"
     },
     {
       "e": "🎎",
-      "n": "Japanese dolls"
+      "n": "Japanese dolls",
+      "z": "日式人偶"
     },
     {
       "e": "🎏",
-      "n": "carp streamer"
+      "n": "carp streamer",
+      "z": "鯉魚幟"
     },
     {
       "e": "🎐",
-      "n": "wind chime"
+      "n": "wind chime",
+      "z": "風鈴"
     },
     {
       "e": "🎑",
-      "n": "moon viewing ceremony"
+      "n": "moon viewing ceremony",
+      "z": "賞月"
     },
     {
       "e": "🧧",
-      "n": "red envelope"
+      "n": "red envelope",
+      "z": "紅包"
     },
     {
       "e": "🎀",
-      "n": "ribbon"
+      "n": "ribbon",
+      "z": "緞帶"
     },
     {
       "e": "🎁",
-      "n": "wrapped gift"
+      "n": "wrapped gift",
+      "z": "禮物"
     },
     {
       "e": "🎗️",
-      "n": "reminder ribbon"
+      "n": "reminder ribbon",
+      "z": "備忘絲帶"
     },
     {
       "e": "🎟️",
-      "n": "admission tickets"
+      "n": "admission tickets",
+      "z": "入場卷"
     },
     {
       "e": "🎫",
-      "n": "ticket"
+      "n": "ticket",
+      "z": "票卷"
     },
     {
       "e": "🎖️",
-      "n": "military medal"
+      "n": "military medal",
+      "z": "軍功勳章"
     },
     {
       "e": "🏆",
-      "n": "trophy"
+      "n": "trophy",
+      "z": "獎盃"
     },
     {
       "e": "🏅",
-      "n": "sports medal"
+      "n": "sports medal",
+      "z": "運動獎牌"
     },
     {
       "e": "🥇",
-      "n": "1st place medal"
+      "n": "1st place medal",
+      "z": "第一名獎牌"
     },
     {
       "e": "🥈",
-      "n": "2nd place medal"
+      "n": "2nd place medal",
+      "z": "第二名獎牌"
     },
     {
       "e": "🥉",
-      "n": "3rd place medal"
+      "n": "3rd place medal",
+      "z": "第三名獎牌"
     },
     {
       "e": "⚽",
-      "n": "soccer ball"
+      "n": "soccer ball",
+      "z": "足球"
     },
     {
       "e": "⚾",
-      "n": "baseball"
+      "n": "baseball",
+      "z": "棒球"
     },
     {
       "e": "🥎",
-      "n": "softball"
+      "n": "softball",
+      "z": "壘球"
     },
     {
       "e": "🏀",
-      "n": "basketball"
+      "n": "basketball",
+      "z": "籃球"
     },
     {
       "e": "🏐",
-      "n": "volleyball"
+      "n": "volleyball",
+      "z": "排球"
     },
     {
       "e": "🏈",
-      "n": "american football"
+      "n": "american football",
+      "z": "美式足球"
     },
     {
       "e": "🏉",
-      "n": "rugby football"
+      "n": "rugby football",
+      "z": "橄欖球"
     },
     {
       "e": "🎾",
-      "n": "tennis"
+      "n": "tennis",
+      "z": "網球"
     },
     {
       "e": "🥏",
-      "n": "flying disc"
+      "n": "flying disc",
+      "z": "飛盤"
     },
     {
       "e": "🎳",
-      "n": "bowling"
+      "n": "bowling",
+      "z": "保齡球"
     },
     {
       "e": "🏏",
-      "n": "cricket game"
+      "n": "cricket game",
+      "z": "板球"
     },
     {
       "e": "🏑",
-      "n": "field hockey"
+      "n": "field hockey",
+      "z": "曲棍球"
     },
     {
       "e": "🏒",
-      "n": "ice hockey"
+      "n": "ice hockey",
+      "z": "冰球"
     },
     {
       "e": "🥍",
-      "n": "lacrosse"
+      "n": "lacrosse",
+      "z": "棍網球"
     },
     {
       "e": "🏓",
-      "n": "ping pong"
+      "n": "ping pong",
+      "z": "桌球"
     },
     {
       "e": "🏸",
-      "n": "badminton"
+      "n": "badminton",
+      "z": "羽球"
     },
     {
       "e": "🥊",
-      "n": "boxing glove"
+      "n": "boxing glove",
+      "z": "拳擊手套"
     },
     {
       "e": "🥋",
-      "n": "martial arts uniform"
+      "n": "martial arts uniform",
+      "z": "武道服"
     },
     {
       "e": "🥅",
-      "n": "goal net"
+      "n": "goal net",
+      "z": "球門網"
     },
     {
       "e": "⛳",
-      "n": "flag in hole"
+      "n": "flag in hole",
+      "z": "球洞旗"
     },
     {
       "e": "⛸️",
-      "n": "ice skate"
+      "n": "ice skate",
+      "z": "溜冰鞋"
     },
     {
       "e": "🎣",
-      "n": "fishing pole"
+      "n": "fishing pole",
+      "z": "釣竿"
     },
     {
       "e": "🤿",
-      "n": "diving mask"
+      "n": "diving mask",
+      "z": "潛水面具"
     },
     {
       "e": "🎽",
-      "n": "running shirt"
+      "n": "running shirt",
+      "z": "跑步衫"
     },
     {
       "e": "🎿",
-      "n": "skis"
+      "n": "skis",
+      "z": "滑雪板"
     },
     {
       "e": "🛷",
-      "n": "sled"
+      "n": "sled",
+      "z": "雪橇"
     },
     {
       "e": "🥌",
-      "n": "curling stone"
+      "n": "curling stone",
+      "z": "冰壺"
     },
     {
       "e": "🎯",
-      "n": "bullseye"
+      "n": "bullseye",
+      "z": "靶心"
     },
     {
       "e": "🪀",
-      "n": "yo-yo"
+      "n": "yo-yo",
+      "z": "溜溜球"
     },
     {
       "e": "🪁",
-      "n": "kite"
+      "n": "kite",
+      "z": "風筝"
     },
     {
       "e": "🔫",
-      "n": "water pistol"
+      "n": "water pistol",
+      "z": "水槍"
     },
     {
       "e": "🎱",
-      "n": "pool 8 ball"
+      "n": "pool 8 ball",
+      "z": "8號球"
     },
     {
       "e": "🔮",
-      "n": "crystal ball"
+      "n": "crystal ball",
+      "z": "水晶球"
     },
     {
       "e": "🪄",
-      "n": "magic wand"
+      "n": "magic wand",
+      "z": "魔法棒"
     },
     {
       "e": "🎮",
-      "n": "video game"
+      "n": "video game",
+      "z": "電動游戲"
     },
     {
       "e": "🕹️",
-      "n": "joystick"
+      "n": "joystick",
+      "z": "操作杆"
     },
     {
       "e": "🎰",
-      "n": "slot machine"
+      "n": "slot machine",
+      "z": "拉霸機"
     },
     {
       "e": "🎲",
-      "n": "game die"
+      "n": "game die",
+      "z": "骰子"
     },
     {
       "e": "🧩",
-      "n": "puzzle piece"
+      "n": "puzzle piece",
+      "z": "拼圖"
     },
     {
       "e": "🧸",
-      "n": "teddy bear"
+      "n": "teddy bear",
+      "z": "泰迪熊"
     },
     {
       "e": "🪅",
-      "n": "piñata"
+      "n": "piñata",
+      "z": "皮納塔"
     },
     {
       "e": "🪩",
-      "n": "mirror ball"
+      "n": "mirror ball",
+      "z": "鏡球"
     },
     {
       "e": "🪆",
-      "n": "nesting dolls"
+      "n": "nesting dolls",
+      "z": "套娃人偶"
     },
     {
       "e": "♠️",
-      "n": "spade suit"
+      "n": "spade suit",
+      "z": "黑桃"
     },
     {
       "e": "♥️",
-      "n": "heart suit"
+      "n": "heart suit",
+      "z": "紅心"
     },
     {
       "e": "♦️",
-      "n": "diamond suit"
+      "n": "diamond suit",
+      "z": "方塊"
     },
     {
       "e": "♣️",
-      "n": "club suit"
+      "n": "club suit",
+      "z": "梅花"
     },
     {
       "e": "♟️",
-      "n": "chess pawn"
+      "n": "chess pawn",
+      "z": "西洋棋兵"
     },
     {
       "e": "🃏",
-      "n": "joker"
+      "n": "joker",
+      "z": "小丑牌"
     },
     {
       "e": "🀄",
-      "n": "mahjong red dragon"
+      "n": "mahjong red dragon",
+      "z": "紅中"
     },
     {
       "e": "🎴",
-      "n": "flower playing cards"
+      "n": "flower playing cards",
+      "z": "花牌"
     },
     {
       "e": "🎭",
-      "n": "performing arts"
+      "n": "performing arts",
+      "z": "表演藝術"
     },
     {
       "e": "🖼️",
-      "n": "framed picture"
+      "n": "framed picture",
+      "z": "框畫"
     },
     {
       "e": "🎨",
-      "n": "artist palette"
+      "n": "artist palette",
+      "z": "調色盤"
     },
     {
       "e": "🧵",
-      "n": "thread"
+      "n": "thread",
+      "z": "線"
     },
     {
       "e": "🪡",
-      "n": "sewing needle"
+      "n": "sewing needle",
+      "z": "縫衣針"
     },
     {
       "e": "🧶",
-      "n": "yarn"
+      "n": "yarn",
+      "z": "毛線"
     },
     {
       "e": "🪢",
-      "n": "knot"
+      "n": "knot",
+      "z": "結"
     }
   ]
 }

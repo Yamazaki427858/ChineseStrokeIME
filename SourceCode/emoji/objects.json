@@ -4,1047 +4,1308 @@
   "emojis": [
     {
       "e": "👓",
-      "n": "glasses"
+      "n": "glasses",
+      "z": "眼鏡"
     },
     {
       "e": "🕶️",
-      "n": "sunglasses"
+      "n": "sunglasses",
+      "z": "墨鏡"
     },
     {
       "e": "🥽",
-      "n": "goggles"
+      "n": "goggles",
+      "z": "護目鏡"
     },
     {
       "e": "🥼",
-      "n": "lab coat"
+      "n": "lab coat",
+      "z": "實驗袍"
     },
     {
       "e": "🦺",
-      "n": "safety vest"
+      "n": "safety vest",
+      "z": "安全背心"
     },
     {
       "e": "👔",
-      "n": "necktie"
+      "n": "necktie",
+      "z": "領帶"
     },
     {
       "e": "👕",
-      "n": "t-shirt"
+      "n": "t-shirt",
+      "z": "T恤"
     },
     {
       "e": "👖",
-      "n": "jeans"
+      "n": "jeans",
+      "z": "牛仔褲"
     },
     {
       "e": "🧣",
-      "n": "scarf"
+      "n": "scarf",
+      "z": "圍巾"
     },
     {
       "e": "🧤",
-      "n": "gloves"
+      "n": "gloves",
+      "z": "手套"
     },
     {
       "e": "🧥",
-      "n": "coat"
+      "n": "coat",
+      "z": "外套"
     },
     {
       "e": "🧦",
-      "n": "socks"
+      "n": "socks",
+      "z": "襪子"
     },
     {
       "e": "👗",
-      "n": "dress"
+      "n": "dress",
+      "z": "洋裝"
     },
     {
       "e": "👘",
-      "n": "kimono"
+      "n": "kimono",
+      "z": "和服"
     },
     {
       "e": "🥻",
-      "n": "sari"
+      "n": "sari",
+      "z": "沙麗"
     },
     {
       "e": "🩱",
-      "n": "one-piece swimsuit"
+      "n": "one-piece swimsuit",
+      "z": "連身泳衣"
     },
     {
       "e": "🩲",
-      "n": "briefs"
+      "n": "briefs",
+      "z": "內褲"
     },
     {
       "e": "🩳",
-      "n": "shorts"
+      "n": "shorts",
+      "z": "短褲"
     },
     {
       "e": "👙",
-      "n": "bikini"
+      "n": "bikini",
+      "z": "比基尼"
     },
     {
       "e": "👚",
-      "n": "woman’s clothes"
+      "n": "woman’s clothes",
+      "z": "女裝"
     },
     {
       "e": "🪭",
-      "n": "folding hand fan"
+      "n": "folding hand fan",
+      "z": "摺扇"
     },
     {
       "e": "👛",
-      "n": "purse"
+      "n": "purse",
+      "z": "錢包"
     },
     {
       "e": "👜",
-      "n": "handbag"
+      "n": "handbag",
+      "z": "手提包"
     },
     {
       "e": "👝",
-      "n": "clutch bag"
+      "n": "clutch bag",
+      "z": "手拿包"
     },
     {
       "e": "🛍️",
-      "n": "shopping bags"
+      "n": "shopping bags",
+      "z": "購物袋"
     },
     {
       "e": "🎒",
-      "n": "backpack"
+      "n": "backpack",
+      "z": "後背包"
     },
     {
       "e": "🩴",
-      "n": "thong sandal"
+      "n": "thong sandal",
+      "z": "人字拖"
     },
     {
       "e": "👞",
-      "n": "man’s shoe"
+      "n": "man’s shoe",
+      "z": "男鞋"
     },
     {
       "e": "👟",
-      "n": "running shoe"
+      "n": "running shoe",
+      "z": "跑鞋"
     },
     {
       "e": "🥾",
-      "n": "hiking boot"
+      "n": "hiking boot",
+      "z": "登山靴"
     },
     {
       "e": "🥿",
-      "n": "flat shoe"
+      "n": "flat shoe",
+      "z": "平底鞋"
     },
     {
       "e": "👠",
-      "n": "high-heeled shoe"
+      "n": "high-heeled shoe",
+      "z": "高跟鞋"
     },
     {
       "e": "👡",
-      "n": "woman’s sandal"
+      "n": "woman’s sandal",
+      "z": "女涼鞋"
     },
     {
       "e": "🩰",
-      "n": "ballet shoes"
+      "n": "ballet shoes",
+      "z": "芭蕾舞鞋"
     },
     {
       "e": "👢",
-      "n": "woman’s boot"
+      "n": "woman’s boot",
+      "z": "女靴"
     },
     {
       "e": "🪮",
-      "n": "hair pick"
+      "n": "hair pick",
+      "z": "蓬蓬梳"
     },
     {
       "e": "👑",
-      "n": "crown"
+      "n": "crown",
+      "z": "皇冠"
     },
     {
       "e": "👒",
-      "n": "woman’s hat"
+      "n": "woman’s hat",
+      "z": "女帽"
     },
     {
       "e": "🎩",
-      "n": "top hat"
+      "n": "top hat",
+      "z": "禮帽"
     },
     {
       "e": "🎓",
-      "n": "graduation cap"
+      "n": "graduation cap",
+      "z": "學士帽"
     },
     {
       "e": "🧢",
-      "n": "billed cap"
+      "n": "billed cap",
+      "z": "棒球帽"
     },
     {
       "e": "🪖",
-      "n": "military helmet"
+      "n": "military helmet",
+      "z": "鋼盔"
     },
     {
       "e": "⛑️",
-      "n": "rescue worker’s helmet"
+      "n": "rescue worker’s helmet",
+      "z": "救援頭盔"
     },
     {
       "e": "📿",
-      "n": "prayer beads"
+      "n": "prayer beads",
+      "z": "唸珠"
     },
     {
       "e": "💄",
-      "n": "lipstick"
+      "n": "lipstick",
+      "z": "口紅"
     },
     {
       "e": "💍",
-      "n": "ring"
+      "n": "ring",
+      "z": "戒指"
     },
     {
       "e": "💎",
-      "n": "gem stone"
+      "n": "gem stone",
+      "z": "寶石"
     },
     {
       "e": "🔇",
-      "n": "muted speaker"
+      "n": "muted speaker",
+      "z": "靜音喇叭"
     },
     {
       "e": "🔈",
-      "n": "speaker low volume"
+      "n": "speaker low volume",
+      "z": "小音量喇叭"
     },
     {
       "e": "🔉",
-      "n": "speaker medium volume"
+      "n": "speaker medium volume",
+      "z": "中音量喇叭"
     },
     {
       "e": "🔊",
-      "n": "speaker high volume"
+      "n": "speaker high volume",
+      "z": "大音量喇叭"
     },
     {
       "e": "📢",
-      "n": "loudspeaker"
+      "n": "loudspeaker",
+      "z": "擴音器"
     },
     {
       "e": "📣",
-      "n": "megaphone"
+      "n": "megaphone",
+      "z": "擴音喇叭"
     },
     {
       "e": "📯",
-      "n": "postal horn"
+      "n": "postal horn",
+      "z": "號角"
     },
     {
       "e": "🔔",
-      "n": "bell"
+      "n": "bell",
+      "z": "鈴鐺"
     },
     {
       "e": "🔕",
-      "n": "bell with slash"
+      "n": "bell with slash",
+      "z": "靜音鈴"
     },
     {
       "e": "🎼",
-      "n": "musical score"
+      "n": "musical score",
+      "z": "五線譜"
     },
     {
       "e": "🎵",
-      "n": "musical note"
+      "n": "musical note",
+      "z": "音符"
     },
     {
       "e": "🎶",
-      "n": "musical notes"
+      "n": "musical notes",
+      "z": "複音符"
     },
     {
       "e": "🎙️",
-      "n": "studio microphone"
+      "n": "studio microphone",
+      "z": "錄音室麥克風"
     },
     {
       "e": "🎚️",
-      "n": "level slider"
+      "n": "level slider",
+      "z": "音量滑桿"
     },
     {
       "e": "🎛️",
-      "n": "control knobs"
+      "n": "control knobs",
+      "z": "控制旋鈕"
     },
     {
       "e": "🎤",
-      "n": "microphone"
+      "n": "microphone",
+      "z": "麥克風"
     },
     {
       "e": "🎧",
-      "n": "headphone"
+      "n": "headphone",
+      "z": "耳機"
     },
     {
       "e": "📻",
-      "n": "radio"
+      "n": "radio",
+      "z": "收音機"
     },
     {
       "e": "🎷",
-      "n": "saxophone"
+      "n": "saxophone",
+      "z": "薩克斯風"
     },
     {
       "e": "🎺",
-      "n": "trumpet"
+      "n": "trumpet",
+      "z": "小喇叭"
     },
     {
       "e": "🪗",
-      "n": "accordion"
+      "n": "accordion",
+      "z": "手風琴"
     },
     {
       "e": "🎸",
-      "n": "guitar"
+      "n": "guitar",
+      "z": "吉他"
     },
     {
       "e": "🎹",
-      "n": "musical keyboard"
+      "n": "musical keyboard",
+      "z": "電子琴"
     },
     {
       "e": "🎻",
-      "n": "violin"
+      "n": "violin",
+      "z": "小提琴"
     },
     {
       "e": "🪕",
-      "n": "banjo"
+      "n": "banjo",
+      "z": "班卓琴"
     },
     {
       "e": "🥁",
-      "n": "drum"
+      "n": "drum",
+      "z": "鼓"
     },
     {
       "e": "🪘",
-      "n": "long drum"
+      "n": "long drum",
+      "z": "長鼓"
     },
     {
       "e": "🪇",
-      "n": "maracas"
+      "n": "maracas",
+      "z": "沙鈴"
     },
     {
       "e": "🪈",
-      "n": "flute"
+      "n": "flute",
+      "z": "長笛"
     },
     {
       "e": "📱",
-      "n": "mobile phone"
+      "n": "mobile phone",
+      "z": "手機"
     },
     {
       "e": "📲",
-      "n": "mobile phone with arrow"
+      "n": "mobile phone with arrow",
+      "z": "帶箭頭手機"
     },
     {
       "e": "☎️",
-      "n": "telephone"
+      "n": "telephone",
+      "z": "電話"
     },
     {
       "e": "📞",
-      "n": "telephone receiver"
+      "n": "telephone receiver",
+      "z": "話筒"
     },
     {
       "e": "📟",
-      "n": "pager"
+      "n": "pager",
+      "z": "呼叫器"
     },
     {
       "e": "📠",
-      "n": "fax machine"
+      "n": "fax machine",
+      "z": "傳真機"
     },
     {
       "e": "🔋",
-      "n": "battery"
+      "n": "battery",
+      "z": "電池"
     },
     {
       "e": "🪫",
-      "n": "low battery"
+      "n": "low battery",
+      "z": "低電量"
     },
     {
       "e": "🔌",
-      "n": "electric plug"
+      "n": "electric plug",
+      "z": "插頭"
     },
     {
       "e": "💻",
-      "n": "laptop"
+      "n": "laptop",
+      "z": "筆電"
     },
     {
       "e": "🖥️",
-      "n": "desktop computer"
+      "n": "desktop computer",
+      "z": "桌上型電腦"
     },
     {
       "e": "🖨️",
-      "n": "printer"
+      "n": "printer",
+      "z": "印表機"
     },
     {
       "e": "⌨️",
-      "n": "keyboard"
+      "n": "keyboard",
+      "z": "鍵盤"
     },
     {
       "e": "🖱️",
-      "n": "computer mouse"
+      "n": "computer mouse",
+      "z": "電腦滑鼠"
     },
     {
       "e": "🖲️",
-      "n": "trackball"
+      "n": "trackball",
+      "z": "軌跡球"
     },
     {
       "e": "💽",
-      "n": "computer disk"
+      "n": "computer disk",
+      "z": "電腦磁碟"
     },
     {
       "e": "💾",
-      "n": "floppy disk"
+      "n": "floppy disk",
+      "z": "軟碟"
     },
     {
       "e": "💿",
-      "n": "optical disk"
+      "n": "optical disk",
+      "z": "光碟"
     },
     {
       "e": "📀",
-      "n": "dvd"
+      "n": "dvd",
+      "z": "DVD"
     },
     {
       "e": "🧮",
-      "n": "abacus"
+      "n": "abacus",
+      "z": "算盤"
     },
     {
       "e": "🎥",
-      "n": "movie camera"
+      "n": "movie camera",
+      "z": "電影機"
     },
     {
       "e": "🎞️",
-      "n": "film frames"
+      "n": "film frames",
+      "z": "膠片框"
     },
     {
       "e": "📽️",
-      "n": "film projector"
+      "n": "film projector",
+      "z": "放映機"
     },
     {
       "e": "🎬",
-      "n": "clapper board"
+      "n": "clapper board",
+      "z": "場記板"
     },
     {
       "e": "📺",
-      "n": "television"
+      "n": "television",
+      "z": "電視"
     },
     {
       "e": "📷",
-      "n": "camera"
+      "n": "camera",
+      "z": "相機"
     },
     {
       "e": "📸",
-      "n": "camera with flash"
+      "n": "camera with flash",
+      "z": "閃光燈相機"
     },
     {
       "e": "📹",
-      "n": "video camera"
+      "n": "video camera",
+      "z": "攝影機"
     },
     {
       "e": "📼",
-      "n": "videocassette"
+      "n": "videocassette",
+      "z": "錄像帶"
     },
     {
       "e": "🔍",
-      "n": "magnifying glass tilted left"
+      "n": "magnifying glass tilted left",
+      "z": "放大鏡（左傾）"
     },
     {
       "e": "🔎",
-      "n": "magnifying glass tilted right"
+      "n": "magnifying glass tilted right",
+      "z": "放大鏡（右傾）"
     },
     {
       "e": "🕯️",
-      "n": "candle"
+      "n": "candle",
+      "z": "蠟燭"
     },
     {
       "e": "💡",
-      "n": "light bulb"
+      "n": "light bulb",
+      "z": "燈泡"
     },
     {
       "e": "🔦",
-      "n": "flashlight"
+      "n": "flashlight",
+      "z": "手電筒"
     },
     {
       "e": "🏮",
-      "n": "red paper lantern"
+      "n": "red paper lantern",
+      "z": "紅燈籠"
     },
     {
       "e": "🪔",
-      "n": "diya lamp"
+      "n": "diya lamp",
+      "z": "油燈"
     },
     {
       "e": "📔",
-      "n": "notebook with decorative cover"
+      "n": "notebook with decorative cover",
+      "z": "裝飾筆記本"
     },
     {
       "e": "📕",
-      "n": "closed book"
+      "n": "closed book",
+      "z": "閉上的書"
     },
     {
       "e": "📖",
-      "n": "open book"
+      "n": "open book",
+      "z": "打開的書"
     },
     {
       "e": "📗",
-      "n": "green book"
+      "n": "green book",
+      "z": "綠皮書"
     },
     {
       "e": "📘",
-      "n": "blue book"
+      "n": "blue book",
+      "z": "藍皮書"
     },
     {
       "e": "📙",
-      "n": "orange book"
+      "n": "orange book",
+      "z": "橘皮書"
     },
     {
       "e": "📚",
-      "n": "books"
+      "n": "books",
+      "z": "書本"
     },
     {
       "e": "📓",
-      "n": "notebook"
+      "n": "notebook",
+      "z": "筆記本"
     },
     {
       "e": "📒",
-      "n": "ledger"
+      "n": "ledger",
+      "z": "帳本"
     },
     {
       "e": "📃",
-      "n": "page with curl"
+      "n": "page with curl",
+      "z": "捲角書頁"
     },
     {
       "e": "📜",
-      "n": "scroll"
+      "n": "scroll",
+      "z": "卷軸"
     },
     {
       "e": "📄",
-      "n": "page facing up"
+      "n": "page facing up",
+      "z": "攤開書頁"
     },
     {
       "e": "📰",
-      "n": "newspaper"
+      "n": "newspaper",
+      "z": "報紙"
     },
     {
       "e": "🗞️",
-      "n": "rolled-up newspaper"
+      "n": "rolled-up newspaper",
+      "z": "捲起的報紙"
     },
     {
       "e": "📑",
-      "n": "bookmark tabs"
+      "n": "bookmark tabs",
+      "z": "書籤分頁"
     },
     {
       "e": "🔖",
-      "n": "bookmark"
+      "n": "bookmark",
+      "z": "書籤"
     },
     {
       "e": "🏷️",
-      "n": "label"
+      "n": "label",
+      "z": "標籤"
     },
     {
       "e": "🪙",
-      "n": "coin"
+      "n": "coin",
+      "z": "硬幣"
     },
     {
       "e": "💰",
-      "n": "money bag"
+      "n": "money bag",
+      "z": "錢袋"
     },
     {
       "e": "💴",
-      "n": "yen banknote"
+      "n": "yen banknote",
+      "z": "日圓鈔票"
     },
     {
       "e": "💵",
-      "n": "dollar banknote"
+      "n": "dollar banknote",
+      "z": "美鈔"
     },
     {
       "e": "💶",
-      "n": "euro banknote"
+      "n": "euro banknote",
+      "z": "歐元鈔票"
     },
     {
       "e": "💷",
-      "n": "pound banknote"
+      "n": "pound banknote",
+      "z": "鎊鈔票"
     },
     {
       "e": "💸",
-      "n": "money with wings"
+      "n": "money with wings",
+      "z": "飛錢"
     },
     {
       "e": "💳",
-      "n": "credit card"
+      "n": "credit card",
+      "z": "信用卡"
     },
     {
       "e": "🧾",
-      "n": "receipt"
+      "n": "receipt",
+      "z": "收據"
     },
     {
       "e": "💹",
-      "n": "chart increasing with yen"
+      "n": "chart increasing with yen",
+      "z": "日圓上升圖表"
     },
     {
       "e": "✉️",
-      "n": "envelope"
+      "n": "envelope",
+      "z": "信封"
     },
     {
       "e": "📧",
-      "n": "e-mail"
+      "n": "e-mail",
+      "z": "電子郵件"
     },
     {
       "e": "📨",
-      "n": "incoming envelope"
+      "n": "incoming envelope",
+      "z": "incoming 信封"
     },
     {
       "e": "📩",
-      "n": "envelope with arrow"
+      "n": "envelope with arrow",
+      "z": "帶箭頭信封"
     },
     {
       "e": "📤",
-      "n": "outbox tray"
+      "n": "outbox tray",
+      "z": "出匣"
     },
     {
       "e": "📥",
-      "n": "inbox tray"
+      "n": "inbox tray",
+      "z": "收件匣"
     },
     {
       "e": "📦",
-      "n": "package"
+      "n": "package",
+      "z": "包裹"
     },
     {
       "e": "📫",
-      "n": "closed mailbox with raised flag"
+      "n": "closed mailbox with raised flag",
+      "z": "已寄信箱"
     },
     {
       "e": "📪",
-      "n": "closed mailbox with lowered flag"
+      "n": "closed mailbox with lowered flag",
+      "z": "收件信箱"
     },
     {
       "e": "📬",
-      "n": "open mailbox with raised flag"
+      "n": "open mailbox with raised flag",
+      "z": "已寄信箱（開）"
     },
     {
       "e": "📭",
-      "n": "open mailbox with lowered flag"
+      "n": "open mailbox with lowered flag",
+      "z": "收件信箱（開）"
     },
     {
       "e": "📮",
-      "n": "postbox"
+      "n": "postbox",
+      "z": "信箱"
     },
     {
       "e": "🗳️",
-      "n": "ballot box with ballot"
+      "n": "ballot box with ballot",
+      "z": "投票箱"
     },
     {
       "e": "✏️",
-      "n": "pencil"
+      "n": "pencil",
+      "z": "鉛筆"
     },
     {
       "e": "✒️",
-      "n": "black nib"
+      "n": "black nib",
+      "z": "黑色筆尖"
     },
     {
       "e": "🖋️",
-      "n": "fountain pen"
+      "n": "fountain pen",
+      "z": "鋼筆"
     },
     {
       "e": "🖊️",
-      "n": "pen"
+      "n": "pen",
+      "z": "筆"
     },
     {
       "e": "🖌️",
-      "n": "paintbrush"
+      "n": "paintbrush",
+      "z": "畫筆"
     },
     {
       "e": "🖍️",
-      "n": "crayon"
+      "n": "crayon",
+      "z": "蠟筆"
     },
     {
       "e": "📝",
-      "n": "memo"
+      "n": "memo",
+      "z": "備忘錄"
     },
     {
       "e": "💼",
-      "n": "briefcase"
+      "n": "briefcase",
+      "z": "公事包"
     },
     {
       "e": "📁",
-      "n": "file folder"
+      "n": "file folder",
+      "z": "資料夾"
     },
     {
       "e": "📂",
-      "n": "open file folder"
+      "n": "open file folder",
+      "z": "打開的資料夾"
     },
     {
       "e": "🗂️",
-      "n": "card index dividers"
+      "n": "card index dividers",
+      "z": "索引卡分隔片"
     },
     {
       "e": "📅",
-      "n": "calendar"
+      "n": "calendar",
+      "z": "日曆"
     },
     {
       "e": "📆",
-      "n": "tear-off calendar"
+      "n": "tear-off calendar",
+      "z": "日曆"
     },
     {
       "e": "🗒️",
-      "n": "spiral notepad"
+      "n": "spiral notepad",
+      "z": "螺旋筆記本"
     },
     {
       "e": "🗓️",
-      "n": "spiral calendar"
+      "n": "spiral calendar",
+      "z": "螺旋日曆"
     },
     {
       "e": "📇",
-      "n": "card index"
+      "n": "card index",
+      "z": "索引卡"
     },
     {
       "e": "📈",
-      "n": "chart increasing"
+      "n": "chart increasing",
+      "z": "上升圖表"
     },
     {
       "e": "📉",
-      "n": "chart decreasing"
+      "n": "chart decreasing",
+      "z": "下降圖表"
     },
     {
       "e": "📊",
-      "n": "bar chart"
+      "n": "bar chart",
+      "z": "長條圖"
     },
     {
       "e": "📋",
-      "n": "clipboard"
+      "n": "clipboard",
+      "z": "剪貼板"
     },
     {
       "e": "📌",
-      "n": "pushpin"
+      "n": "pushpin",
+      "z": "圖釘"
     },
     {
       "e": "📍",
-      "n": "round pushpin"
+      "n": "round pushpin",
+      "z": "圓圖釘"
     },
     {
       "e": "📎",
-      "n": "paperclip"
+      "n": "paperclip",
+      "z": "迴紋針"
     },
     {
       "e": "🖇️",
-      "n": "linked paperclips"
+      "n": "linked paperclips",
+      "z": "迴紋針"
     },
     {
       "e": "📏",
-      "n": "straight ruler"
+      "n": "straight ruler",
+      "z": "直尺"
     },
     {
       "e": "📐",
-      "n": "triangular ruler"
+      "n": "triangular ruler",
+      "z": "三角尺"
     },
     {
       "e": "✂️",
-      "n": "scissors"
+      "n": "scissors",
+      "z": "剪刀"
     },
     {
       "e": "🗃️",
-      "n": "card file box"
+      "n": "card file box",
+      "z": "卡片盒"
     },
     {
       "e": "🗄️",
-      "n": "file cabinet"
+      "n": "file cabinet",
+      "z": "檔案櫃"
     },
     {
       "e": "🗑️",
-      "n": "wastebasket"
+      "n": "wastebasket",
+      "z": "垃圾桶"
     },
     {
       "e": "🔒",
-      "n": "locked"
+      "n": "locked",
+      "z": "上鎖"
     },
     {
       "e": "🔓",
-      "n": "unlocked"
+      "n": "unlocked",
+      "z": "解鎖"
     },
     {
       "e": "🔏",
-      "n": "locked with pen"
+      "n": "locked with pen",
+      "z": "鎖定書寫"
     },
     {
       "e": "🔐",
-      "n": "locked with key"
+      "n": "locked with key",
+      "z": "鑰匙上鎖"
     },
     {
       "e": "🔑",
-      "n": "key"
+      "n": "key",
+      "z": "鑰匙"
     },
     {
       "e": "🗝️",
-      "n": "old key"
+      "n": "old key",
+      "z": "舊鑰匙"
     },
     {
       "e": "🔨",
-      "n": "hammer"
+      "n": "hammer",
+      "z": "槌子"
     },
     {
       "e": "🪓",
-      "n": "axe"
+      "n": "axe",
+      "z": "斧頭"
     },
     {
       "e": "⛏️",
-      "n": "pick"
+      "n": "pick",
+      "z": "鎬"
     },
     {
       "e": "⚒️",
-      "n": "hammer and pick"
+      "n": "hammer and pick",
+      "z": "錘鎬"
     },
     {
       "e": "🛠️",
-      "n": "hammer and wrench"
+      "n": "hammer and wrench",
+      "z": "錘與扳手"
     },
     {
       "e": "🗡️",
-      "n": "dagger"
+      "n": "dagger",
+      "z": "匕首"
     },
     {
       "e": "⚔️",
-      "n": "crossed swords"
+      "n": "crossed swords",
+      "z": "交叉劍"
     },
     {
       "e": "💣",
-      "n": "bomb"
+      "n": "bomb",
+      "z": "炸彈"
     },
     {
       "e": "🪃",
-      "n": "boomerang"
+      "n": "boomerang",
+      "z": "迴力鏢"
     },
     {
       "e": "🏹",
-      "n": "bow and arrow"
+      "n": "bow and arrow",
+      "z": "弓箭"
     },
     {
       "e": "🛡️",
-      "n": "shield"
+      "n": "shield",
+      "z": "盾牌"
     },
     {
       "e": "🪚",
-      "n": "carpentry saw"
+      "n": "carpentry saw",
+      "z": "木工鋸"
     },
     {
       "e": "🔧",
-      "n": "wrench"
+      "n": "wrench",
+      "z": "扳手"
     },
     {
       "e": "🪛",
-      "n": "screwdriver"
+      "n": "screwdriver",
+      "z": "螺絲起子"
     },
     {
       "e": "🔩",
-      "n": "nut and bolt"
+      "n": "nut and bolt",
+      "z": "螺帽與螺栓"
     },
     {
       "e": "⚙️",
-      "n": "gear"
+      "n": "gear",
+      "z": "齒輪"
     },
     {
       "e": "🗜️",
-      "n": "clamp"
+      "n": "clamp",
+      "z": "夾具"
     },
     {
       "e": "⚖️",
-      "n": "balance scale"
+      "n": "balance scale",
+      "z": "天平"
     },
     {
       "e": "🦯",
-      "n": "white cane"
+      "n": "white cane",
+      "z": "白手杖"
     },
     {
       "e": "🔗",
-      "n": "link"
+      "n": "link",
+      "z": "連結"
     },
     {
       "e": "⛓️",
-      "n": "chains"
+      "n": "chains",
+      "z": "鎖鏈"
     },
     {
       "e": "🪝",
-      "n": "hook"
+      "n": "hook",
+      "z": "釣鉤"
     },
     {
       "e": "🧰",
-      "n": "toolbox"
+      "n": "toolbox",
+      "z": "工具箱"
     },
     {
       "e": "🧲",
-      "n": "magnet"
+      "n": "magnet",
+      "z": "磁鐵"
     },
     {
       "e": "🪜",
-      "n": "ladder"
+      "n": "ladder",
+      "z": "梯子"
     },
     {
       "e": "⚗️",
-      "n": "alembic"
+      "n": "alembic",
+      "z": "蒸餾器"
     },
     {
       "e": "🧪",
-      "n": "test tube"
+      "n": "test tube",
+      "z": "試管"
     },
     {
       "e": "🧫",
-      "n": "petri dish"
+      "n": "petri dish",
+      "z": "培養皿"
     },
     {
       "e": "🧬",
-      "n": "dna"
+      "n": "dna",
+      "z": "DNA"
     },
     {
       "e": "🔬",
-      "n": "microscope"
+      "n": "microscope",
+      "z": "顯微鏡"
     },
     {
       "e": "🔭",
-      "n": "telescope"
+      "n": "telescope",
+      "z": "望遠鏡"
     },
     {
       "e": "📡",
-      "n": "satellite antenna"
+      "n": "satellite antenna",
+      "z": "衛星天線"
     },
     {
       "e": "💉",
-      "n": "syringe"
+      "n": "syringe",
+      "z": "針筒"
     },
     {
       "e": "🩸",
-      "n": "drop of blood"
+      "n": "drop of blood",
+      "z": "血滴"
     },
     {
       "e": "💊",
-      "n": "pill"
+      "n": "pill",
+      "z": "藥丸"
     },
     {
       "e": "🩹",
-      "n": "adhesive bandage"
+      "n": "adhesive bandage",
+      "z": "OK繃"
     },
     {
       "e": "🩼",
-      "n": "crutch"
+      "n": "crutch",
+      "z": "拐杖"
     },
     {
       "e": "🩺",
-      "n": "stethoscope"
+      "n": "stethoscope",
+      "z": "聽診器"
     },
     {
       "e": "🩻",
-      "n": "x-ray"
+      "n": "x-ray",
+      "z": "X光"
     },
     {
       "e": "🚪",
-      "n": "door"
+      "n": "door",
+      "z": "門"
     },
     {
       "e": "🛗",
-      "n": "elevator"
+      "n": "elevator",
+      "z": "電梯"
     },
     {
       "e": "🪞",
-      "n": "mirror"
+      "n": "mirror",
+      "z": "鏡子"
     },
     {
       "e": "🪟",
-      "n": "window"
+      "n": "window",
+      "z": "窗戶"
     },
     {
       "e": "🛏️",
-      "n": "bed"
+      "n": "bed",
+      "z": "床"
     },
     {
       "e": "🛋️",
-      "n": "couch and lamp"
+      "n": "couch and lamp",
+      "z": "沙發與台燈"
     },
     {
       "e": "🪑",
-      "n": "chair"
+      "n": "chair",
+      "z": "椅子"
     },
     {
       "e": "🚽",
-      "n": "toilet"
+      "n": "toilet",
+      "z": "馬桶"
     },
     {
       "e": "🪠",
-      "n": "plunger"
+      "n": "plunger",
+      "z": "通管塞"
     },
     {
       "e": "🚿",
-      "n": "shower"
+      "n": "shower",
+      "z": "蓮蓬頭"
     },
     {
       "e": "🛁",
-      "n": "bathtub"
+      "n": "bathtub",
+      "z": "浴缸"
     },
     {
       "e": "🪤",
-      "n": "mouse trap"
+      "n": "mouse trap",
+      "z": "捕鼠夾"
     },
     {
       "e": "🪒",
-      "n": "razor"
+      "n": "razor",
+      "z": "刮胡刀"
     },
     {
       "e": "🧴",
-      "n": "lotion bottle"
+      "n": "lotion bottle",
+      "z": "乳液瓶"
     },
     {
       "e": "🧷",
-      "n": "safety pin"
+      "n": "safety pin",
+      "z": "安全別针"
     },
     {
       "e": "🧹",
-      "n": "broom"
+      "n": "broom",
+      "z": "掃帚"
     },
     {
       "e": "🧺",
-      "n": "basket"
+      "n": "basket",
+      "z": "籃子"
     },
     {
       "e": "🧻",
-      "n": "roll of paper"
+      "n": "roll of paper",
+      "z": "衛生紙"
     },
     {
       "e": "🪣",
-      "n": "bucket"
+      "n": "bucket",
+      "z": "水桶"
     },
     {
       "e": "🧼",
-      "n": "soap"
+      "n": "soap",
+      "z": "肥皂"
     },
     {
       "e": "🫧",
-      "n": "bubbles"
+      "n": "bubbles",
+      "z": "泡泡"
     },
     {
       "e": "🪥",
-      "n": "toothbrush"
+      "n": "toothbrush",
+      "z": "牙刷"
     },
     {
       "e": "🧽",
-      "n": "sponge"
+      "n": "sponge",
+      "z": "海棉"
     },
     {
       "e": "🧯",
-      "n": "fire extinguisher"
+      "n": "fire extinguisher",
+      "z": "滅火器"
     },
     {
       "e": "🛒",
-      "n": "shopping cart"
+      "n": "shopping cart",
+      "z": "手推車"
     },
     {
       "e": "🚬",
-      "n": "cigarette"
+      "n": "cigarette",
+      "z": "香菸"
     },
     {
       "e": "⚰️",
-      "n": "coffin"
+      "n": "coffin",
+      "z": "棺材"
     },
     {
       "e": "🪦",
-      "n": "headstone"
+      "n": "headstone",
+      "z": "墓碑"
     },
     {
       "e": "⚱️",
-      "n": "funeral urn"
+      "n": "funeral urn",
+      "z": "骨灰罈"
     },
     {
       "e": "🧿",
-      "n": "nazar amulet"
+      "n": "nazar amulet",
+      "z": "藍眼護身符"
     },
     {
       "e": "🪬",
-      "n": "hamsa"
+      "n": "hamsa",
+      "z": "漢西手章"
     },
     {
       "e": "🗿",
-      "n": "moai"
+      "n": "moai",
+      "z": "摩艾石像"
     },
     {
       "e": "🪧",
-      "n": "placard"
+      "n": "placard",
+      "z": "看板"
     },
     {
       "e": "🪪",
-      "n": "identification card"
+      "n": "identification card",
+      "z": "識別證"
     }
   ]
 }

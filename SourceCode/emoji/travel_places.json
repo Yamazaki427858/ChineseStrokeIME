@@ -4,875 +4,1093 @@
   "emojis": [
     {
       "e": "🌍",
-      "n": "globe showing Europe-Africa"
+      "n": "globe showing Europe-Africa",
+      "z": "歐非地圖"
     },
     {
       "e": "🌎",
-      "n": "globe showing Americas"
+      "n": "globe showing Americas",
+      "z": "美洲地圖"
     },
     {
       "e": "🌏",
-      "n": "globe showing Asia-Australia"
+      "n": "globe showing Asia-Australia",
+      "z": "亞洲大洋洲地圖"
     },
     {
       "e": "🌐",
-      "n": "globe with meridians"
+      "n": "globe with meridians",
+      "z": "經緯地球儀"
     },
     {
       "e": "🗺️",
-      "n": "world map"
+      "n": "world map",
+      "z": "世界地圖"
     },
     {
       "e": "🗾",
-      "n": "map of Japan"
+      "n": "map of Japan",
+      "z": "日本地圖"
     },
     {
       "e": "🧭",
-      "n": "compass"
+      "n": "compass",
+      "z": "指南針"
     },
     {
       "e": "🏔️",
-      "n": "snow-capped mountain"
+      "n": "snow-capped mountain",
+      "z": "雪山"
     },
     {
       "e": "⛰️",
-      "n": "mountain"
+      "n": "mountain",
+      "z": "山"
     },
     {
       "e": "🌋",
-      "n": "volcano"
+      "n": "volcano",
+      "z": "火山"
     },
     {
       "e": "🗻",
-      "n": "mount fuji"
+      "n": "mount fuji",
+      "z": "富士山"
     },
     {
       "e": "🏕️",
-      "n": "camping"
+      "n": "camping",
+      "z": "露營"
     },
     {
       "e": "🏖️",
-      "n": "beach with umbrella"
+      "n": "beach with umbrella",
+      "z": "沙灘傘"
     },
     {
       "e": "🏜️",
-      "n": "desert"
+      "n": "desert",
+      "z": "沙漠"
     },
     {
       "e": "🏝️",
-      "n": "desert island"
+      "n": "desert island",
+      "z": "荒島"
     },
     {
       "e": "🏞️",
-      "n": "national park"
+      "n": "national park",
+      "z": "國家公園"
     },
     {
       "e": "🏟️",
-      "n": "stadium"
+      "n": "stadium",
+      "z": "體育场"
     },
     {
       "e": "🏛️",
-      "n": "classical building"
+      "n": "classical building",
+      "z": "古典建築"
     },
     {
       "e": "🏗️",
-      "n": "building construction"
+      "n": "building construction",
+      "z": "施工中建築"
     },
     {
       "e": "🧱",
-      "n": "brick"
+      "n": "brick",
+      "z": "磚頭"
     },
     {
       "e": "🪨",
-      "n": "rock"
+      "n": "rock",
+      "z": "岩石"
     },
     {
       "e": "🪵",
-      "n": "wood"
+      "n": "wood",
+      "z": "木材"
     },
     {
       "e": "🛖",
-      "n": "hut"
+      "n": "hut",
+      "z": "茅屋"
     },
     {
       "e": "🏘️",
-      "n": "houses"
+      "n": "houses",
+      "z": "房屋"
     },
     {
       "e": "🏚️",
-      "n": "derelict house"
+      "n": "derelict house",
+      "z": "破屋"
     },
     {
       "e": "🏠",
-      "n": "house"
+      "n": "house",
+      "z": "房子"
     },
     {
       "e": "🏡",
-      "n": "house with garden"
+      "n": "house with garden",
+      "z": "帶花園的房子"
     },
     {
       "e": "🏢",
-      "n": "office building"
+      "n": "office building",
+      "z": "辦公大樓"
     },
     {
       "e": "🏣",
-      "n": "Japanese post office"
+      "n": "Japanese post office",
+      "z": "日式郵局"
     },
     {
       "e": "🏤",
-      "n": "post office"
+      "n": "post office",
+      "z": "郵局"
     },
     {
       "e": "🏥",
-      "n": "hospital"
+      "n": "hospital",
+      "z": "醫院"
     },
     {
       "e": "🏦",
-      "n": "bank"
+      "n": "bank",
+      "z": "銀行"
     },
     {
       "e": "🏨",
-      "n": "hotel"
+      "n": "hotel",
+      "z": "酒店"
     },
     {
       "e": "🏩",
-      "n": "love hotel"
+      "n": "love hotel",
+      "z": "汽車旅館"
     },
     {
       "e": "🏪",
-      "n": "convenience store"
+      "n": "convenience store",
+      "z": "便利商店"
     },
     {
       "e": "🏫",
-      "n": "school"
+      "n": "school",
+      "z": "學校"
     },
     {
       "e": "🏬",
-      "n": "department store"
+      "n": "department store",
+      "z": "百貨公司"
     },
     {
       "e": "🏭",
-      "n": "factory"
+      "n": "factory",
+      "z": "工廠"
     },
     {
       "e": "🏯",
-      "n": "Japanese castle"
+      "n": "Japanese castle",
+      "z": "日式城堡"
     },
     {
       "e": "🏰",
-      "n": "castle"
+      "n": "castle",
+      "z": "城堡"
     },
     {
       "e": "💒",
-      "n": "wedding"
+      "n": "wedding",
+      "z": "婚禮"
     },
     {
       "e": "🗼",
-      "n": "Tokyo tower"
+      "n": "Tokyo tower",
+      "z": "東京鐵塔"
     },
     {
       "e": "🗽",
-      "n": "Statue of Liberty"
+      "n": "Statue of Liberty",
+      "z": "自由女神像"
     },
     {
       "e": "⛪",
-      "n": "church"
+      "n": "church",
+      "z": "教堂"
     },
     {
       "e": "🕌",
-      "n": "mosque"
+      "n": "mosque",
+      "z": "清真寺"
     },
     {
       "e": "🛕",
-      "n": "hindu temple"
+      "n": "hindu temple",
+      "z": "印度神廟"
     },
     {
       "e": "🕍",
-      "n": "synagogue"
+      "n": "synagogue",
+      "z": "猶太教堂"
     },
     {
       "e": "⛩️",
-      "n": "shinto shrine"
+      "n": "shinto shrine",
+      "z": "神社"
     },
     {
       "e": "🕋",
-      "n": "kaaba"
+      "n": "kaaba",
+      "z": "克爾白"
     },
     {
       "e": "⛲",
-      "n": "fountain"
+      "n": "fountain",
+      "z": "噴泉"
     },
     {
       "e": "⛺",
-      "n": "tent"
+      "n": "tent",
+      "z": "帳篷"
     },
     {
       "e": "🌁",
-      "n": "foggy"
+      "n": "foggy",
+      "z": "有霧"
     },
     {
       "e": "🌃",
-      "n": "night with stars"
+      "n": "night with stars",
+      "z": "星夜"
     },
     {
       "e": "🏙️",
-      "n": "cityscape"
+      "n": "cityscape",
+      "z": "市街景"
     },
     {
       "e": "🌄",
-      "n": "sunrise over mountains"
+      "n": "sunrise over mountains",
+      "z": "山間日出"
     },
     {
       "e": "🌅",
-      "n": "sunrise"
+      "n": "sunrise",
+      "z": "日出"
     },
     {
       "e": "🌆",
-      "n": "cityscape at dusk"
+      "n": "cityscape at dusk",
+      "z": "黃昏市街景"
     },
     {
       "e": "🌇",
-      "n": "sunset"
+      "n": "sunset",
+      "z": "日落"
     },
     {
       "e": "🌉",
-      "n": "bridge at night"
+      "n": "bridge at night",
+      "z": "夜橋"
     },
     {
       "e": "♨️",
-      "n": "hot springs"
+      "n": "hot springs",
+      "z": "溫泉"
     },
     {
       "e": "🎠",
-      "n": "carousel horse"
+      "n": "carousel horse",
+      "z": "旋轉木馬"
     },
     {
       "e": "🛝",
-      "n": "playground slide"
+      "n": "playground slide",
+      "z": "溜滑梯"
     },
     {
       "e": "🎡",
-      "n": "ferris wheel"
+      "n": "ferris wheel",
+      "z": "摩天輪"
     },
     {
       "e": "🎢",
-      "n": "roller coaster"
+      "n": "roller coaster",
+      "z": "雲霄飛車"
     },
     {
       "e": "💈",
-      "n": "barber pole"
+      "n": "barber pole",
+      "z": "理髮轉柱"
     },
     {
       "e": "🎪",
-      "n": "circus tent"
+      "n": "circus tent",
+      "z": "馬戲團帳篷"
     },
     {
       "e": "🚂",
-      "n": "locomotive"
+      "n": "locomotive",
+      "z": "火車頭"
     },
     {
       "e": "🚃",
-      "n": "railway car"
+      "n": "railway car",
+      "z": "火車車廂"
     },
     {
       "e": "🚄",
-      "n": "high-speed train"
+      "n": "high-speed train",
+      "z": "高速列車"
     },
     {
       "e": "🚅",
-      "n": "bullet train"
+      "n": "bullet train",
+      "z": "子彈列車"
     },
     {
       "e": "🚆",
-      "n": "train"
+      "n": "train",
+      "z": "火車"
     },
     {
       "e": "🚇",
-      "n": "metro"
+      "n": "metro",
+      "z": "捷運"
     },
     {
       "e": "🚈",
-      "n": "light rail"
+      "n": "light rail",
+      "z": "輕軌"
     },
     {
       "e": "🚉",
-      "n": "station"
+      "n": "station",
+      "z": "車站"
     },
     {
       "e": "🚊",
-      "n": "tram"
+      "n": "tram",
+      "z": "路面電車"
     },
     {
       "e": "🚝",
-      "n": "monorail"
+      "n": "monorail",
+      "z": "單軌列車"
     },
     {
       "e": "🚞",
-      "n": "mountain railway"
+      "n": "mountain railway",
+      "z": "山路火車"
     },
     {
       "e": "🚋",
-      "n": "tram car"
+      "n": "tram car",
+      "z": "電車"
     },
     {
       "e": "🚌",
-      "n": "bus"
+      "n": "bus",
+      "z": "巴士"
     },
     {
       "e": "🚍",
-      "n": "oncoming bus"
+      "n": "oncoming bus",
+      "z": "迎面巴士"
     },
     {
       "e": "🚎",
-      "n": "trolleybus"
+      "n": "trolleybus",
+      "z": "無軌電車"
     },
     {
       "e": "🚐",
-      "n": "minibus"
+      "n": "minibus",
+      "z": "小巴"
     },
     {
       "e": "🚑",
-      "n": "ambulance"
+      "n": "ambulance",
+      "z": "救護車"
     },
     {
       "e": "🚒",
-      "n": "fire engine"
+      "n": "fire engine",
+      "z": "消防車"
     },
     {
       "e": "🚓",
-      "n": "police car"
+      "n": "police car",
+      "z": "警車"
     },
     {
       "e": "🚔",
-      "n": "oncoming police car"
+      "n": "oncoming police car",
+      "z": "迎面警車"
     },
     {
       "e": "🚕",
-      "n": "taxi"
+      "n": "taxi",
+      "z": "計程車"
     },
     {
       "e": "🚖",
-      "n": "oncoming taxi"
+      "n": "oncoming taxi",
+      "z": "迎面計程車"
     },
     {
       "e": "🚗",
-      "n": "automobile"
+      "n": "automobile",
+      "z": "汽車"
     },
     {
       "e": "🚘",
-      "n": "oncoming automobile"
+      "n": "oncoming automobile",
+      "z": "迎面汽車"
     },
     {
       "e": "🚙",
-      "n": "sport utility vehicle"
+      "n": "sport utility vehicle",
+      "z": "休旅車"
     },
     {
       "e": "🛻",
-      "n": "pickup truck"
+      "n": "pickup truck",
+      "z": "小貨卡"
     },
     {
       "e": "🚚",
-      "n": "delivery truck"
+      "n": "delivery truck",
+      "z": "貨卡車"
     },
     {
       "e": "🚛",
-      "n": "articulated lorry"
+      "n": "articulated lorry",
+      "z": "拖曳卡車"
     },
     {
       "e": "🚜",
-      "n": "tractor"
+      "n": "tractor",
+      "z": "曳引機"
     },
     {
       "e": "🏎️",
-      "n": "racing car"
+      "n": "racing car",
+      "z": "賽車"
     },
     {
       "e": "🏍️",
-      "n": "motorcycle"
+      "n": "motorcycle",
+      "z": "重機"
     },
     {
       "e": "🛵",
-      "n": "motor scooter"
+      "n": "motor scooter",
+      "z": "摩托速克達"
     },
     {
       "e": "🦽",
-      "n": "manual wheelchair"
+      "n": "manual wheelchair",
+      "z": "手動輪椅"
     },
     {
       "e": "🦼",
-      "n": "motorized wheelchair"
+      "n": "motorized wheelchair",
+      "z": "電動輪椅"
     },
     {
       "e": "🛺",
-      "n": "auto rickshaw"
+      "n": "auto rickshaw",
+      "z": "三輪機車"
     },
     {
       "e": "🚲",
-      "n": "bicycle"
+      "n": "bicycle",
+      "z": "自行車"
     },
     {
       "e": "🛴",
-      "n": "kick scooter"
+      "n": "kick scooter",
+      "z": "滑板車"
     },
     {
       "e": "🛹",
-      "n": "skateboard"
+      "n": "skateboard",
+      "z": "滑板"
     },
     {
       "e": "🛼",
-      "n": "roller skate"
+      "n": "roller skate",
+      "z": "四輪溜冰鞋"
     },
     {
       "e": "🚏",
-      "n": "bus stop"
+      "n": "bus stop",
+      "z": "公車站"
     },
     {
       "e": "🛣️",
-      "n": "motorway"
+      "n": "motorway",
+      "z": "高速公路"
     },
     {
       "e": "🛤️",
-      "n": "railway track"
+      "n": "railway track",
+      "z": "鐵軌"
     },
     {
       "e": "🛢️",
-      "n": "oil drum"
+      "n": "oil drum",
+      "z": "油桶"
     },
     {
       "e": "⛽",
-      "n": "fuel pump"
+      "n": "fuel pump",
+      "z": "加油泵"
     },
     {
       "e": "🛞",
-      "n": "wheel"
+      "n": "wheel",
+      "z": "車輪"
     },
     {
       "e": "🚨",
-      "n": "police car light"
+      "n": "police car light",
+      "z": "警車燈"
     },
     {
       "e": "🚥",
-      "n": "horizontal traffic light"
+      "n": "horizontal traffic light",
+      "z": "橫向紅綠燈"
     },
     {
       "e": "🚦",
-      "n": "vertical traffic light"
+      "n": "vertical traffic light",
+      "z": "直向紅綠燈"
     },
     {
       "e": "🛑",
-      "n": "stop sign"
+      "n": "stop sign",
+      "z": "停止標誌"
     },
     {
       "e": "🚧",
-      "n": "construction"
+      "n": "construction",
+      "z": "施工"
     },
     {
       "e": "⚓",
-      "n": "anchor"
+      "n": "anchor",
+      "z": "船錨"
     },
     {
       "e": "🛟",
-      "n": "ring buoy"
+      "n": "ring buoy",
+      "z": "救生圈"
     },
     {
       "e": "⛵",
-      "n": "sailboat"
+      "n": "sailboat",
+      "z": "帆船"
     },
     {
       "e": "🛶",
-      "n": "canoe"
+      "n": "canoe",
+      "z": "獨木舟"
     },
     {
       "e": "🚤",
-      "n": "speedboat"
+      "n": "speedboat",
+      "z": "高速快艇"
     },
     {
       "e": "🛳️",
-      "n": "passenger ship"
+      "n": "passenger ship",
+      "z": "客輪"
     },
     {
       "e": "⛴️",
-      "n": "ferry"
+      "n": "ferry",
+      "z": "渡輪"
     },
     {
       "e": "🛥️",
-      "n": "motor boat"
+      "n": "motor boat",
+      "z": "快艇"
     },
     {
       "e": "🚢",
-      "n": "ship"
+      "n": "ship",
+      "z": "船"
     },
     {
       "e": "✈️",
-      "n": "airplane"
+      "n": "airplane",
+      "z": "飛機"
     },
     {
       "e": "🛩️",
-      "n": "small airplane"
+      "n": "small airplane",
+      "z": "小飛機"
     },
     {
       "e": "🛫",
-      "n": "airplane departure"
+      "n": "airplane departure",
+      "z": "飛機起飛"
     },
     {
       "e": "🛬",
-      "n": "airplane arrival"
+      "n": "airplane arrival",
+      "z": "飛機抵達"
     },
     {
       "e": "🪂",
-      "n": "parachute"
+      "n": "parachute",
+      "z": "降落傘"
     },
     {
       "e": "💺",
-      "n": "seat"
+      "n": "seat",
+      "z": "座位"
     },
     {
       "e": "🚁",
-      "n": "helicopter"
+      "n": "helicopter",
+      "z": "直昇機"
     },
     {
       "e": "🚟",
-      "n": "suspension railway"
+      "n": "suspension railway",
+      "z": "懸索纜車"
     },
     {
       "e": "🚠",
-      "n": "mountain cableway"
+      "n": "mountain cableway",
+      "z": "登山纜車"
     },
     {
       "e": "🚡",
-      "n": "aerial tramway"
+      "n": "aerial tramway",
+      "z": "高空纜車"
     },
     {
       "e": "🛰️",
-      "n": "satellite"
+      "n": "satellite",
+      "z": "衛星"
     },
     {
       "e": "🚀",
-      "n": "rocket"
+      "n": "rocket",
+      "z": "火箭"
     },
     {
       "e": "🛸",
-      "n": "flying saucer"
+      "n": "flying saucer",
+      "z": "飛碟"
     },
     {
       "e": "🛎️",
-      "n": "bellhop bell"
+      "n": "bellhop bell",
+      "z": "行李鈴"
     },
     {
       "e": "🧳",
-      "n": "luggage"
+      "n": "luggage",
+      "z": "行李"
     },
     {
       "e": "⌛",
-      "n": "hourglass done"
+      "n": "hourglass done",
+      "z": "沙漏（已完成）"
     },
     {
       "e": "⏳",
-      "n": "hourglass not done"
+      "n": "hourglass not done",
+      "z": "沙漏（未完成）"
     },
     {
       "e": "⌚",
-      "n": "watch"
+      "n": "watch",
+      "z": "手表"
     },
     {
       "e": "⏰",
-      "n": "alarm clock"
+      "n": "alarm clock",
+      "z": "鬧鐘"
     },
     {
       "e": "⏱️",
-      "n": "stopwatch"
+      "n": "stopwatch",
+      "z": "碼表"
     },
     {
       "e": "⏲️",
-      "n": "timer clock"
+      "n": "timer clock",
+      "z": "計時器"
     },
     {
       "e": "🕰️",
-      "n": "mantelpiece clock"
+      "n": "mantelpiece clock",
+      "z": "壁爐時鐘"
     },
     {
       "e": "🕛",
-      "n": "twelve o’clock"
+      "n": "twelve o’clock",
+      "z": "十二點"
     },
     {
       "e": "🕧",
-      "n": "twelve-thirty"
+      "n": "twelve-thirty",
+      "z": "十二點半"
     },
     {
       "e": "🕐",
-      "n": "one o’clock"
+      "n": "one o’clock",
+      "z": "一點"
     },
     {
       "e": "🕜",
-      "n": "one-thirty"
+      "n": "one-thirty",
+      "z": "一點半"
     },
     {
       "e": "🕑",
-      "n": "two o’clock"
+      "n": "two o’clock",
+      "z": "二點"
     },
     {
       "e": "🕝",
-      "n": "two-thirty"
+      "n": "two-thirty",
+      "z": "二點半"
     },
     {
       "e": "🕒",
-      "n": "three o’clock"
+      "n": "three o’clock",
+      "z": "三點"
     },
     {
       "e": "🕞",
-      "n": "three-thirty"
+      "n": "three-thirty",
+      "z": "三點半"
     },
     {
       "e": "🕓",
-      "n": "four o’clock"
+      "n": "four o’clock",
+      "z": "四點"
     },
     {
       "e": "🕟",
-      "n": "four-thirty"
+      "n": "four-thirty",
+      "z": "四點半"
     },
     {
       "e": "🕔",
-      "n": "five o’clock"
+      "n": "five o’clock",
+      "z": "五點"
     },
     {
       "e": "🕠",
-      "n": "five-thirty"
+      "n": "five-thirty",
+      "z": "五點半"
     },
     {
       "e": "🕕",
-      "n": "six o’clock"
+      "n": "six o’clock",
+      "z": "六點"
     },
     {
       "e": "🕡",
-      "n": "six-thirty"
+      "n": "six-thirty",
+      "z": "六點半"
     },
     {
       "e": "🕖",
-      "n": "seven o’clock"
+      "n": "seven o’clock",
+      "z": "七點"
     },
     {
       "e": "🕢",
-      "n": "seven-thirty"
+      "n": "seven-thirty",
+      "z": "七點半"
     },
     {
       "e": "🕗",
-      "n": "eight o’clock"
+      "n": "eight o’clock",
+      "z": "八點"
     },
     {
       "e": "🕣",
-      "n": "eight-thirty"
+      "n": "eight-thirty",
+      "z": "八點半"
     },
     {
       "e": "🕘",
-      "n": "nine o’clock"
+      "n": "nine o’clock",
+      "z": "九點"
     },
     {
       "e": "🕤",
-      "n": "nine-thirty"
+      "n": "nine-thirty",
+      "z": "九點半"
     },
     {
       "e": "🕙",
-      "n": "ten o’clock"
+      "n": "ten o’clock",
+      "z": "十點"
     },
     {
       "e": "🕥",
-      "n": "ten-thirty"
+      "n": "ten-thirty",
+      "z": "十點半"
     },
     {
       "e": "🕚",
-      "n": "eleven o’clock"
+      "n": "eleven o’clock",
+      "z": "十一點"
     },
     {
       "e": "🕦",
-      "n": "eleven-thirty"
+      "n": "eleven-thirty",
+      "z": "十一點半"
     },
     {
       "e": "🌑",
-      "n": "new moon"
+      "n": "new moon",
+      "z": "新月"
     },
     {
       "e": "🌒",
-      "n": "waxing crescent moon"
+      "n": "waxing crescent moon",
+      "z": "娥眉月"
     },
     {
       "e": "🌓",
-      "n": "first quarter moon"
+      "n": "first quarter moon",
+      "z": "上弦月"
     },
     {
       "e": "🌔",
-      "n": "waxing gibbous moon"
+      "n": "waxing gibbous moon",
+      "z": "盈凸月"
     },
     {
       "e": "🌕",
-      "n": "full moon"
+      "n": "full moon",
+      "z": "滿月"
     },
     {
       "e": "🌖",
-      "n": "waning gibbous moon"
+      "n": "waning gibbous moon",
+      "z": "虧凸月"
     },
     {
       "e": "🌗",
-      "n": "last quarter moon"
+      "n": "last quarter moon",
+      "z": "下弦月"
     },
     {
       "e": "🌘",
-      "n": "waning crescent moon"
+      "n": "waning crescent moon",
+      "z": "殘月"
     },
     {
       "e": "🌙",
-      "n": "crescent moon"
+      "n": "crescent moon",
+      "z": "弦月"
     },
     {
       "e": "🌚",
-      "n": "new moon face"
+      "n": "new moon face",
+      "z": "新月臉"
     },
     {
       "e": "🌛",
-      "n": "first quarter moon face"
+      "n": "first quarter moon face",
+      "z": "上弦月臉"
     },
     {
       "e": "🌜",
-      "n": "last quarter moon face"
+      "n": "last quarter moon face",
+      "z": "下弦月臉"
     },
     {
       "e": "🌡️",
-      "n": "thermometer"
+      "n": "thermometer",
+      "z": "體溫計"
     },
     {
       "e": "☀️",
-      "n": "sun"
+      "n": "sun",
+      "z": "太陽"
     },
     {
       "e": "🌝",
-      "n": "full moon face"
+      "n": "full moon face",
+      "z": "滿月臉"
     },
     {
       "e": "🌞",
-      "n": "sun with face"
+      "n": "sun with face",
+      "z": "太陽臉"
     },
     {
       "e": "🪐",
-      "n": "ringed planet"
+      "n": "ringed planet",
+      "z": "星環行星"
     },
     {
       "e": "⭐",
-      "n": "star"
+      "n": "star",
+      "z": "星星"
     },
     {
       "e": "🌟",
-      "n": "glowing star"
+      "n": "glowing star",
+      "z": "閃亮星星"
     },
     {
       "e": "🌠",
-      "n": "shooting star"
+      "n": "shooting star",
+      "z": "流星"
     },
     {
       "e": "🌌",
-      "n": "milky way"
+      "n": "milky way",
+      "z": "銀河"
     },
     {
       "e": "☁️",
-      "n": "cloud"
+      "n": "cloud",
+      "z": "雲"
     },
     {
       "e": "⛅",
-      "n": "sun behind cloud"
+      "n": "sun behind cloud",
+      "z": "多雲時晴"
     },
     {
       "e": "⛈️",
-      "n": "cloud with lightning and rain"
+      "n": "cloud with lightning and rain",
+      "z": "雷雨雲"
     },
     {
       "e": "🌤️",
-      "n": "sun behind small cloud"
+      "n": "sun behind small cloud",
+      "z": "局部多雲"
     },
     {
       "e": "🌥️",
-      "n": "sun behind large cloud"
+      "n": "sun behind large cloud",
+      "z": "多雲（大雲）"
     },
     {
       "e": "🌦️",
-      "n": "sun behind rain cloud"
+      "n": "sun behind rain cloud",
+      "z": "陣雨"
     },
     {
       "e": "🌧️",
-      "n": "cloud with rain"
+      "n": "cloud with rain",
+      "z": "雨雲"
     },
     {
       "e": "🌨️",
-      "n": "cloud with snow"
+      "n": "cloud with snow",
+      "z": "下雪雲"
     },
     {
       "e": "🌩️",
-      "n": "cloud with lightning"
+      "n": "cloud with lightning",
+      "z": "打雷雲"
     },
     {
       "e": "🌪️",
-      "n": "tornado"
+      "n": "tornado",
+      "z": "龍捲風"
     },
     {
       "e": "🌫️",
-      "n": "fog"
+      "n": "fog",
+      "z": "霧"
     },
     {
       "e": "🌬️",
-      "n": "wind face"
+      "n": "wind face",
+      "z": "風臉"
     },
     {
       "e": "🌀",
-      "n": "cyclone"
+      "n": "cyclone",
+      "z": "氣旋"
     },
     {
       "e": "🌈",
-      "n": "rainbow"
+      "n": "rainbow",
+      "z": "虹"
     },
     {
       "e": "🌂",
-      "n": "closed umbrella"
+      "n": "closed umbrella",
+      "z": "收合的傘"
     },
     {
       "e": "☂️",
-      "n": "umbrella"
+      "n": "umbrella",
+      "z": "雨傘"
     },
     {
       "e": "☔",
-      "n": "umbrella with rain drops"
+      "n": "umbrella with rain drops",
+      "z": "帶雨滴的傘"
     },
     {
       "e": "⛱️",
-      "n": "umbrella on ground"
+      "n": "umbrella on ground",
+      "z": "地上的傘"
     },
     {
       "e": "⚡",
-      "n": "high voltage"
+      "n": "high voltage",
+      "z": "高電壓"
     },
     {
       "e": "❄️",
-      "n": "snowflake"
+      "n": "snowflake",
+      "z": "雪花"
     },
     {
       "e": "☃️",
-      "n": "snowman"
+      "n": "snowman",
+      "z": "雪人"
     },
     {
       "e": "⛄",
-      "n": "snowman without snow"
+      "n": "snowman without snow",
+      "z": "旱雪人"
     },
     {
       "e": "☄️",
-      "n": "comet"
+      "n": "comet",
+      "z": "彗星"
     },
     {
       "e": "🔥",
-      "n": "fire"
+      "n": "fire",
+      "z": "火"
     },
     {
       "e": "💧",
-      "n": "droplet"
+      "n": "droplet",
+      "z": "水滴"
     },
     {
       "e": "🌊",
-      "n": "water wave"
+      "n": "water wave",
+      "z": "水波"
     }
   ]
 }
