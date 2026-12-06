@@ -3,658 +3,876 @@
   "label_zh": "旅行",
   "emojis": [
     {
-      "e": "🌍"
+      "e": "🌍",
+      "n": "globe showing Europe-Africa"
     },
     {
-      "e": "🌎"
+      "e": "🌎",
+      "n": "globe showing Americas"
     },
     {
-      "e": "🌏"
+      "e": "🌏",
+      "n": "globe showing Asia-Australia"
     },
     {
-      "e": "🌐"
+      "e": "🌐",
+      "n": "globe with meridians"
     },
     {
-      "e": "🗺️"
+      "e": "🗺️",
+      "n": "world map"
     },
     {
-      "e": "🗾"
+      "e": "🗾",
+      "n": "map of Japan"
     },
     {
-      "e": "🧭"
+      "e": "🧭",
+      "n": "compass"
     },
     {
-      "e": "🏔️"
+      "e": "🏔️",
+      "n": "snow-capped mountain"
     },
     {
-      "e": "⛰️"
+      "e": "⛰️",
+      "n": "mountain"
     },
     {
-      "e": "🌋"
+      "e": "🌋",
+      "n": "volcano"
     },
     {
-      "e": "🗻"
+      "e": "🗻",
+      "n": "mount fuji"
     },
     {
-      "e": "🏕️"
+      "e": "🏕️",
+      "n": "camping"
     },
     {
-      "e": "🏖️"
+      "e": "🏖️",
+      "n": "beach with umbrella"
     },
     {
-      "e": "🏜️"
+      "e": "🏜️",
+      "n": "desert"
     },
     {
-      "e": "🏝️"
+      "e": "🏝️",
+      "n": "desert island"
     },
     {
-      "e": "🏞️"
+      "e": "🏞️",
+      "n": "national park"
     },
     {
-      "e": "🏟️"
+      "e": "🏟️",
+      "n": "stadium"
     },
     {
-      "e": "🏛️"
+      "e": "🏛️",
+      "n": "classical building"
     },
     {
-      "e": "🏗️"
+      "e": "🏗️",
+      "n": "building construction"
     },
     {
-      "e": "🧱"
+      "e": "🧱",
+      "n": "brick"
     },
     {
-      "e": "🪨"
+      "e": "🪨",
+      "n": "rock"
     },
     {
-      "e": "🪵"
+      "e": "🪵",
+      "n": "wood"
     },
     {
-      "e": "🛖"
+      "e": "🛖",
+      "n": "hut"
     },
     {
-      "e": "🏘️"
+      "e": "🏘️",
+      "n": "houses"
     },
     {
-      "e": "🏚️"
+      "e": "🏚️",
+      "n": "derelict house"
     },
     {
-      "e": "🏠"
+      "e": "🏠",
+      "n": "house"
     },
     {
-      "e": "🏡"
+      "e": "🏡",
+      "n": "house with garden"
     },
     {
-      "e": "🏢"
+      "e": "🏢",
+      "n": "office building"
     },
     {
-      "e": "🏣"
+      "e": "🏣",
+      "n": "Japanese post office"
     },
     {
-      "e": "🏤"
+      "e": "🏤",
+      "n": "post office"
     },
     {
-      "e": "🏥"
+      "e": "🏥",
+      "n": "hospital"
     },
     {
-      "e": "🏦"
+      "e": "🏦",
+      "n": "bank"
     },
     {
-      "e": "🏨"
+      "e": "🏨",
+      "n": "hotel"
     },
     {
-      "e": "🏩"
+      "e": "🏩",
+      "n": "love hotel"
     },
     {
-      "e": "🏪"
+      "e": "🏪",
+      "n": "convenience store"
     },
     {
-      "e": "🏫"
+      "e": "🏫",
+      "n": "school"
     },
     {
-      "e": "🏬"
+      "e": "🏬",
+      "n": "department store"
     },
     {
-      "e": "🏭"
+      "e": "🏭",
+      "n": "factory"
     },
     {
-      "e": "🏯"
+      "e": "🏯",
+      "n": "Japanese castle"
     },
     {
-      "e": "🏰"
+      "e": "🏰",
+      "n": "castle"
     },
     {
-      "e": "💒"
+      "e": "💒",
+      "n": "wedding"
     },
     {
-      "e": "🗼"
+      "e": "🗼",
+      "n": "Tokyo tower"
     },
     {
-      "e": "🗽"
+      "e": "🗽",
+      "n": "Statue of Liberty"
     },
     {
-      "e": "⛪"
+      "e": "⛪",
+      "n": "church"
     },
     {
-      "e": "🕌"
+      "e": "🕌",
+      "n": "mosque"
     },
     {
-      "e": "🛕"
+      "e": "🛕",
+      "n": "hindu temple"
     },
     {
-      "e": "🕍"
+      "e": "🕍",
+      "n": "synagogue"
     },
     {
-      "e": "⛩️"
+      "e": "⛩️",
+      "n": "shinto shrine"
     },
     {
-      "e": "🕋"
+      "e": "🕋",
+      "n": "kaaba"
     },
     {
-      "e": "⛲"
+      "e": "⛲",
+      "n": "fountain"
     },
     {
-      "e": "⛺"
+      "e": "⛺",
+      "n": "tent"
     },
     {
-      "e": "🌁"
+      "e": "🌁",
+      "n": "foggy"
     },
     {
-      "e": "🌃"
+      "e": "🌃",
+      "n": "night with stars"
     },
     {
-      "e": "🏙️"
+      "e": "🏙️",
+      "n": "cityscape"
     },
     {
-      "e": "🌄"
+      "e": "🌄",
+      "n": "sunrise over mountains"
     },
     {
-      "e": "🌅"
+      "e": "🌅",
+      "n": "sunrise"
     },
     {
-      "e": "🌆"
+      "e": "🌆",
+      "n": "cityscape at dusk"
     },
     {
-      "e": "🌇"
+      "e": "🌇",
+      "n": "sunset"
     },
     {
-      "e": "🌉"
+      "e": "🌉",
+      "n": "bridge at night"
     },
     {
-      "e": "♨️"
+      "e": "♨️",
+      "n": "hot springs"
     },
     {
-      "e": "🎠"
+      "e": "🎠",
+      "n": "carousel horse"
     },
     {
-      "e": "🛝"
+      "e": "🛝",
+      "n": "playground slide"
     },
     {
-      "e": "🎡"
+      "e": "🎡",
+      "n": "ferris wheel"
     },
     {
-      "e": "🎢"
+      "e": "🎢",
+      "n": "roller coaster"
     },
     {
-      "e": "💈"
+      "e": "💈",
+      "n": "barber pole"
     },
     {
-      "e": "🎪"
+      "e": "🎪",
+      "n": "circus tent"
     },
     {
-      "e": "🚂"
+      "e": "🚂",
+      "n": "locomotive"
     },
     {
-      "e": "🚃"
+      "e": "🚃",
+      "n": "railway car"
     },
     {
-      "e": "🚄"
+      "e": "🚄",
+      "n": "high-speed train"
     },
     {
-      "e": "🚅"
+      "e": "🚅",
+      "n": "bullet train"
     },
     {
-      "e": "🚆"
+      "e": "🚆",
+      "n": "train"
     },
     {
-      "e": "🚇"
+      "e": "🚇",
+      "n": "metro"
     },
     {
-      "e": "🚈"
+      "e": "🚈",
+      "n": "light rail"
     },
     {
-      "e": "🚉"
+      "e": "🚉",
+      "n": "station"
     },
     {
-      "e": "🚊"
+      "e": "🚊",
+      "n": "tram"
     },
     {
-      "e": "🚝"
+      "e": "🚝",
+      "n": "monorail"
     },
     {
-      "e": "🚞"
+      "e": "🚞",
+      "n": "mountain railway"
     },
     {
-      "e": "🚋"
+      "e": "🚋",
+      "n": "tram car"
     },
     {
-      "e": "🚌"
+      "e": "🚌",
+      "n": "bus"
     },
     {
-      "e": "🚍"
+      "e": "🚍",
+      "n": "oncoming bus"
     },
     {
-      "e": "🚎"
+      "e": "🚎",
+      "n": "trolleybus"
     },
     {
-      "e": "🚐"
+      "e": "🚐",
+      "n": "minibus"
     },
     {
-      "e": "🚑"
+      "e": "🚑",
+      "n": "ambulance"
     },
     {
-      "e": "🚒"
+      "e": "🚒",
+      "n": "fire engine"
     },
     {
-      "e": "🚓"
+      "e": "🚓",
+      "n": "police car"
     },
     {
-      "e": "🚔"
+      "e": "🚔",
+      "n": "oncoming police car"
     },
     {
-      "e": "🚕"
+      "e": "🚕",
+      "n": "taxi"
     },
     {
-      "e": "🚖"
+      "e": "🚖",
+      "n": "oncoming taxi"
     },
     {
-      "e": "🚗"
+      "e": "🚗",
+      "n": "automobile"
     },
     {
-      "e": "🚘"
+      "e": "🚘",
+      "n": "oncoming automobile"
     },
     {
-      "e": "🚙"
+      "e": "🚙",
+      "n": "sport utility vehicle"
     },
     {
-      "e": "🛻"
+      "e": "🛻",
+      "n": "pickup truck"
     },
     {
-      "e": "🚚"
+      "e": "🚚",
+      "n": "delivery truck"
     },
     {
-      "e": "🚛"
+      "e": "🚛",
+      "n": "articulated lorry"
     },
     {
-      "e": "🚜"
+      "e": "🚜",
+      "n": "tractor"
     },
     {
-      "e": "🏎️"
+      "e": "🏎️",
+      "n": "racing car"
     },
     {
-      "e": "🏍️"
+      "e": "🏍️",
+      "n": "motorcycle"
     },
     {
-      "e": "🛵"
+      "e": "🛵",
+      "n": "motor scooter"
     },
     {
-      "e": "🦽"
+      "e": "🦽",
+      "n": "manual wheelchair"
     },
     {
-      "e": "🦼"
+      "e": "🦼",
+      "n": "motorized wheelchair"
     },
     {
-      "e": "🛺"
+      "e": "🛺",
+      "n": "auto rickshaw"
     },
     {
-      "e": "🚲"
+      "e": "🚲",
+      "n": "bicycle"
     },
     {
-      "e": "🛴"
+      "e": "🛴",
+      "n": "kick scooter"
     },
     {
-      "e": "🛹"
+      "e": "🛹",
+      "n": "skateboard"
     },
     {
-      "e": "🛼"
+      "e": "🛼",
+      "n": "roller skate"
     },
     {
-      "e": "🚏"
+      "e": "🚏",
+      "n": "bus stop"
     },
     {
-      "e": "🛣️"
+      "e": "🛣️",
+      "n": "motorway"
     },
     {
-      "e": "🛤️"
+      "e": "🛤️",
+      "n": "railway track"
     },
     {
-      "e": "🛢️"
+      "e": "🛢️",
+      "n": "oil drum"
     },
     {
-      "e": "⛽"
+      "e": "⛽",
+      "n": "fuel pump"
     },
     {
-      "e": "🛞"
+      "e": "🛞",
+      "n": "wheel"
     },
     {
-      "e": "🚨"
+      "e": "🚨",
+      "n": "police car light"
     },
     {
-      "e": "🚥"
+      "e": "🚥",
+      "n": "horizontal traffic light"
     },
     {
-      "e": "🚦"
+      "e": "🚦",
+      "n": "vertical traffic light"
     },
     {
-      "e": "🛑"
+      "e": "🛑",
+      "n": "stop sign"
     },
     {
-      "e": "🚧"
+      "e": "🚧",
+      "n": "construction"
     },
     {
-      "e": "⚓"
+      "e": "⚓",
+      "n": "anchor"
     },
     {
-      "e": "🛟"
+      "e": "🛟",
+      "n": "ring buoy"
     },
     {
-      "e": "⛵"
+      "e": "⛵",
+      "n": "sailboat"
     },
     {
-      "e": "🛶"
+      "e": "🛶",
+      "n": "canoe"
     },
     {
-      "e": "🚤"
+      "e": "🚤",
+      "n": "speedboat"
     },
     {
-      "e": "🛳️"
+      "e": "🛳️",
+      "n": "passenger ship"
     },
     {
-      "e": "⛴️"
+      "e": "⛴️",
+      "n": "ferry"
     },
     {
-      "e": "🛥️"
+      "e": "🛥️",
+      "n": "motor boat"
     },
     {
-      "e": "🚢"
+      "e": "🚢",
+      "n": "ship"
     },
     {
-      "e": "✈️"
+      "e": "✈️",
+      "n": "airplane"
     },
     {
-      "e": "🛩️"
+      "e": "🛩️",
+      "n": "small airplane"
     },
     {
-      "e": "🛫"
+      "e": "🛫",
+      "n": "airplane departure"
     },
     {
-      "e": "🛬"
+      "e": "🛬",
+      "n": "airplane arrival"
     },
     {
-      "e": "🪂"
+      "e": "🪂",
+      "n": "parachute"
     },
     {
-      "e": "💺"
+      "e": "💺",
+      "n": "seat"
     },
     {
-      "e": "🚁"
+      "e": "🚁",
+      "n": "helicopter"
     },
     {
-      "e": "🚟"
+      "e": "🚟",
+      "n": "suspension railway"
     },
     {
-      "e": "🚠"
+      "e": "🚠",
+      "n": "mountain cableway"
     },
     {
-      "e": "🚡"
+      "e": "🚡",
+      "n": "aerial tramway"
     },
     {
-      "e": "🛰️"
+      "e": "🛰️",
+      "n": "satellite"
     },
     {
-      "e": "🚀"
+      "e": "🚀",
+      "n": "rocket"
     },
     {
-      "e": "🛸"
+      "e": "🛸",
+      "n": "flying saucer"
     },
     {
-      "e": "🛎️"
+      "e": "🛎️",
+      "n": "bellhop bell"
     },
     {
-      "e": "🧳"
+      "e": "🧳",
+      "n": "luggage"
     },
     {
-      "e": "⌛"
+      "e": "⌛",
+      "n": "hourglass done"
     },
     {
-      "e": "⏳"
+      "e": "⏳",
+      "n": "hourglass not done"
     },
     {
-      "e": "⌚"
+      "e": "⌚",
+      "n": "watch"
     },
     {
-      "e": "⏰"
+      "e": "⏰",
+      "n": "alarm clock"
     },
     {
-      "e": "⏱️"
+      "e": "⏱️",
+      "n": "stopwatch"
     },
     {
-      "e": "⏲️"
+      "e": "⏲️",
+      "n": "timer clock"
     },
     {
-      "e": "🕰️"
+      "e": "🕰️",
+      "n": "mantelpiece clock"
     },
     {
-      "e": "🕛"
+      "e": "🕛",
+      "n": "twelve o’clock"
     },
     {
-      "e": "🕧"
+      "e": "🕧",
+      "n": "twelve-thirty"
     },
     {
-      "e": "🕐"
+      "e": "🕐",
+      "n": "one o’clock"
     },
     {
-      "e": "🕜"
+      "e": "🕜",
+      "n": "one-thirty"
     },
     {
-      "e": "🕑"
+      "e": "🕑",
+      "n": "two o’clock"
     },
     {
-      "e": "🕝"
+      "e": "🕝",
+      "n": "two-thirty"
     },
     {
-      "e": "🕒"
+      "e": "🕒",
+      "n": "three o’clock"
     },
     {
-      "e": "🕞"
+      "e": "🕞",
+      "n": "three-thirty"
     },
     {
-      "e": "🕓"
+      "e": "🕓",
+      "n": "four o’clock"
     },
     {
-      "e": "🕟"
+      "e": "🕟",
+      "n": "four-thirty"
     },
     {
-      "e": "🕔"
+      "e": "🕔",
+      "n": "five o’clock"
     },
     {
-      "e": "🕠"
+      "e": "🕠",
+      "n": "five-thirty"
     },
     {
-      "e": "🕕"
+      "e": "🕕",
+      "n": "six o’clock"
     },
     {
-      "e": "🕡"
+      "e": "🕡",
+      "n": "six-thirty"
     },
     {
-      "e": "🕖"
+      "e": "🕖",
+      "n": "seven o’clock"
     },
     {
-      "e": "🕢"
+      "e": "🕢",
+      "n": "seven-thirty"
     },
     {
-      "e": "🕗"
+      "e": "🕗",
+      "n": "eight o’clock"
     },
     {
-      "e": "🕣"
+      "e": "🕣",
+      "n": "eight-thirty"
     },
     {
-      "e": "🕘"
+      "e": "🕘",
+      "n": "nine o’clock"
     },
     {
-      "e": "🕤"
+      "e": "🕤",
+      "n": "nine-thirty"
     },
     {
-      "e": "🕙"
+      "e": "🕙",
+      "n": "ten o’clock"
     },
     {
-      "e": "🕥"
+      "e": "🕥",
+      "n": "ten-thirty"
     },
     {
-      "e": "🕚"
+      "e": "🕚",
+      "n": "eleven o’clock"
     },
     {
-      "e": "🕦"
+      "e": "🕦",
+      "n": "eleven-thirty"
     },
     {
-      "e": "🌑"
+      "e": "🌑",
+      "n": "new moon"
     },
     {
-      "e": "🌒"
+      "e": "🌒",
+      "n": "waxing crescent moon"
     },
     {
-      "e": "🌓"
+      "e": "🌓",
+      "n": "first quarter moon"
     },
     {
-      "e": "🌔"
+      "e": "🌔",
+      "n": "waxing gibbous moon"
     },
     {
-      "e": "🌕"
+      "e": "🌕",
+      "n": "full moon"
     },
     {
-      "e": "🌖"
+      "e": "🌖",
+      "n": "waning gibbous moon"
     },
     {
-      "e": "🌗"
+      "e": "🌗",
+      "n": "last quarter moon"
     },
     {
-      "e": "🌘"
+      "e": "🌘",
+      "n": "waning crescent moon"
     },
     {
-      "e": "🌙"
+      "e": "🌙",
+      "n": "crescent moon"
     },
     {
-      "e": "🌚"
+      "e": "🌚",
+      "n": "new moon face"
     },
     {
-      "e": "🌛"
+      "e": "🌛",
+      "n": "first quarter moon face"
     },
     {
-      "e": "🌜"
+      "e": "🌜",
+      "n": "last quarter moon face"
     },
     {
-      "e": "🌡️"
+      "e": "🌡️",
+      "n": "thermometer"
     },
     {
-      "e": "☀️"
+      "e": "☀️",
+      "n": "sun"
     },
     {
-      "e": "🌝"
+      "e": "🌝",
+      "n": "full moon face"
     },
     {
-      "e": "🌞"
+      "e": "🌞",
+      "n": "sun with face"
     },
     {
-      "e": "🪐"
+      "e": "🪐",
+      "n": "ringed planet"
     },
     {
-      "e": "⭐"
+      "e": "⭐",
+      "n": "star"
     },
     {
-      "e": "🌟"
+      "e": "🌟",
+      "n": "glowing star"
     },
     {
-      "e": "🌠"
+      "e": "🌠",
+      "n": "shooting star"
     },
     {
-      "e": "🌌"
+      "e": "🌌",
+      "n": "milky way"
     },
     {
-      "e": "☁️"
+      "e": "☁️",
+      "n": "cloud"
     },
     {
-      "e": "⛅"
+      "e": "⛅",
+      "n": "sun behind cloud"
     },
     {
-      "e": "⛈️"
+      "e": "⛈️",
+      "n": "cloud with lightning and rain"
     },
     {
-      "e": "🌤️"
+      "e": "🌤️",
+      "n": "sun behind small cloud"
     },
     {
-      "e": "🌥️"
+      "e": "🌥️",
+      "n": "sun behind large cloud"
     },
     {
-      "e": "🌦️"
+      "e": "🌦️",
+      "n": "sun behind rain cloud"
     },
     {
-      "e": "🌧️"
+      "e": "🌧️",
+      "n": "cloud with rain"
     },
     {
-      "e": "🌨️"
+      "e": "🌨️",
+      "n": "cloud with snow"
     },
     {
-      "e": "🌩️"
+      "e": "🌩️",
+      "n": "cloud with lightning"
     },
     {
-      "e": "🌪️"
+      "e": "🌪️",
+      "n": "tornado"
     },
     {
-      "e": "🌫️"
+      "e": "🌫️",
+      "n": "fog"
     },
     {
-      "e": "🌬️"
+      "e": "🌬️",
+      "n": "wind face"
     },
     {
-      "e": "🌀"
+      "e": "🌀",
+      "n": "cyclone"
     },
     {
-      "e": "🌈"
+      "e": "🌈",
+      "n": "rainbow"
     },
     {
-      "e": "🌂"
+      "e": "🌂",
+      "n": "closed umbrella"
     },
     {
-      "e": "☂️"
+      "e": "☂️",
+      "n": "umbrella"
     },
     {
-      "e": "☔"
+      "e": "☔",
+      "n": "umbrella with rain drops"
     },
     {
-      "e": "⛱️"
+      "e": "⛱️",
+      "n": "umbrella on ground"
     },
     {
-      "e": "⚡"
+      "e": "⚡",
+      "n": "high voltage"
     },
     {
-      "e": "❄️"
+      "e": "❄️",
+      "n": "snowflake"
     },
     {
-      "e": "☃️"
+      "e": "☃️",
+      "n": "snowman"
     },
     {
-      "e": "⛄"
+      "e": "⛄",
+      "n": "snowman without snow"
     },
     {
-      "e": "☄️"
+      "e": "☄️",
+      "n": "comet"
     },
     {
-      "e": "🔥"
+      "e": "🔥",
+      "n": "fire"
     },
     {
-      "e": "💧"
+      "e": "💧",
+      "n": "droplet"
     },
     {
-      "e": "🌊"
+      "e": "🌊",
+      "n": "water wave"
     }
   ]
 }

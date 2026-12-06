@@ -3,787 +3,1048 @@
   "label_zh": "物品",
   "emojis": [
     {
-      "e": "👓"
+      "e": "👓",
+      "n": "glasses"
     },
     {
-      "e": "🕶️"
+      "e": "🕶️",
+      "n": "sunglasses"
     },
     {
-      "e": "🥽"
+      "e": "🥽",
+      "n": "goggles"
     },
     {
-      "e": "🥼"
+      "e": "🥼",
+      "n": "lab coat"
     },
     {
-      "e": "🦺"
+      "e": "🦺",
+      "n": "safety vest"
     },
     {
-      "e": "👔"
+      "e": "👔",
+      "n": "necktie"
     },
     {
-      "e": "👕"
+      "e": "👕",
+      "n": "t-shirt"
     },
     {
-      "e": "👖"
+      "e": "👖",
+      "n": "jeans"
     },
     {
-      "e": "🧣"
+      "e": "🧣",
+      "n": "scarf"
     },
     {
-      "e": "🧤"
+      "e": "🧤",
+      "n": "gloves"
     },
     {
-      "e": "🧥"
+      "e": "🧥",
+      "n": "coat"
     },
     {
-      "e": "🧦"
+      "e": "🧦",
+      "n": "socks"
     },
     {
-      "e": "👗"
+      "e": "👗",
+      "n": "dress"
     },
     {
-      "e": "👘"
+      "e": "👘",
+      "n": "kimono"
     },
     {
-      "e": "🥻"
+      "e": "🥻",
+      "n": "sari"
     },
     {
-      "e": "🩱"
+      "e": "🩱",
+      "n": "one-piece swimsuit"
     },
     {
-      "e": "🩲"
+      "e": "🩲",
+      "n": "briefs"
     },
     {
-      "e": "🩳"
+      "e": "🩳",
+      "n": "shorts"
     },
     {
-      "e": "👙"
+      "e": "👙",
+      "n": "bikini"
     },
     {
-      "e": "👚"
+      "e": "👚",
+      "n": "woman’s clothes"
     },
     {
-      "e": "🪭"
+      "e": "🪭",
+      "n": "folding hand fan"
     },
     {
-      "e": "👛"
+      "e": "👛",
+      "n": "purse"
     },
     {
-      "e": "👜"
+      "e": "👜",
+      "n": "handbag"
     },
     {
-      "e": "👝"
+      "e": "👝",
+      "n": "clutch bag"
     },
     {
-      "e": "🛍️"
+      "e": "🛍️",
+      "n": "shopping bags"
     },
     {
-      "e": "🎒"
+      "e": "🎒",
+      "n": "backpack"
     },
     {
-      "e": "🩴"
+      "e": "🩴",
+      "n": "thong sandal"
     },
     {
-      "e": "👞"
+      "e": "👞",
+      "n": "man’s shoe"
     },
     {
-      "e": "👟"
+      "e": "👟",
+      "n": "running shoe"
     },
     {
-      "e": "🥾"
+      "e": "🥾",
+      "n": "hiking boot"
     },
     {
-      "e": "🥿"
+      "e": "🥿",
+      "n": "flat shoe"
     },
     {
-      "e": "👠"
+      "e": "👠",
+      "n": "high-heeled shoe"
     },
     {
-      "e": "👡"
+      "e": "👡",
+      "n": "woman’s sandal"
     },
     {
-      "e": "🩰"
+      "e": "🩰",
+      "n": "ballet shoes"
     },
     {
-      "e": "👢"
+      "e": "👢",
+      "n": "woman’s boot"
     },
     {
-      "e": "🪮"
+      "e": "🪮",
+      "n": "hair pick"
     },
     {
-      "e": "👑"
+      "e": "👑",
+      "n": "crown"
     },
     {
-      "e": "👒"
+      "e": "👒",
+      "n": "woman’s hat"
     },
     {
-      "e": "🎩"
+      "e": "🎩",
+      "n": "top hat"
     },
     {
-      "e": "🎓"
+      "e": "🎓",
+      "n": "graduation cap"
     },
     {
-      "e": "🧢"
+      "e": "🧢",
+      "n": "billed cap"
     },
     {
-      "e": "🪖"
+      "e": "🪖",
+      "n": "military helmet"
     },
     {
-      "e": "⛑️"
+      "e": "⛑️",
+      "n": "rescue worker’s helmet"
     },
     {
-      "e": "📿"
+      "e": "📿",
+      "n": "prayer beads"
     },
     {
-      "e": "💄"
+      "e": "💄",
+      "n": "lipstick"
     },
     {
-      "e": "💍"
+      "e": "💍",
+      "n": "ring"
     },
     {
-      "e": "💎"
+      "e": "💎",
+      "n": "gem stone"
     },
     {
-      "e": "🔇"
+      "e": "🔇",
+      "n": "muted speaker"
     },
     {
-      "e": "🔈"
+      "e": "🔈",
+      "n": "speaker low volume"
     },
     {
-      "e": "🔉"
+      "e": "🔉",
+      "n": "speaker medium volume"
     },
     {
-      "e": "🔊"
+      "e": "🔊",
+      "n": "speaker high volume"
     },
     {
-      "e": "📢"
+      "e": "📢",
+      "n": "loudspeaker"
     },
     {
-      "e": "📣"
+      "e": "📣",
+      "n": "megaphone"
     },
     {
-      "e": "📯"
+      "e": "📯",
+      "n": "postal horn"
     },
     {
-      "e": "🔔"
+      "e": "🔔",
+      "n": "bell"
     },
     {
-      "e": "🔕"
+      "e": "🔕",
+      "n": "bell with slash"
     },
     {
-      "e": "🎼"
+      "e": "🎼",
+      "n": "musical score"
     },
     {
-      "e": "🎵"
+      "e": "🎵",
+      "n": "musical note"
     },
     {
-      "e": "🎶"
+      "e": "🎶",
+      "n": "musical notes"
     },
     {
-      "e": "🎙️"
+      "e": "🎙️",
+      "n": "studio microphone"
     },
     {
-      "e": "🎚️"
+      "e": "🎚️",
+      "n": "level slider"
     },
     {
-      "e": "🎛️"
+      "e": "🎛️",
+      "n": "control knobs"
     },
     {
-      "e": "🎤"
+      "e": "🎤",
+      "n": "microphone"
     },
     {
-      "e": "🎧"
+      "e": "🎧",
+      "n": "headphone"
     },
     {
-      "e": "📻"
+      "e": "📻",
+      "n": "radio"
     },
     {
-      "e": "🎷"
+      "e": "🎷",
+      "n": "saxophone"
     },
     {
-      "e": "🎺"
+      "e": "🎺",
+      "n": "trumpet"
     },
     {
-      "e": "🪗"
+      "e": "🪗",
+      "n": "accordion"
     },
     {
-      "e": "🎸"
+      "e": "🎸",
+      "n": "guitar"
     },
     {
-      "e": "🎹"
+      "e": "🎹",
+      "n": "musical keyboard"
     },
     {
-      "e": "🎻"
+      "e": "🎻",
+      "n": "violin"
     },
     {
-      "e": "🪕"
+      "e": "🪕",
+      "n": "banjo"
     },
     {
-      "e": "🥁"
+      "e": "🥁",
+      "n": "drum"
     },
     {
-      "e": "🪘"
+      "e": "🪘",
+      "n": "long drum"
     },
     {
-      "e": "🪇"
+      "e": "🪇",
+      "n": "maracas"
     },
     {
-      "e": "🪈"
+      "e": "🪈",
+      "n": "flute"
     },
     {
-      "e": "📱"
+      "e": "📱",
+      "n": "mobile phone"
     },
     {
-      "e": "📲"
+      "e": "📲",
+      "n": "mobile phone with arrow"
     },
     {
-      "e": "☎️"
+      "e": "☎️",
+      "n": "telephone"
     },
     {
-      "e": "📞"
+      "e": "📞",
+      "n": "telephone receiver"
     },
     {
-      "e": "📟"
+      "e": "📟",
+      "n": "pager"
     },
     {
-      "e": "📠"
+      "e": "📠",
+      "n": "fax machine"
     },
     {
-      "e": "🔋"
+      "e": "🔋",
+      "n": "battery"
     },
     {
-      "e": "🪫"
+      "e": "🪫",
+      "n": "low battery"
     },
     {
-      "e": "🔌"
+      "e": "🔌",
+      "n": "electric plug"
     },
     {
-      "e": "💻"
+      "e": "💻",
+      "n": "laptop"
     },
     {
-      "e": "🖥️"
+      "e": "🖥️",
+      "n": "desktop computer"
     },
     {
-      "e": "🖨️"
+      "e": "🖨️",
+      "n": "printer"
     },
     {
-      "e": "⌨️"
+      "e": "⌨️",
+      "n": "keyboard"
     },
     {
-      "e": "🖱️"
+      "e": "🖱️",
+      "n": "computer mouse"
     },
     {
-      "e": "🖲️"
+      "e": "🖲️",
+      "n": "trackball"
     },
     {
-      "e": "💽"
+      "e": "💽",
+      "n": "computer disk"
     },
     {
-      "e": "💾"
+      "e": "💾",
+      "n": "floppy disk"
     },
     {
-      "e": "💿"
+      "e": "💿",
+      "n": "optical disk"
     },
     {
-      "e": "📀"
+      "e": "📀",
+      "n": "dvd"
     },
     {
-      "e": "🧮"
+      "e": "🧮",
+      "n": "abacus"
     },
     {
-      "e": "🎥"
+      "e": "🎥",
+      "n": "movie camera"
     },
     {
-      "e": "🎞️"
+      "e": "🎞️",
+      "n": "film frames"
     },
     {
-      "e": "📽️"
+      "e": "📽️",
+      "n": "film projector"
     },
     {
-      "e": "🎬"
+      "e": "🎬",
+      "n": "clapper board"
     },
     {
-      "e": "📺"
+      "e": "📺",
+      "n": "television"
     },
     {
-      "e": "📷"
+      "e": "📷",
+      "n": "camera"
     },
     {
-      "e": "📸"
+      "e": "📸",
+      "n": "camera with flash"
     },
     {
-      "e": "📹"
+      "e": "📹",
+      "n": "video camera"
     },
     {
-      "e": "📼"
+      "e": "📼",
+      "n": "videocassette"
     },
     {
-      "e": "🔍"
+      "e": "🔍",
+      "n": "magnifying glass tilted left"
     },
     {
-      "e": "🔎"
+      "e": "🔎",
+      "n": "magnifying glass tilted right"
     },
     {
-      "e": "🕯️"
+      "e": "🕯️",
+      "n": "candle"
     },
     {
-      "e": "💡"
+      "e": "💡",
+      "n": "light bulb"
     },
     {
-      "e": "🔦"
+      "e": "🔦",
+      "n": "flashlight"
     },
     {
-      "e": "🏮"
+      "e": "🏮",
+      "n": "red paper lantern"
     },
     {
-      "e": "🪔"
+      "e": "🪔",
+      "n": "diya lamp"
     },
     {
-      "e": "📔"
+      "e": "📔",
+      "n": "notebook with decorative cover"
     },
     {
-      "e": "📕"
+      "e": "📕",
+      "n": "closed book"
     },
     {
-      "e": "📖"
+      "e": "📖",
+      "n": "open book"
     },
     {
-      "e": "📗"
+      "e": "📗",
+      "n": "green book"
     },
     {
-      "e": "📘"
+      "e": "📘",
+      "n": "blue book"
     },
     {
-      "e": "📙"
+      "e": "📙",
+      "n": "orange book"
     },
     {
-      "e": "📚"
+      "e": "📚",
+      "n": "books"
     },
     {
-      "e": "📓"
+      "e": "📓",
+      "n": "notebook"
     },
     {
-      "e": "📒"
+      "e": "📒",
+      "n": "ledger"
     },
     {
-      "e": "📃"
+      "e": "📃",
+      "n": "page with curl"
     },
     {
-      "e": "📜"
+      "e": "📜",
+      "n": "scroll"
     },
     {
-      "e": "📄"
+      "e": "📄",
+      "n": "page facing up"
     },
     {
-      "e": "📰"
+      "e": "📰",
+      "n": "newspaper"
     },
     {
-      "e": "🗞️"
+      "e": "🗞️",
+      "n": "rolled-up newspaper"
     },
     {
-      "e": "📑"
+      "e": "📑",
+      "n": "bookmark tabs"
     },
     {
-      "e": "🔖"
+      "e": "🔖",
+      "n": "bookmark"
     },
     {
-      "e": "🏷️"
+      "e": "🏷️",
+      "n": "label"
     },
     {
-      "e": "🪙"
+      "e": "🪙",
+      "n": "coin"
     },
     {
-      "e": "💰"
+      "e": "💰",
+      "n": "money bag"
     },
     {
-      "e": "💴"
+      "e": "💴",
+      "n": "yen banknote"
     },
     {
-      "e": "💵"
+      "e": "💵",
+      "n": "dollar banknote"
     },
     {
-      "e": "💶"
+      "e": "💶",
+      "n": "euro banknote"
     },
     {
-      "e": "💷"
+      "e": "💷",
+      "n": "pound banknote"
     },
     {
-      "e": "💸"
+      "e": "💸",
+      "n": "money with wings"
     },
     {
-      "e": "💳"
+      "e": "💳",
+      "n": "credit card"
     },
     {
-      "e": "🧾"
+      "e": "🧾",
+      "n": "receipt"
     },
     {
-      "e": "💹"
+      "e": "💹",
+      "n": "chart increasing with yen"
     },
     {
-      "e": "✉️"
+      "e": "✉️",
+      "n": "envelope"
     },
     {
-      "e": "📧"
+      "e": "📧",
+      "n": "e-mail"
     },
     {
-      "e": "📨"
+      "e": "📨",
+      "n": "incoming envelope"
     },
     {
-      "e": "📩"
+      "e": "📩",
+      "n": "envelope with arrow"
     },
     {
-      "e": "📤"
+      "e": "📤",
+      "n": "outbox tray"
     },
     {
-      "e": "📥"
+      "e": "📥",
+      "n": "inbox tray"
     },
     {
-      "e": "📦"
+      "e": "📦",
+      "n": "package"
     },
     {
-      "e": "📫"
+      "e": "📫",
+      "n": "closed mailbox with raised flag"
     },
     {
-      "e": "📪"
+      "e": "📪",
+      "n": "closed mailbox with lowered flag"
     },
     {
-      "e": "📬"
+      "e": "📬",
+      "n": "open mailbox with raised flag"
     },
     {
-      "e": "📭"
+      "e": "📭",
+      "n": "open mailbox with lowered flag"
     },
     {
-      "e": "📮"
+      "e": "📮",
+      "n": "postbox"
     },
     {
-      "e": "🗳️"
+      "e": "🗳️",
+      "n": "ballot box with ballot"
     },
     {
-      "e": "✏️"
+      "e": "✏️",
+      "n": "pencil"
     },
     {
-      "e": "✒️"
+      "e": "✒️",
+      "n": "black nib"
     },
     {
-      "e": "🖋️"
+      "e": "🖋️",
+      "n": "fountain pen"
     },
     {
-      "e": "🖊️"
+      "e": "🖊️",
+      "n": "pen"
     },
     {
-      "e": "🖌️"
+      "e": "🖌️",
+      "n": "paintbrush"
     },
     {
-      "e": "🖍️"
+      "e": "🖍️",
+      "n": "crayon"
     },
     {
-      "e": "📝"
+      "e": "📝",
+      "n": "memo"
     },
     {
-      "e": "💼"
+      "e": "💼",
+      "n": "briefcase"
     },
     {
-      "e": "📁"
+      "e": "📁",
+      "n": "file folder"
     },
     {
-      "e": "📂"
+      "e": "📂",
+      "n": "open file folder"
     },
     {
-      "e": "🗂️"
+      "e": "🗂️",
+      "n": "card index dividers"
     },
     {
-      "e": "📅"
+      "e": "📅",
+      "n": "calendar"
     },
     {
-      "e": "📆"
+      "e": "📆",
+      "n": "tear-off calendar"
     },
     {
-      "e": "🗒️"
+      "e": "🗒️",
+      "n": "spiral notepad"
     },
     {
-      "e": "🗓️"
+      "e": "🗓️",
+      "n": "spiral calendar"
     },
     {
-      "e": "📇"
+      "e": "📇",
+      "n": "card index"
     },
     {
-      "e": "📈"
+      "e": "📈",
+      "n": "chart increasing"
     },
     {
-      "e": "📉"
+      "e": "📉",
+      "n": "chart decreasing"
     },
     {
-      "e": "📊"
+      "e": "📊",
+      "n": "bar chart"
     },
     {
-      "e": "📋"
+      "e": "📋",
+      "n": "clipboard"
     },
     {
-      "e": "📌"
+      "e": "📌",
+      "n": "pushpin"
     },
     {
-      "e": "📍"
+      "e": "📍",
+      "n": "round pushpin"
     },
     {
-      "e": "📎"
+      "e": "📎",
+      "n": "paperclip"
     },
     {
-      "e": "🖇️"
+      "e": "🖇️",
+      "n": "linked paperclips"
     },
     {
-      "e": "📏"
+      "e": "📏",
+      "n": "straight ruler"
     },
     {
-      "e": "📐"
+      "e": "📐",
+      "n": "triangular ruler"
     },
     {
-      "e": "✂️"
+      "e": "✂️",
+      "n": "scissors"
     },
     {
-      "e": "🗃️"
+      "e": "🗃️",
+      "n": "card file box"
     },
     {
-      "e": "🗄️"
+      "e": "🗄️",
+      "n": "file cabinet"
     },
     {
-      "e": "🗑️"
+      "e": "🗑️",
+      "n": "wastebasket"
     },
     {
-      "e": "🔒"
+      "e": "🔒",
+      "n": "locked"
     },
     {
-      "e": "🔓"
+      "e": "🔓",
+      "n": "unlocked"
     },
     {
-      "e": "🔏"
+      "e": "🔏",
+      "n": "locked with pen"
     },
     {
-      "e": "🔐"
+      "e": "🔐",
+      "n": "locked with key"
     },
     {
-      "e": "🔑"
+      "e": "🔑",
+      "n": "key"
     },
     {
-      "e": "🗝️"
+      "e": "🗝️",
+      "n": "old key"
     },
     {
-      "e": "🔨"
+      "e": "🔨",
+      "n": "hammer"
     },
     {
-      "e": "🪓"
+      "e": "🪓",
+      "n": "axe"
     },
     {
-      "e": "⛏️"
+      "e": "⛏️",
+      "n": "pick"
     },
     {
-      "e": "⚒️"
+      "e": "⚒️",
+      "n": "hammer and pick"
     },
     {
-      "e": "🛠️"
+      "e": "🛠️",
+      "n": "hammer and wrench"
     },
     {
-      "e": "🗡️"
+      "e": "🗡️",
+      "n": "dagger"
     },
     {
-      "e": "⚔️"
+      "e": "⚔️",
+      "n": "crossed swords"
     },
     {
-      "e": "💣"
+      "e": "💣",
+      "n": "bomb"
     },
     {
-      "e": "🪃"
+      "e": "🪃",
+      "n": "boomerang"
     },
     {
-      "e": "🏹"
+      "e": "🏹",
+      "n": "bow and arrow"
     },
     {
-      "e": "🛡️"
+      "e": "🛡️",
+      "n": "shield"
     },
     {
-      "e": "🪚"
+      "e": "🪚",
+      "n": "carpentry saw"
     },
     {
-      "e": "🔧"
+      "e": "🔧",
+      "n": "wrench"
     },
     {
-      "e": "🪛"
+      "e": "🪛",
+      "n": "screwdriver"
     },
     {
-      "e": "🔩"
+      "e": "🔩",
+      "n": "nut and bolt"
     },
     {
-      "e": "⚙️"
+      "e": "⚙️",
+      "n": "gear"
     },
     {
-      "e": "🗜️"
+      "e": "🗜️",
+      "n": "clamp"
     },
     {
-      "e": "⚖️"
+      "e": "⚖️",
+      "n": "balance scale"
     },
     {
-      "e": "🦯"
+      "e": "🦯",
+      "n": "white cane"
     },
     {
-      "e": "🔗"
+      "e": "🔗",
+      "n": "link"
     },
     {
-      "e": "⛓️"
+      "e": "⛓️",
+      "n": "chains"
     },
     {
-      "e": "🪝"
+      "e": "🪝",
+      "n": "hook"
     },
     {
-      "e": "🧰"
+      "e": "🧰",
+      "n": "toolbox"
     },
     {
-      "e": "🧲"
+      "e": "🧲",
+      "n": "magnet"
     },
     {
-      "e": "🪜"
+      "e": "🪜",
+      "n": "ladder"
     },
     {
-      "e": "⚗️"
+      "e": "⚗️",
+      "n": "alembic"
     },
     {
-      "e": "🧪"
+      "e": "🧪",
+      "n": "test tube"
     },
     {
-      "e": "🧫"
+      "e": "🧫",
+      "n": "petri dish"
     },
     {
-      "e": "🧬"
+      "e": "🧬",
+      "n": "dna"
     },
     {
-      "e": "🔬"
+      "e": "🔬",
+      "n": "microscope"
     },
     {
-      "e": "🔭"
+      "e": "🔭",
+      "n": "telescope"
     },
     {
-      "e": "📡"
+      "e": "📡",
+      "n": "satellite antenna"
     },
     {
-      "e": "💉"
+      "e": "💉",
+      "n": "syringe"
     },
     {
-      "e": "🩸"
+      "e": "🩸",
+      "n": "drop of blood"
     },
     {
-      "e": "💊"
+      "e": "💊",
+      "n": "pill"
     },
     {
-      "e": "🩹"
+      "e": "🩹",
+      "n": "adhesive bandage"
     },
     {
-      "e": "🩼"
+      "e": "🩼",
+      "n": "crutch"
     },
     {
-      "e": "🩺"
+      "e": "🩺",
+      "n": "stethoscope"
     },
     {
-      "e": "🩻"
+      "e": "🩻",
+      "n": "x-ray"
     },
     {
-      "e": "🚪"
+      "e": "🚪",
+      "n": "door"
     },
     {
-      "e": "🛗"
+      "e": "🛗",
+      "n": "elevator"
     },
     {
-      "e": "🪞"
+      "e": "🪞",
+      "n": "mirror"
     },
     {
-      "e": "🪟"
+      "e": "🪟",
+      "n": "window"
     },
     {
-      "e": "🛏️"
+      "e": "🛏️",
+      "n": "bed"
     },
     {
-      "e": "🛋️"
+      "e": "🛋️",
+      "n": "couch and lamp"
     },
     {
-      "e": "🪑"
+      "e": "🪑",
+      "n": "chair"
     },
     {
-      "e": "🚽"
+      "e": "🚽",
+      "n": "toilet"
     },
     {
-      "e": "🪠"
+      "e": "🪠",
+      "n": "plunger"
     },
     {
-      "e": "🚿"
+      "e": "🚿",
+      "n": "shower"
     },
     {
-      "e": "🛁"
+      "e": "🛁",
+      "n": "bathtub"
     },
     {
-      "e": "🪤"
+      "e": "🪤",
+      "n": "mouse trap"
     },
     {
-      "e": "🪒"
+      "e": "🪒",
+      "n": "razor"
     },
     {
-      "e": "🧴"
+      "e": "🧴",
+      "n": "lotion bottle"
     },
     {
-      "e": "🧷"
+      "e": "🧷",
+      "n": "safety pin"
     },
     {
-      "e": "🧹"
+      "e": "🧹",
+      "n": "broom"
     },
     {
-      "e": "🧺"
+      "e": "🧺",
+      "n": "basket"
     },
     {
-      "e": "🧻"
+      "e": "🧻",
+      "n": "roll of paper"
     },
     {
-      "e": "🪣"
+      "e": "🪣",
+      "n": "bucket"
     },
     {
-      "e": "🧼"
+      "e": "🧼",
+      "n": "soap"
     },
     {
-      "e": "🫧"
+      "e": "🫧",
+      "n": "bubbles"
     },
     {
-      "e": "🪥"
+      "e": "🪥",
+      "n": "toothbrush"
     },
     {
-      "e": "🧽"
+      "e": "🧽",
+      "n": "sponge"
     },
     {
-      "e": "🧯"
+      "e": "🧯",
+      "n": "fire extinguisher"
     },
     {
-      "e": "🛒"
+      "e": "🛒",
+      "n": "shopping cart"
     },
     {
-      "e": "🚬"
+      "e": "🚬",
+      "n": "cigarette"
     },
     {
-      "e": "⚰️"
+      "e": "⚰️",
+      "n": "coffin"
     },
     {
-      "e": "🪦"
+      "e": "🪦",
+      "n": "headstone"
     },
     {
-      "e": "⚱️"
+      "e": "⚱️",
+      "n": "funeral urn"
     },
     {
-      "e": "🧿"
+      "e": "🧿",
+      "n": "nazar amulet"
     },
     {
-      "e": "🪬"
+      "e": "🪬",
+      "n": "hamsa"
     },
     {
-      "e": "🗿"
+      "e": "🗿",
+      "n": "moai"
     },
     {
-      "e": "🪧"
+      "e": "🪧",
+      "n": "placard"
     },
     {
-      "e": "🪪"
+      "e": "🪪",
+      "n": "identification card"
     }
   ]
 }

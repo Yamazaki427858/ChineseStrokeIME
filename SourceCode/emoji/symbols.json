@@ -3,673 +3,896 @@
   "label_zh": "符號",
   "emojis": [
     {
-      "e": "🏧"
+      "e": "🏧",
+      "n": "ATM sign"
     },
     {
-      "e": "🚮"
+      "e": "🚮",
+      "n": "litter in bin sign"
     },
     {
-      "e": "🚰"
+      "e": "🚰",
+      "n": "potable water"
     },
     {
-      "e": "♿"
+      "e": "♿",
+      "n": "wheelchair symbol"
     },
     {
-      "e": "🚹"
+      "e": "🚹",
+      "n": "men’s room"
     },
     {
-      "e": "🚺"
+      "e": "🚺",
+      "n": "women’s room"
     },
     {
-      "e": "🚻"
+      "e": "🚻",
+      "n": "restroom"
     },
     {
-      "e": "🚼"
+      "e": "🚼",
+      "n": "baby symbol"
     },
     {
-      "e": "🚾"
+      "e": "🚾",
+      "n": "water closet"
     },
     {
-      "e": "🛂"
+      "e": "🛂",
+      "n": "passport control"
     },
     {
-      "e": "🛃"
+      "e": "🛃",
+      "n": "customs"
     },
     {
-      "e": "🛄"
+      "e": "🛄",
+      "n": "baggage claim"
     },
     {
-      "e": "🛅"
+      "e": "🛅",
+      "n": "left luggage"
     },
     {
-      "e": "⚠️"
+      "e": "⚠️",
+      "n": "warning"
     },
     {
-      "e": "🚸"
+      "e": "🚸",
+      "n": "children crossing"
     },
     {
-      "e": "⛔"
+      "e": "⛔",
+      "n": "no entry"
     },
     {
-      "e": "🚫"
+      "e": "🚫",
+      "n": "prohibited"
     },
     {
-      "e": "🚳"
+      "e": "🚳",
+      "n": "no bicycles"
     },
     {
-      "e": "🚭"
+      "e": "🚭",
+      "n": "no smoking"
     },
     {
-      "e": "🚯"
+      "e": "🚯",
+      "n": "no littering"
     },
     {
-      "e": "🚱"
+      "e": "🚱",
+      "n": "non-potable water"
     },
     {
-      "e": "🚷"
+      "e": "🚷",
+      "n": "no pedestrians"
     },
     {
-      "e": "📵"
+      "e": "📵",
+      "n": "no mobile phones"
     },
     {
-      "e": "🔞"
+      "e": "🔞",
+      "n": "no one under eighteen"
     },
     {
-      "e": "☢️"
+      "e": "☢️",
+      "n": "radioactive"
     },
     {
-      "e": "☣️"
+      "e": "☣️",
+      "n": "biohazard"
     },
     {
-      "e": "⬆️"
+      "e": "⬆️",
+      "n": "up arrow"
     },
     {
-      "e": "↗️"
+      "e": "↗️",
+      "n": "up-right arrow"
     },
     {
-      "e": "➡️"
+      "e": "➡️",
+      "n": "right arrow"
     },
     {
-      "e": "↘️"
+      "e": "↘️",
+      "n": "down-right arrow"
     },
     {
-      "e": "⬇️"
+      "e": "⬇️",
+      "n": "down arrow"
     },
     {
-      "e": "↙️"
+      "e": "↙️",
+      "n": "down-left arrow"
     },
     {
-      "e": "⬅️"
+      "e": "⬅️",
+      "n": "left arrow"
     },
     {
-      "e": "↖️"
+      "e": "↖️",
+      "n": "up-left arrow"
     },
     {
-      "e": "↕️"
+      "e": "↕️",
+      "n": "up-down arrow"
     },
     {
-      "e": "↔️"
+      "e": "↔️",
+      "n": "left-right arrow"
     },
     {
-      "e": "↩️"
+      "e": "↩️",
+      "n": "right arrow curving left"
     },
     {
-      "e": "↪️"
+      "e": "↪️",
+      "n": "left arrow curving right"
     },
     {
-      "e": "⤴️"
+      "e": "⤴️",
+      "n": "right arrow curving up"
     },
     {
-      "e": "⤵️"
+      "e": "⤵️",
+      "n": "right arrow curving down"
     },
     {
-      "e": "🔃"
+      "e": "🔃",
+      "n": "clockwise vertical arrows"
     },
     {
-      "e": "🔄"
+      "e": "🔄",
+      "n": "counterclockwise arrows button"
     },
     {
-      "e": "🔙"
+      "e": "🔙",
+      "n": "BACK arrow"
     },
     {
-      "e": "🔚"
+      "e": "🔚",
+      "n": "END arrow"
     },
     {
-      "e": "🔛"
+      "e": "🔛",
+      "n": "ON! arrow"
     },
     {
-      "e": "🔜"
+      "e": "🔜",
+      "n": "SOON arrow"
     },
     {
-      "e": "🔝"
+      "e": "🔝",
+      "n": "TOP arrow"
     },
     {
-      "e": "🛐"
+      "e": "🛐",
+      "n": "place of worship"
     },
     {
-      "e": "⚛️"
+      "e": "⚛️",
+      "n": "atom symbol"
     },
     {
-      "e": "🕉️"
+      "e": "🕉️",
+      "n": "om"
     },
     {
-      "e": "✡️"
+      "e": "✡️",
+      "n": "star of David"
     },
     {
-      "e": "☸️"
+      "e": "☸️",
+      "n": "wheel of dharma"
     },
     {
-      "e": "☯️"
+      "e": "☯️",
+      "n": "yin yang"
     },
     {
-      "e": "✝️"
+      "e": "✝️",
+      "n": "latin cross"
     },
     {
-      "e": "☦️"
+      "e": "☦️",
+      "n": "orthodox cross"
     },
     {
-      "e": "☪️"
+      "e": "☪️",
+      "n": "star and crescent"
     },
     {
-      "e": "☮️"
+      "e": "☮️",
+      "n": "peace symbol"
     },
     {
-      "e": "🕎"
+      "e": "🕎",
+      "n": "menorah"
     },
     {
-      "e": "🔯"
+      "e": "🔯",
+      "n": "dotted six-pointed star"
     },
     {
-      "e": "🪯"
+      "e": "🪯",
+      "n": "khanda"
     },
     {
-      "e": "♈"
+      "e": "♈",
+      "n": "Aries"
     },
     {
-      "e": "♉"
+      "e": "♉",
+      "n": "Taurus"
     },
     {
-      "e": "♊"
+      "e": "♊",
+      "n": "Gemini"
     },
     {
-      "e": "♋"
+      "e": "♋",
+      "n": "Cancer"
     },
     {
-      "e": "♌"
+      "e": "♌",
+      "n": "Leo"
     },
     {
-      "e": "♍"
+      "e": "♍",
+      "n": "Virgo"
     },
     {
-      "e": "♎"
+      "e": "♎",
+      "n": "Libra"
     },
     {
-      "e": "♏"
+      "e": "♏",
+      "n": "Scorpio"
     },
     {
-      "e": "♐"
+      "e": "♐",
+      "n": "Sagittarius"
     },
     {
-      "e": "♑"
+      "e": "♑",
+      "n": "Capricorn"
     },
     {
-      "e": "♒"
+      "e": "♒",
+      "n": "Aquarius"
     },
     {
-      "e": "♓"
+      "e": "♓",
+      "n": "Pisces"
     },
     {
-      "e": "⛎"
+      "e": "⛎",
+      "n": "Ophiuchus"
     },
     {
-      "e": "🔀"
+      "e": "🔀",
+      "n": "shuffle tracks button"
     },
     {
-      "e": "🔁"
+      "e": "🔁",
+      "n": "repeat button"
     },
     {
-      "e": "🔂"
+      "e": "🔂",
+      "n": "repeat single button"
     },
     {
-      "e": "▶️"
+      "e": "▶️",
+      "n": "play button"
     },
     {
-      "e": "⏩"
+      "e": "⏩",
+      "n": "fast-forward button"
     },
     {
-      "e": "⏭️"
+      "e": "⏭️",
+      "n": "next track button"
     },
     {
-      "e": "⏯️"
+      "e": "⏯️",
+      "n": "play or pause button"
     },
     {
-      "e": "◀️"
+      "e": "◀️",
+      "n": "reverse button"
     },
     {
-      "e": "⏪"
+      "e": "⏪",
+      "n": "fast reverse button"
     },
     {
-      "e": "⏮️"
+      "e": "⏮️",
+      "n": "last track button"
     },
     {
-      "e": "🔼"
+      "e": "🔼",
+      "n": "upwards button"
     },
     {
-      "e": "⏫"
+      "e": "⏫",
+      "n": "fast up button"
     },
     {
-      "e": "🔽"
+      "e": "🔽",
+      "n": "downwards button"
     },
     {
-      "e": "⏬"
+      "e": "⏬",
+      "n": "fast down button"
     },
     {
-      "e": "⏸️"
+      "e": "⏸️",
+      "n": "pause button"
     },
     {
-      "e": "⏹️"
+      "e": "⏹️",
+      "n": "stop button"
     },
     {
-      "e": "⏺️"
+      "e": "⏺️",
+      "n": "record button"
     },
     {
-      "e": "⏏️"
+      "e": "⏏️",
+      "n": "eject button"
     },
     {
-      "e": "🎦"
+      "e": "🎦",
+      "n": "cinema"
     },
     {
-      "e": "🔅"
+      "e": "🔅",
+      "n": "dim button"
     },
     {
-      "e": "🔆"
+      "e": "🔆",
+      "n": "bright button"
     },
     {
-      "e": "📶"
+      "e": "📶",
+      "n": "antenna bars"
     },
     {
-      "e": "🛜"
+      "e": "🛜",
+      "n": "wireless"
     },
     {
-      "e": "📳"
+      "e": "📳",
+      "n": "vibration mode"
     },
     {
-      "e": "📴"
+      "e": "📴",
+      "n": "mobile phone off"
     },
     {
-      "e": "♀️"
+      "e": "♀️",
+      "n": "female sign"
     },
     {
-      "e": "♂️"
+      "e": "♂️",
+      "n": "male sign"
     },
     {
-      "e": "⚧️"
+      "e": "⚧️",
+      "n": "transgender symbol"
     },
     {
-      "e": "✖️"
+      "e": "✖️",
+      "n": "multiply"
     },
     {
-      "e": "➕"
+      "e": "➕",
+      "n": "plus"
     },
     {
-      "e": "➖"
+      "e": "➖",
+      "n": "minus"
     },
     {
-      "e": "➗"
+      "e": "➗",
+      "n": "divide"
     },
     {
-      "e": "🟰"
+      "e": "🟰",
+      "n": "heavy equals sign"
     },
     {
-      "e": "♾️"
+      "e": "♾️",
+      "n": "infinity"
     },
     {
-      "e": "‼️"
+      "e": "‼️",
+      "n": "double exclamation mark"
     },
     {
-      "e": "⁉️"
+      "e": "⁉️",
+      "n": "exclamation question mark"
     },
     {
-      "e": "❓"
+      "e": "❓",
+      "n": "red question mark"
     },
     {
-      "e": "❔"
+      "e": "❔",
+      "n": "white question mark"
     },
     {
-      "e": "❕"
+      "e": "❕",
+      "n": "white exclamation mark"
     },
     {
-      "e": "❗"
+      "e": "❗",
+      "n": "red exclamation mark"
     },
     {
-      "e": "〰️"
+      "e": "〰️",
+      "n": "wavy dash"
     },
     {
-      "e": "💱"
+      "e": "💱",
+      "n": "currency exchange"
     },
     {
-      "e": "💲"
+      "e": "💲",
+      "n": "heavy dollar sign"
     },
     {
-      "e": "⚕️"
+      "e": "⚕️",
+      "n": "medical symbol"
     },
     {
-      "e": "♻️"
+      "e": "♻️",
+      "n": "recycling symbol"
     },
     {
-      "e": "⚜️"
+      "e": "⚜️",
+      "n": "fleur-de-lis"
     },
     {
-      "e": "🔱"
+      "e": "🔱",
+      "n": "trident emblem"
     },
     {
-      "e": "📛"
+      "e": "📛",
+      "n": "name badge"
     },
     {
-      "e": "🔰"
+      "e": "🔰",
+      "n": "Japanese symbol for beginner"
     },
     {
-      "e": "⭕"
+      "e": "⭕",
+      "n": "hollow red circle"
     },
     {
-      "e": "✅"
+      "e": "✅",
+      "n": "check mark button"
     },
     {
-      "e": "☑️"
+      "e": "☑️",
+      "n": "check box with check"
     },
     {
-      "e": "✔️"
+      "e": "✔️",
+      "n": "check mark"
     },
     {
-      "e": "❌"
+      "e": "❌",
+      "n": "cross mark"
     },
     {
-      "e": "❎"
+      "e": "❎",
+      "n": "cross mark button"
     },
     {
-      "e": "➰"
+      "e": "➰",
+      "n": "curly loop"
     },
     {
-      "e": "➿"
+      "e": "➿",
+      "n": "double curly loop"
     },
     {
-      "e": "〽️"
+      "e": "〽️",
+      "n": "part alternation mark"
     },
     {
-      "e": "✳️"
+      "e": "✳️",
+      "n": "eight-spoked asterisk"
     },
     {
-      "e": "✴️"
+      "e": "✴️",
+      "n": "eight-pointed star"
     },
     {
-      "e": "❇️"
+      "e": "❇️",
+      "n": "sparkle"
     },
     {
-      "e": "©️"
+      "e": "©️",
+      "n": "copyright"
     },
     {
-      "e": "®️"
+      "e": "®️",
+      "n": "registered"
     },
     {
-      "e": "™️"
+      "e": "™️",
+      "n": "trade mark"
     },
     {
-      "e": "#️⃣"
+      "e": "#️⃣",
+      "n": "keycap #"
     },
     {
-      "e": "*️⃣"
+      "e": "*️⃣",
+      "n": "keycap *"
     },
     {
-      "e": "0️⃣"
+      "e": "0️⃣",
+      "n": "keycap 0"
     },
     {
-      "e": "1️⃣"
+      "e": "1️⃣",
+      "n": "keycap 1"
     },
     {
-      "e": "2️⃣"
+      "e": "2️⃣",
+      "n": "keycap 2"
     },
     {
-      "e": "3️⃣"
+      "e": "3️⃣",
+      "n": "keycap 3"
     },
     {
-      "e": "4️⃣"
+      "e": "4️⃣",
+      "n": "keycap 4"
     },
     {
-      "e": "5️⃣"
+      "e": "5️⃣",
+      "n": "keycap 5"
     },
     {
-      "e": "6️⃣"
+      "e": "6️⃣",
+      "n": "keycap 6"
     },
     {
-      "e": "7️⃣"
+      "e": "7️⃣",
+      "n": "keycap 7"
     },
     {
-      "e": "8️⃣"
+      "e": "8️⃣",
+      "n": "keycap 8"
     },
     {
-      "e": "9️⃣"
+      "e": "9️⃣",
+      "n": "keycap 9"
     },
     {
-      "e": "🔟"
+      "e": "🔟",
+      "n": "keycap 10"
     },
     {
-      "e": "🔠"
+      "e": "🔠",
+      "n": "input latin uppercase"
     },
     {
-      "e": "🔡"
+      "e": "🔡",
+      "n": "input latin lowercase"
     },
     {
-      "e": "🔢"
+      "e": "🔢",
+      "n": "input numbers"
     },
     {
-      "e": "🔣"
+      "e": "🔣",
+      "n": "input symbols"
     },
     {
-      "e": "🔤"
+      "e": "🔤",
+      "n": "input latin letters"
     },
     {
-      "e": "🅰️"
+      "e": "🅰️",
+      "n": "A button (blood type)"
     },
     {
-      "e": "🆎"
+      "e": "🆎",
+      "n": "AB button (blood type)"
     },
     {
-      "e": "🅱️"
+      "e": "🅱️",
+      "n": "B button (blood type)"
     },
     {
-      "e": "🆑"
+      "e": "🆑",
+      "n": "CL button"
     },
     {
-      "e": "🆒"
+      "e": "🆒",
+      "n": "COOL button"
     },
     {
-      "e": "🆓"
+      "e": "🆓",
+      "n": "FREE button"
     },
     {
-      "e": "ℹ️"
+      "e": "ℹ️",
+      "n": "information"
     },
     {
-      "e": "🆔"
+      "e": "🆔",
+      "n": "ID button"
     },
     {
-      "e": "Ⓜ️"
+      "e": "Ⓜ️",
+      "n": "circled M"
     },
     {
-      "e": "🆕"
+      "e": "🆕",
+      "n": "NEW button"
     },
     {
-      "e": "🆖"
+      "e": "🆖",
+      "n": "NG button"
     },
     {
-      "e": "🅾️"
+      "e": "🅾️",
+      "n": "O button (blood type)"
     },
     {
-      "e": "🆗"
+      "e": "🆗",
+      "n": "OK button"
     },
     {
-      "e": "🅿️"
+      "e": "🅿️",
+      "n": "P button"
     },
     {
-      "e": "🆘"
+      "e": "🆘",
+      "n": "SOS button"
     },
     {
-      "e": "🆙"
+      "e": "🆙",
+      "n": "UP! button"
     },
     {
-      "e": "🆚"
+      "e": "🆚",
+      "n": "VS button"
     },
     {
-      "e": "🈁"
+      "e": "🈁",
+      "n": "Japanese “here” button"
     },
     {
-      "e": "🈂️"
+      "e": "🈂️",
+      "n": "Japanese “service charge” button"
     },
     {
-      "e": "🈷️"
+      "e": "🈷️",
+      "n": "Japanese “monthly amount” button"
     },
     {
-      "e": "🈶"
+      "e": "🈶",
+      "n": "Japanese “not free of charge” button"
     },
     {
-      "e": "🈯"
+      "e": "🈯",
+      "n": "Japanese “reserved” button"
     },
     {
-      "e": "🉐"
+      "e": "🉐",
+      "n": "Japanese “bargain” button"
     },
     {
-      "e": "🈹"
+      "e": "🈹",
+      "n": "Japanese “discount” button"
     },
     {
-      "e": "🈚"
+      "e": "🈚",
+      "n": "Japanese “free of charge” button"
     },
     {
-      "e": "🈲"
+      "e": "🈲",
+      "n": "Japanese “prohibited” button"
     },
     {
-      "e": "🉑"
+      "e": "🉑",
+      "n": "Japanese “acceptable” button"
     },
     {
-      "e": "🈸"
+      "e": "🈸",
+      "n": "Japanese “application” button"
     },
     {
-      "e": "🈴"
+      "e": "🈴",
+      "n": "Japanese “passing grade” button"
     },
     {
-      "e": "🈳"
+      "e": "🈳",
+      "n": "Japanese “vacancy” button"
     },
     {
-      "e": "㊗️"
+      "e": "㊗️",
+      "n": "Japanese “congratulations” button"
     },
     {
-      "e": "㊙️"
+      "e": "㊙️",
+      "n": "Japanese “secret” button"
     },
     {
-      "e": "🈺"
+      "e": "🈺",
+      "n": "Japanese “open for business” button"
     },
     {
-      "e": "🈵"
+      "e": "🈵",
+      "n": "Japanese “no vacancy” button"
     },
     {
-      "e": "🔴"
+      "e": "🔴",
+      "n": "red circle"
     },
     {
-      "e": "🟠"
+      "e": "🟠",
+      "n": "orange circle"
     },
     {
-      "e": "🟡"
+      "e": "🟡",
+      "n": "yellow circle"
     },
     {
-      "e": "🟢"
+      "e": "🟢",
+      "n": "green circle"
     },
     {
-      "e": "🔵"
+      "e": "🔵",
+      "n": "blue circle"
     },
     {
-      "e": "🟣"
+      "e": "🟣",
+      "n": "purple circle"
     },
     {
-      "e": "🟤"
+      "e": "🟤",
+      "n": "brown circle"
     },
     {
-      "e": "⚫"
+      "e": "⚫",
+      "n": "black circle"
     },
     {
-      "e": "⚪"
+      "e": "⚪",
+      "n": "white circle"
     },
     {
-      "e": "🟥"
+      "e": "🟥",
+      "n": "red square"
     },
     {
-      "e": "🟧"
+      "e": "🟧",
+      "n": "orange square"
     },
     {
-      "e": "🟨"
+      "e": "🟨",
+      "n": "yellow square"
     },
     {
-      "e": "🟩"
+      "e": "🟩",
+      "n": "green square"
     },
     {
-      "e": "🟦"
+      "e": "🟦",
+      "n": "blue square"
     },
     {
-      "e": "🟪"
+      "e": "🟪",
+      "n": "purple square"
     },
     {
-      "e": "🟫"
+      "e": "🟫",
+      "n": "brown square"
     },
     {
-      "e": "⬛"
+      "e": "⬛",
+      "n": "black large square"
     },
     {
-      "e": "⬜"
+      "e": "⬜",
+      "n": "white large square"
     },
     {
-      "e": "◼️"
+      "e": "◼️",
+      "n": "black medium square"
     },
     {
-      "e": "◻️"
+      "e": "◻️",
+      "n": "white medium square"
     },
     {
-      "e": "◾"
+      "e": "◾",
+      "n": "black medium-small square"
     },
     {
-      "e": "◽"
+      "e": "◽",
+      "n": "white medium-small square"
     },
     {
-      "e": "▪️"
+      "e": "▪️",
+      "n": "black small square"
     },
     {
-      "e": "▫️"
+      "e": "▫️",
+      "n": "white small square"
     },
     {
-      "e": "🔶"
+      "e": "🔶",
+      "n": "large orange diamond"
     },
     {
-      "e": "🔷"
+      "e": "🔷",
+      "n": "large blue diamond"
     },
     {
-      "e": "🔸"
+      "e": "🔸",
+      "n": "small orange diamond"
     },
     {
-      "e": "🔹"
+      "e": "🔹",
+      "n": "small blue diamond"
     },
     {
-      "e": "🔺"
+      "e": "🔺",
+      "n": "red triangle pointed up"
     },
     {
-      "e": "🔻"
+      "e": "🔻",
+      "n": "red triangle pointed down"
     },
     {
-      "e": "💠"
+      "e": "💠",
+      "n": "diamond with a dot"
     },
     {
-      "e": "🔘"
+      "e": "🔘",
+      "n": "radio button"
     },
     {
-      "e": "🔳"
+      "e": "🔳",
+      "n": "white square button"
     },
     {
-      "e": "🔲"
+      "e": "🔲",
+      "n": "black square button"
     }
   ]
 }

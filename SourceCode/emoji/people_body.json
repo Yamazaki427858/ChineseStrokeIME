@@ -4,1403 +4,1766 @@
   "emojis": [
     {
       "e": "👋",
+      "n": "waving hand",
       "skin": true
     },
     {
       "e": "🤚",
+      "n": "raised back of hand",
       "skin": true
     },
     {
       "e": "🖐️",
+      "n": "hand with fingers splayed",
       "skin": true
     },
     {
       "e": "✋",
+      "n": "raised hand",
       "skin": true
     },
     {
       "e": "🖖",
+      "n": "vulcan salute",
       "skin": true
     },
     {
       "e": "🫱",
+      "n": "rightwards hand",
       "skin": true
     },
     {
       "e": "🫲",
+      "n": "leftwards hand",
       "skin": true
     },
     {
       "e": "🫳",
+      "n": "palm down hand",
       "skin": true
     },
     {
       "e": "🫴",
+      "n": "palm up hand",
       "skin": true
     },
     {
       "e": "🫷",
+      "n": "leftwards pushing hand",
       "skin": true
     },
     {
       "e": "🫸",
+      "n": "rightwards pushing hand",
       "skin": true
     },
     {
       "e": "👌",
+      "n": "OK hand",
       "skin": true
     },
     {
       "e": "🤌",
+      "n": "pinched fingers",
       "skin": true
     },
     {
       "e": "🤏",
+      "n": "pinching hand",
       "skin": true
     },
     {
       "e": "✌️",
+      "n": "victory hand",
       "skin": true
     },
     {
       "e": "🤞",
+      "n": "crossed fingers",
       "skin": true
     },
     {
       "e": "🫰",
+      "n": "hand with index finger and thumb crossed",
       "skin": true
     },
     {
       "e": "🤟",
+      "n": "love-you gesture",
       "skin": true
     },
     {
       "e": "🤘",
+      "n": "sign of the horns",
       "skin": true
     },
     {
       "e": "🤙",
+      "n": "call me hand",
       "skin": true
     },
     {
       "e": "👈",
+      "n": "backhand index pointing left",
       "skin": true
     },
     {
       "e": "👉",
+      "n": "backhand index pointing right",
       "skin": true
     },
     {
       "e": "👆",
+      "n": "backhand index pointing up",
       "skin": true
     },
     {
       "e": "🖕",
+      "n": "middle finger",
       "skin": true
     },
     {
       "e": "👇",
+      "n": "backhand index pointing down",
       "skin": true
     },
     {
       "e": "☝️",
+      "n": "index pointing up",
       "skin": true
     },
     {
       "e": "🫵",
+      "n": "index pointing at the viewer",
       "skin": true
     },
     {
       "e": "👍",
+      "n": "thumbs up",
       "skin": true
     },
     {
       "e": "👎",
+      "n": "thumbs down",
       "skin": true
     },
     {
       "e": "✊",
+      "n": "raised fist",
       "skin": true
     },
     {
       "e": "👊",
+      "n": "oncoming fist",
       "skin": true
     },
     {
       "e": "🤛",
+      "n": "left-facing fist",
       "skin": true
     },
     {
       "e": "🤜",
+      "n": "right-facing fist",
       "skin": true
     },
     {
       "e": "👏",
+      "n": "clapping hands",
       "skin": true
     },
     {
       "e": "🙌",
+      "n": "raising hands",
       "skin": true
     },
     {
       "e": "🫶",
+      "n": "heart hands",
       "skin": true
     },
     {
       "e": "👐",
+      "n": "open hands",
       "skin": true
     },
     {
       "e": "🤲",
+      "n": "palms up together",
       "skin": true
     },
     {
       "e": "🤝",
+      "n": "handshake",
       "skin": true
     },
     {
       "e": "🙏",
+      "n": "folded hands",
       "skin": true
     },
     {
       "e": "✍️",
+      "n": "writing hand",
       "skin": true
     },
     {
       "e": "💅",
+      "n": "nail polish",
       "skin": true
     },
     {
       "e": "🤳",
+      "n": "selfie",
       "skin": true
     },
     {
       "e": "💪",
+      "n": "flexed biceps",
       "skin": true
     },
     {
-      "e": "🦾"
+      "e": "🦾",
+      "n": "mechanical arm"
     },
     {
-      "e": "🦿"
+      "e": "🦿",
+      "n": "mechanical leg"
     },
     {
       "e": "🦵",
+      "n": "leg",
       "skin": true
     },
     {
       "e": "🦶",
+      "n": "foot",
       "skin": true
     },
     {
       "e": "👂",
+      "n": "ear",
       "skin": true
     },
     {
       "e": "🦻",
+      "n": "ear with hearing aid",
       "skin": true
     },
     {
       "e": "👃",
+      "n": "nose",
       "skin": true
     },
     {
-      "e": "🧠"
+      "e": "🧠",
+      "n": "brain"
     },
     {
-      "e": "🫀"
+      "e": "🫀",
+      "n": "anatomical heart"
     },
     {
-      "e": "🫁"
+      "e": "🫁",
+      "n": "lungs"
     },
     {
-      "e": "🦷"
+      "e": "🦷",
+      "n": "tooth"
     },
     {
-      "e": "🦴"
+      "e": "🦴",
+      "n": "bone"
     },
     {
-      "e": "👀"
+      "e": "👀",
+      "n": "eyes"
     },
     {
-      "e": "👁️"
+      "e": "👁️",
+      "n": "eye"
     },
     {
-      "e": "👅"
+      "e": "👅",
+      "n": "tongue"
     },
     {
-      "e": "👄"
+      "e": "👄",
+      "n": "mouth"
     },
     {
-      "e": "🫦"
+      "e": "🫦",
+      "n": "biting lip"
     },
     {
       "e": "👶",
+      "n": "baby",
       "skin": true
     },
     {
       "e": "🧒",
+      "n": "child",
       "skin": true
     },
     {
       "e": "👦",
+      "n": "boy",
       "skin": true
     },
     {
       "e": "👧",
+      "n": "girl",
       "skin": true
     },
     {
       "e": "🧑",
+      "n": "person",
       "skin": true
     },
     {
       "e": "👱",
+      "n": "person blond hair",
       "skin": true
     },
     {
       "e": "👨",
+      "n": "man",
       "skin": true
     },
     {
       "e": "🧔",
+      "n": "person beard",
       "skin": true
     },
     {
       "e": "🧔‍♂️",
+      "n": "man beard",
       "skin": true
     },
     {
       "e": "🧔‍♀️",
+      "n": "woman beard",
       "skin": true
     },
     {
       "e": "👨‍🦰",
+      "n": "man red hair",
       "skin": true
     },
     {
       "e": "👨‍🦱",
+      "n": "man curly hair",
       "skin": true
     },
     {
       "e": "👨‍🦳",
+      "n": "man white hair",
       "skin": true
     },
     {
       "e": "👨‍🦲",
+      "n": "man bald",
       "skin": true
     },
     {
       "e": "👩",
+      "n": "woman",
       "skin": true
     },
     {
       "e": "👩‍🦰",
+      "n": "woman red hair",
       "skin": true
     },
     {
       "e": "🧑‍🦰",
+      "n": "person red hair",
       "skin": true
     },
     {
       "e": "👩‍🦱",
+      "n": "woman curly hair",
       "skin": true
     },
     {
       "e": "🧑‍🦱",
+      "n": "person curly hair",
       "skin": true
     },
     {
       "e": "👩‍🦳",
+      "n": "woman white hair",
       "skin": true
     },
     {
       "e": "🧑‍🦳",
+      "n": "person white hair",
       "skin": true
     },
     {
       "e": "👩‍🦲",
+      "n": "woman bald",
       "skin": true
     },
     {
       "e": "🧑‍🦲",
+      "n": "person bald",
       "skin": true
     },
     {
       "e": "👱‍♀️",
+      "n": "woman blond hair",
       "skin": true
     },
     {
       "e": "👱‍♂️",
+      "n": "man blond hair",
       "skin": true
     },
     {
       "e": "🧓",
+      "n": "older person",
       "skin": true
     },
     {
       "e": "👴",
+      "n": "old man",
       "skin": true
     },
     {
       "e": "👵",
+      "n": "old woman",
       "skin": true
     },
     {
       "e": "🙍",
+      "n": "person frowning",
       "skin": true
     },
     {
       "e": "🙍‍♂️",
+      "n": "man frowning",
       "skin": true
     },
     {
       "e": "🙍‍♀️",
+      "n": "woman frowning",
       "skin": true
     },
     {
       "e": "🙎",
+      "n": "person pouting",
       "skin": true
     },
     {
       "e": "🙎‍♂️",
+      "n": "man pouting",
       "skin": true
     },
     {
       "e": "🙎‍♀️",
+      "n": "woman pouting",
       "skin": true
     },
     {
       "e": "🙅",
+      "n": "person gesturing NO",
       "skin": true
     },
     {
       "e": "🙅‍♂️",
+      "n": "man gesturing NO",
       "skin": true
     },
     {
       "e": "🙅‍♀️",
+      "n": "woman gesturing NO",
       "skin": true
     },
     {
       "e": "🙆",
+      "n": "person gesturing OK",
       "skin": true
     },
     {
       "e": "🙆‍♂️",
+      "n": "man gesturing OK",
       "skin": true
     },
     {
       "e": "🙆‍♀️",
+      "n": "woman gesturing OK",
       "skin": true
     },
     {
       "e": "💁",
+      "n": "person tipping hand",
       "skin": true
     },
     {
       "e": "💁‍♂️",
+      "n": "man tipping hand",
       "skin": true
     },
     {
       "e": "💁‍♀️",
+      "n": "woman tipping hand",
       "skin": true
     },
     {
       "e": "🙋",
+      "n": "person raising hand",
       "skin": true
     },
     {
       "e": "🙋‍♂️",
+      "n": "man raising hand",
       "skin": true
     },
     {
       "e": "🙋‍♀️",
+      "n": "woman raising hand",
       "skin": true
     },
     {
       "e": "🧏",
+      "n": "deaf person",
       "skin": true
     },
     {
       "e": "🧏‍♂️",
+      "n": "deaf man",
       "skin": true
     },
     {
       "e": "🧏‍♀️",
+      "n": "deaf woman",
       "skin": true
     },
     {
       "e": "🙇",
+      "n": "person bowing",
       "skin": true
     },
     {
       "e": "🙇‍♂️",
+      "n": "man bowing",
       "skin": true
     },
     {
       "e": "🙇‍♀️",
+      "n": "woman bowing",
       "skin": true
     },
     {
       "e": "🤦",
+      "n": "person facepalming",
       "skin": true
     },
     {
       "e": "🤦‍♂️",
+      "n": "man facepalming",
       "skin": true
     },
     {
       "e": "🤦‍♀️",
+      "n": "woman facepalming",
       "skin": true
     },
     {
       "e": "🤷",
+      "n": "person shrugging",
       "skin": true
     },
     {
       "e": "🤷‍♂️",
+      "n": "man shrugging",
       "skin": true
     },
     {
       "e": "🤷‍♀️",
+      "n": "woman shrugging",
       "skin": true
     },
     {
       "e": "🧑‍⚕️",
+      "n": "health worker",
       "skin": true
     },
     {
       "e": "👨‍⚕️",
+      "n": "man health worker",
       "skin": true
     },
     {
       "e": "👩‍⚕️",
+      "n": "woman health worker",
       "skin": true
     },
     {
       "e": "🧑‍🎓",
+      "n": "student",
       "skin": true
     },
     {
       "e": "👨‍🎓",
+      "n": "man student",
       "skin": true
     },
     {
       "e": "👩‍🎓",
+      "n": "woman student",
       "skin": true
     },
     {
       "e": "🧑‍🏫",
+      "n": "teacher",
       "skin": true
     },
     {
       "e": "👨‍🏫",
+      "n": "man teacher",
       "skin": true
     },
     {
       "e": "👩‍🏫",
+      "n": "woman teacher",
       "skin": true
     },
     {
       "e": "🧑‍⚖️",
+      "n": "judge",
       "skin": true
     },
     {
       "e": "👨‍⚖️",
+      "n": "man judge",
       "skin": true
     },
     {
       "e": "👩‍⚖️",
+      "n": "woman judge",
       "skin": true
     },
     {
       "e": "🧑‍🌾",
+      "n": "farmer",
       "skin": true
     },
     {
       "e": "👨‍🌾",
+      "n": "man farmer",
       "skin": true
     },
     {
       "e": "👩‍🌾",
+      "n": "woman farmer",
       "skin": true
     },
     {
       "e": "🧑‍🍳",
+      "n": "cook",
       "skin": true
     },
     {
       "e": "👨‍🍳",
+      "n": "man cook",
       "skin": true
     },
     {
       "e": "👩‍🍳",
+      "n": "woman cook",
       "skin": true
     },
     {
       "e": "🧑‍🔧",
+      "n": "mechanic",
       "skin": true
     },
     {
       "e": "👨‍🔧",
+      "n": "man mechanic",
       "skin": true
     },
     {
       "e": "👩‍🔧",
+      "n": "woman mechanic",
       "skin": true
     },
     {
       "e": "🧑‍🏭",
+      "n": "factory worker",
       "skin": true
     },
     {
       "e": "👨‍🏭",
+      "n": "man factory worker",
       "skin": true
     },
     {
       "e": "👩‍🏭",
+      "n": "woman factory worker",
       "skin": true
     },
     {
       "e": "🧑‍💼",
+      "n": "office worker",
       "skin": true
     },
     {
       "e": "👨‍💼",
+      "n": "man office worker",
       "skin": true
     },
     {
       "e": "👩‍💼",
+      "n": "woman office worker",
       "skin": true
     },
     {
       "e": "🧑‍🔬",
+      "n": "scientist",
       "skin": true
     },
     {
       "e": "👨‍🔬",
+      "n": "man scientist",
       "skin": true
     },
     {
       "e": "👩‍🔬",
+      "n": "woman scientist",
       "skin": true
     },
     {
       "e": "🧑‍💻",
+      "n": "technologist",
       "skin": true
     },
     {
       "e": "👨‍💻",
+      "n": "man technologist",
       "skin": true
     },
     {
       "e": "👩‍💻",
+      "n": "woman technologist",
       "skin": true
     },
     {
       "e": "🧑‍🎤",
+      "n": "singer",
       "skin": true
     },
     {
       "e": "👨‍🎤",
+      "n": "man singer",
       "skin": true
     },
     {
       "e": "👩‍🎤",
+      "n": "woman singer",
       "skin": true
     },
     {
       "e": "🧑‍🎨",
+      "n": "artist",
       "skin": true
     },
     {
       "e": "👨‍🎨",
+      "n": "man artist",
       "skin": true
     },
     {
       "e": "👩‍🎨",
+      "n": "woman artist",
       "skin": true
     },
     {
       "e": "🧑‍✈️",
+      "n": "pilot",
       "skin": true
     },
     {
       "e": "👨‍✈️",
+      "n": "man pilot",
       "skin": true
     },
     {
       "e": "👩‍✈️",
+      "n": "woman pilot",
       "skin": true
     },
     {
       "e": "🧑‍🚀",
+      "n": "astronaut",
       "skin": true
     },
     {
       "e": "👨‍🚀",
+      "n": "man astronaut",
       "skin": true
     },
     {
       "e": "👩‍🚀",
+      "n": "woman astronaut",
       "skin": true
     },
     {
       "e": "🧑‍🚒",
+      "n": "firefighter",
       "skin": true
     },
     {
       "e": "👨‍🚒",
+      "n": "man firefighter",
       "skin": true
     },
     {
       "e": "👩‍🚒",
+      "n": "woman firefighter",
       "skin": true
     },
     {
       "e": "👮",
+      "n": "police officer",
       "skin": true
     },
     {
       "e": "👮‍♂️",
+      "n": "man police officer",
       "skin": true
     },
     {
       "e": "👮‍♀️",
+      "n": "woman police officer",
       "skin": true
     },
     {
       "e": "🕵️",
+      "n": "detective",
       "skin": true
     },
     {
       "e": "🕵️‍♂️",
+      "n": "man detective",
       "skin": true
     },
     {
       "e": "🕵️‍♀️",
+      "n": "woman detective",
       "skin": true
     },
     {
       "e": "💂",
+      "n": "guard",
       "skin": true
     },
     {
       "e": "💂‍♂️",
+      "n": "man guard",
       "skin": true
     },
     {
       "e": "💂‍♀️",
+      "n": "woman guard",
       "skin": true
     },
     {
       "e": "🥷",
+      "n": "ninja",
       "skin": true
     },
     {
       "e": "👷",
+      "n": "construction worker",
       "skin": true
     },
     {
       "e": "👷‍♂️",
+      "n": "man construction worker",
       "skin": true
     },
     {
       "e": "👷‍♀️",
+      "n": "woman construction worker",
       "skin": true
     },
     {
       "e": "🫅",
+      "n": "person with crown",
       "skin": true
     },
     {
       "e": "🤴",
+      "n": "prince",
       "skin": true
     },
     {
       "e": "👸",
+      "n": "princess",
       "skin": true
     },
     {
       "e": "👳",
+      "n": "person wearing turban",
       "skin": true
     },
     {
       "e": "👳‍♂️",
+      "n": "man wearing turban",
       "skin": true
     },
     {
       "e": "👳‍♀️",
+      "n": "woman wearing turban",
       "skin": true
     },
     {
       "e": "👲",
+      "n": "person with skullcap",
       "skin": true
     },
     {
       "e": "🧕",
+      "n": "woman with headscarf",
       "skin": true
     },
     {
       "e": "🤵",
+      "n": "person in tuxedo",
       "skin": true
     },
     {
       "e": "🤵‍♂️",
+      "n": "man in tuxedo",
       "skin": true
     },
     {
       "e": "🤵‍♀️",
+      "n": "woman in tuxedo",
       "skin": true
     },
     {
       "e": "👰",
+      "n": "person with veil",
       "skin": true
     },
     {
       "e": "👰‍♂️",
+      "n": "man with veil",
       "skin": true
     },
     {
       "e": "👰‍♀️",
+      "n": "woman with veil",
       "skin": true
     },
     {
       "e": "🤰",
+      "n": "pregnant woman",
       "skin": true
     },
     {
       "e": "🫃",
+      "n": "pregnant man",
       "skin": true
     },
     {
       "e": "🫄",
+      "n": "pregnant person",
       "skin": true
     },
     {
       "e": "🤱",
+      "n": "breast-feeding",
       "skin": true
     },
     {
       "e": "👩‍🍼",
+      "n": "woman feeding baby",
       "skin": true
     },
     {
       "e": "👨‍🍼",
+      "n": "man feeding baby",
       "skin": true
     },
     {
       "e": "🧑‍🍼",
+      "n": "person feeding baby",
       "skin": true
     },
     {
       "e": "👼",
+      "n": "baby angel",
       "skin": true
     },
     {
       "e": "🎅",
+      "n": "Santa Claus",
       "skin": true
     },
     {
       "e": "🤶",
+      "n": "Mrs. Claus",
       "skin": true
     },
     {
       "e": "🧑‍🎄",
+      "n": "Mx Claus",
       "skin": true
     },
     {
       "e": "🦸",
+      "n": "superhero",
       "skin": true
     },
     {
       "e": "🦸‍♂️",
+      "n": "man superhero",
       "skin": true
     },
     {
       "e": "🦸‍♀️",
+      "n": "woman superhero",
       "skin": true
     },
     {
       "e": "🦹",
+      "n": "supervillain",
       "skin": true
     },
     {
       "e": "🦹‍♂️",
+      "n": "man supervillain",
       "skin": true
     },
     {
       "e": "🦹‍♀️",
+      "n": "woman supervillain",
       "skin": true
     },
     {
       "e": "🧙",
+      "n": "mage",
       "skin": true
     },
     {
       "e": "🧙‍♂️",
+      "n": "man mage",
       "skin": true
     },
     {
       "e": "🧙‍♀️",
+      "n": "woman mage",
       "skin": true
     },
     {
       "e": "🧚",
+      "n": "fairy",
       "skin": true
     },
     {
       "e": "🧚‍♂️",
+      "n": "man fairy",
       "skin": true
     },
     {
       "e": "🧚‍♀️",
+      "n": "woman fairy",
       "skin": true
     },
     {
       "e": "🧛",
+      "n": "vampire",
       "skin": true
     },
     {
       "e": "🧛‍♂️",
+      "n": "man vampire",
       "skin": true
     },
     {
       "e": "🧛‍♀️",
+      "n": "woman vampire",
       "skin": true
     },
     {
       "e": "🧜",
+      "n": "merperson",
       "skin": true
     },
     {
       "e": "🧜‍♂️",
+      "n": "merman",
       "skin": true
     },
     {
       "e": "🧜‍♀️",
+      "n": "mermaid",
       "skin": true
     },
     {
       "e": "🧝",
+      "n": "elf",
       "skin": true
     },
     {
       "e": "🧝‍♂️",
+      "n": "man elf",
       "skin": true
     },
     {
       "e": "🧝‍♀️",
+      "n": "woman elf",
       "skin": true
     },
     {
-      "e": "🧞"
+      "e": "🧞",
+      "n": "genie"
     },
     {
-      "e": "🧞‍♂️"
+      "e": "🧞‍♂️",
+      "n": "man genie"
     },
     {
-      "e": "🧞‍♀️"
+      "e": "🧞‍♀️",
+      "n": "woman genie"
     },
     {
-      "e": "🧟"
+      "e": "🧟",
+      "n": "zombie"
     },
     {
-      "e": "🧟‍♂️"
+      "e": "🧟‍♂️",
+      "n": "man zombie"
     },
     {
-      "e": "🧟‍♀️"
+      "e": "🧟‍♀️",
+      "n": "woman zombie"
     },
     {
-      "e": "🧌"
+      "e": "🧌",
+      "n": "troll"
     },
     {
       "e": "💆",
+      "n": "person getting massage",
       "skin": true
     },
     {
       "e": "💆‍♂️",
+      "n": "man getting massage",
       "skin": true
     },
     {
       "e": "💆‍♀️",
+      "n": "woman getting massage",
       "skin": true
     },
     {
       "e": "💇",
+      "n": "person getting haircut",
       "skin": true
     },
     {
       "e": "💇‍♂️",
+      "n": "man getting haircut",
       "skin": true
     },
     {
       "e": "💇‍♀️",
+      "n": "woman getting haircut",
       "skin": true
     },
     {
       "e": "🚶",
+      "n": "person walking",
       "skin": true
     },
     {
       "e": "🚶‍♂️",
+      "n": "man walking",
       "skin": true
     },
     {
       "e": "🚶‍♀️",
+      "n": "woman walking",
       "skin": true
     },
     {
       "e": "🧍",
+      "n": "person standing",
       "skin": true
     },
     {
       "e": "🧍‍♂️",
+      "n": "man standing",
       "skin": true
     },
     {
       "e": "🧍‍♀️",
+      "n": "woman standing",
       "skin": true
     },
     {
       "e": "🧎",
+      "n": "person kneeling",
       "skin": true
     },
     {
       "e": "🧎‍♂️",
+      "n": "man kneeling",
       "skin": true
     },
     {
       "e": "🧎‍♀️",
+      "n": "woman kneeling",
       "skin": true
     },
     {
       "e": "🧑‍🦯",
+      "n": "person with white cane",
       "skin": true
     },
     {
       "e": "👨‍🦯",
+      "n": "man with white cane",
       "skin": true
     },
     {
       "e": "👩‍🦯",
+      "n": "woman with white cane",
       "skin": true
     },
     {
       "e": "🧑‍🦼",
+      "n": "person in motorized wheelchair",
       "skin": true
     },
     {
       "e": "👨‍🦼",
+      "n": "man in motorized wheelchair",
       "skin": true
     },
     {
       "e": "👩‍🦼",
+      "n": "woman in motorized wheelchair",
       "skin": true
     },
     {
       "e": "🧑‍🦽",
+      "n": "person in manual wheelchair",
       "skin": true
     },
     {
       "e": "👨‍🦽",
+      "n": "man in manual wheelchair",
       "skin": true
     },
     {
       "e": "👩‍🦽",
+      "n": "woman in manual wheelchair",
       "skin": true
     },
     {
       "e": "🏃",
+      "n": "person running",
       "skin": true
     },
     {
       "e": "🏃‍♂️",
+      "n": "man running",
       "skin": true
     },
     {
       "e": "🏃‍♀️",
+      "n": "woman running",
       "skin": true
     },
     {
       "e": "💃",
+      "n": "woman dancing",
       "skin": true
     },
     {
       "e": "🕺",
+      "n": "man dancing",
       "skin": true
     },
     {
       "e": "🕴️",
+      "n": "person in suit levitating",
       "skin": true
     },
     {
       "e": "👯",
+      "n": "people with bunny ears",
       "skin": true
     },
     {
       "e": "👯‍♂️",
+      "n": "men with bunny ears",
       "skin": true
     },
     {
       "e": "👯‍♀️",
+      "n": "women with bunny ears",
       "skin": true
     },
     {
       "e": "🧖",
+      "n": "person in steamy room",
       "skin": true
     },
     {
       "e": "🧖‍♂️",
+      "n": "man in steamy room",
       "skin": true
     },
     {
       "e": "🧖‍♀️",
+      "n": "woman in steamy room",
       "skin": true
     },
     {
       "e": "🧗",
+      "n": "person climbing",
       "skin": true
     },
     {
       "e": "🧗‍♂️",
+      "n": "man climbing",
       "skin": true
     },
     {
       "e": "🧗‍♀️",
+      "n": "woman climbing",
       "skin": true
     },
     {
-      "e": "🤺"
+      "e": "🤺",
+      "n": "person fencing"
     },
     {
       "e": "🏇",
+      "n": "horse racing",
       "skin": true
     },
     {
-      "e": "⛷️"
+      "e": "⛷️",
+      "n": "skier"
     },
     {
       "e": "🏂",
+      "n": "snowboarder",
       "skin": true
     },
     {
       "e": "🏌️",
+      "n": "person golfing",
       "skin": true
     },
     {
       "e": "🏌️‍♂️",
+      "n": "man golfing",
       "skin": true
     },
     {
       "e": "🏌️‍♀️",
+      "n": "woman golfing",
       "skin": true
     },
     {
       "e": "🏄",
+      "n": "person surfing",
       "skin": true
     },
     {
       "e": "🏄‍♂️",
+      "n": "man surfing",
       "skin": true
     },
     {
       "e": "🏄‍♀️",
+      "n": "woman surfing",
       "skin": true
     },
     {
       "e": "🚣",
+      "n": "person rowing boat",
       "skin": true
     },
     {
       "e": "🚣‍♂️",
+      "n": "man rowing boat",
       "skin": true
     },
     {
       "e": "🚣‍♀️",
+      "n": "woman rowing boat",
       "skin": true
     },
     {
       "e": "🏊",
+      "n": "person swimming",
       "skin": true
     },
     {
       "e": "🏊‍♂️",
+      "n": "man swimming",
       "skin": true
     },
     {
       "e": "🏊‍♀️",
+      "n": "woman swimming",
       "skin": true
     },
     {
       "e": "⛹️",
+      "n": "person bouncing ball",
       "skin": true
     },
     {
       "e": "⛹️‍♂️",
+      "n": "man bouncing ball",
       "skin": true
     },
     {
       "e": "⛹️‍♀️",
+      "n": "woman bouncing ball",
       "skin": true
     },
     {
       "e": "🏋️",
+      "n": "person lifting weights",
       "skin": true
     },
     {
       "e": "🏋️‍♂️",
+      "n": "man lifting weights",
       "skin": true
     },
     {
       "e": "🏋️‍♀️",
+      "n": "woman lifting weights",
       "skin": true
     },
     {
       "e": "🚴",
+      "n": "person biking",
       "skin": true
     },
     {
       "e": "🚴‍♂️",
+      "n": "man biking",
       "skin": true
     },
     {
       "e": "🚴‍♀️",
+      "n": "woman biking",
       "skin": true
     },
     {
       "e": "🚵",
+      "n": "person mountain biking",
       "skin": true
     },
     {
       "e": "🚵‍♂️",
+      "n": "man mountain biking",
       "skin": true
     },
     {
       "e": "🚵‍♀️",
+      "n": "woman mountain biking",
       "skin": true
     },
     {
       "e": "🤸",
+      "n": "person cartwheeling",
       "skin": true
     },
     {
       "e": "🤸‍♂️",
+      "n": "man cartwheeling",
       "skin": true
     },
     {
       "e": "🤸‍♀️",
+      "n": "woman cartwheeling",
       "skin": true
     },
     {
       "e": "🤼",
+      "n": "people wrestling",
       "skin": true
     },
     {
       "e": "🤼‍♂️",
+      "n": "men wrestling",
       "skin": true
     },
     {
       "e": "🤼‍♀️",
+      "n": "women wrestling",
       "skin": true
     },
     {
       "e": "🤽",
+      "n": "person playing water polo",
       "skin": true
     },
     {
       "e": "🤽‍♂️",
+      "n": "man playing water polo",
       "skin": true
     },
     {
       "e": "🤽‍♀️",
+      "n": "woman playing water polo",
       "skin": true
     },
     {
       "e": "🤾",
+      "n": "person playing handball",
       "skin": true
     },
     {
       "e": "🤾‍♂️",
+      "n": "man playing handball",
       "skin": true
     },
     {
       "e": "🤾‍♀️",
+      "n": "woman playing handball",
       "skin": true
     },
     {
       "e": "🤹",
+      "n": "person juggling",
       "skin": true
     },
     {
       "e": "🤹‍♂️",
+      "n": "man juggling",
       "skin": true
     },
     {
       "e": "🤹‍♀️",
+      "n": "woman juggling",
       "skin": true
     },
     {
       "e": "🧘",
+      "n": "person in lotus position",
       "skin": true
     },
     {
       "e": "🧘‍♂️",
+      "n": "man in lotus position",
       "skin": true
     },
     {
       "e": "🧘‍♀️",
+      "n": "woman in lotus position",
       "skin": true
     },
     {
       "e": "🛀",
+      "n": "person taking bath",
       "skin": true
     },
     {
       "e": "🛌",
+      "n": "person in bed",
       "skin": true
     },
     {
       "e": "🧑‍🤝‍🧑",
+      "n": "people holding hands",
       "skin": true
     },
     {
       "e": "👭",
+      "n": "women holding hands",
       "skin": true
     },
     {
       "e": "👫",
+      "n": "woman and man holding hands",
       "skin": true
     },
     {
       "e": "👬",
+      "n": "men holding hands",
       "skin": true
     },
     {
       "e": "💏",
+      "n": "kiss",
       "skin": true
     },
     {
       "e": "👩‍❤️‍💋‍👨",
+      "n": "kiss woman, man",
       "skin": true
     },
     {
       "e": "👨‍❤️‍💋‍👨",
+      "n": "kiss man, man",
       "skin": true
     },
     {
       "e": "👩‍❤️‍💋‍👩",
+      "n": "kiss woman, woman",
       "skin": true
     },
     {
       "e": "💑",
+      "n": "couple with heart",
       "skin": true
     },
     {
       "e": "👩‍❤️‍👨",
+      "n": "couple with heart woman, man",
       "skin": true
     },
     {
       "e": "👨‍❤️‍👨",
+      "n": "couple with heart man, man",
       "skin": true
     },
     {
       "e": "👩‍❤️‍👩",
+      "n": "couple with heart woman, woman",
       "skin": true
     },
     {
-      "e": "👨‍👩‍👦"
+      "e": "👨‍👩‍👦",
+      "n": "family man, woman, boy"
     },
     {
-      "e": "👨‍👩‍👧"
+      "e": "👨‍👩‍👧",
+      "n": "family man, woman, girl"
     },
     {
-      "e": "👨‍👩‍👧‍👦"
+      "e": "👨‍👩‍👧‍👦",
+      "n": "family man, woman, girl, boy"
     },
     {
-      "e": "👨‍👩‍👦‍👦"
+      "e": "👨‍👩‍👦‍👦",
+      "n": "family man, woman, boy, boy"
     },
     {
-      "e": "👨‍👩‍👧‍👧"
+      "e": "👨‍👩‍👧‍👧",
+      "n": "family man, woman, girl, girl"
     },
     {
-      "e": "👨‍👨‍👦"
+      "e": "👨‍👨‍👦",
+      "n": "family man, man, boy"
     },
     {
-      "e": "👨‍👨‍👧"
+      "e": "👨‍👨‍👧",
+      "n": "family man, man, girl"
     },
     {
-      "e": "👨‍👨‍👧‍👦"
+      "e": "👨‍👨‍👧‍👦",
+      "n": "family man, man, girl, boy"
     },
     {
-      "e": "👨‍👨‍👦‍👦"
+      "e": "👨‍👨‍👦‍👦",
+      "n": "family man, man, boy, boy"
     },
     {
-      "e": "👨‍👨‍👧‍👧"
+      "e": "👨‍👨‍👧‍👧",
+      "n": "family man, man, girl, girl"
     },
     {
-      "e": "👩‍👩‍👦"
+      "e": "👩‍👩‍👦",
+      "n": "family woman, woman, boy"
     },
     {
-      "e": "👩‍👩‍👧"
+      "e": "👩‍👩‍👧",
+      "n": "family woman, woman, girl"
     },
     {
-      "e": "👩‍👩‍👧‍👦"
+      "e": "👩‍👩‍👧‍👦",
+      "n": "family woman, woman, girl, boy"
     },
     {
-      "e": "👩‍👩‍👦‍👦"
+      "e": "👩‍👩‍👦‍👦",
+      "n": "family woman, woman, boy, boy"
     },
     {
-      "e": "👩‍👩‍👧‍👧"
+      "e": "👩‍👩‍👧‍👧",
+      "n": "family woman, woman, girl, girl"
     },
     {
-      "e": "👨‍👦"
+      "e": "👨‍👦",
+      "n": "family man, boy"
     },
     {
-      "e": "👨‍👦‍👦"
+      "e": "👨‍👦‍👦",
+      "n": "family man, boy, boy"
     },
     {
-      "e": "👨‍👧"
+      "e": "👨‍👧",
+      "n": "family man, girl"
     },
     {
-      "e": "👨‍👧‍👦"
+      "e": "👨‍👧‍👦",
+      "n": "family man, girl, boy"
     },
     {
-      "e": "👨‍👧‍👧"
+      "e": "👨‍👧‍👧",
+      "n": "family man, girl, girl"
     },
     {
-      "e": "👩‍👦"
+      "e": "👩‍👦",
+      "n": "family woman, boy"
     },
     {
-      "e": "👩‍👦‍👦"
+      "e": "👩‍👦‍👦",
+      "n": "family woman, boy, boy"
     },
     {
-      "e": "👩‍👧"
+      "e": "👩‍👧",
+      "n": "family woman, girl"
     },
     {
-      "e": "👩‍👧‍👦"
+      "e": "👩‍👧‍👦",
+      "n": "family woman, girl, boy"
     },
     {
-      "e": "👩‍👧‍👧"
+      "e": "👩‍👧‍👧",
+      "n": "family woman, girl, girl"
     },
     {
-      "e": "🗣️"
+      "e": "🗣️",
+      "n": "speaking head"
     },
     {
-      "e": "👤"
+      "e": "👤",
+      "n": "bust in silhouette"
     },
     {
-      "e": "👥"
+      "e": "👥",
+      "n": "busts in silhouette"
     },
     {
-      "e": "🫂"
+      "e": "🫂",
+      "n": "people hugging"
     },
     {
-      "e": "👪"
+      "e": "👪",
+      "n": "family"
     },
     {
-      "e": "👣"
+      "e": "👣",
+      "n": "footprints"
     }
   ]
 }

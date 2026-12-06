@@ -3,19 +3,24 @@
   "label_zh": "旗幟",
   "emojis": [
     {
-      "e": "🏁"
+      "e": "🏁",
+      "n": "chequered flag"
     },
     {
-      "e": "🚩"
+      "e": "🚩",
+      "n": "triangular flag"
     },
     {
-      "e": "🎌"
+      "e": "🎌",
+      "n": "crossed flags"
     },
     {
-      "e": "🏴"
+      "e": "🏴",
+      "n": "black flag"
     },
     {
-      "e": "🏳️"
+      "e": "🏳️",
+      "n": "white flag"
     }
   ]
 }

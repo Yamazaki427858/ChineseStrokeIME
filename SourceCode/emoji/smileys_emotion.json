@@ -3,502 +3,668 @@
   "label_zh": "笑臉",
   "emojis": [
     {
-      "e": "😀"
+      "e": "😀",
+      "n": "grinning face"
     },
     {
-      "e": "😃"
+      "e": "😃",
+      "n": "grinning face with big eyes"
     },
     {
-      "e": "😄"
+      "e": "😄",
+      "n": "grinning face with smiling eyes"
     },
     {
-      "e": "😁"
+      "e": "😁",
+      "n": "beaming face with smiling eyes"
     },
     {
-      "e": "😆"
+      "e": "😆",
+      "n": "grinning squinting face"
     },
     {
-      "e": "😅"
+      "e": "😅",
+      "n": "grinning face with sweat"
     },
     {
-      "e": "🤣"
+      "e": "🤣",
+      "n": "rolling on the floor laughing"
     },
     {
-      "e": "😂"
+      "e": "😂",
+      "n": "face with tears of joy"
     },
     {
-      "e": "🙂"
+      "e": "🙂",
+      "n": "slightly smiling face"
     },
     {
-      "e": "🙃"
+      "e": "🙃",
+      "n": "upside-down face"
     },
     {
-      "e": "🫠"
+      "e": "🫠",
+      "n": "melting face"
     },
     {
-      "e": "😉"
+      "e": "😉",
+      "n": "winking face"
     },
     {
-      "e": "😊"
+      "e": "😊",
+      "n": "smiling face with smiling eyes"
     },
     {
-      "e": "😇"
+      "e": "😇",
+      "n": "smiling face with halo"
     },
     {
-      "e": "🥰"
+      "e": "🥰",
+      "n": "smiling face with hearts"
     },
     {
-      "e": "😍"
+      "e": "😍",
+      "n": "smiling face with heart-eyes"
     },
     {
-      "e": "🤩"
+      "e": "🤩",
+      "n": "star-struck"
     },
     {
-      "e": "😘"
+      "e": "😘",
+      "n": "face blowing a kiss"
     },
     {
-      "e": "😗"
+      "e": "😗",
+      "n": "kissing face"
     },
     {
-      "e": "☺️"
+      "e": "☺️",
+      "n": "smiling face"
     },
     {
-      "e": "😚"
+      "e": "😚",
+      "n": "kissing face with closed eyes"
     },
     {
-      "e": "😙"
+      "e": "😙",
+      "n": "kissing face with smiling eyes"
     },
     {
-      "e": "🥲"
+      "e": "🥲",
+      "n": "smiling face with tear"
     },
     {
-      "e": "😋"
+      "e": "😋",
+      "n": "face savoring food"
     },
     {
-      "e": "😛"
+      "e": "😛",
+      "n": "face with tongue"
     },
     {
-      "e": "😜"
+      "e": "😜",
+      "n": "winking face with tongue"
     },
     {
-      "e": "🤪"
+      "e": "🤪",
+      "n": "zany face"
     },
     {
-      "e": "😝"
+      "e": "😝",
+      "n": "squinting face with tongue"
     },
     {
-      "e": "🤑"
+      "e": "🤑",
+      "n": "money-mouth face"
     },
     {
-      "e": "🤗"
+      "e": "🤗",
+      "n": "smiling face with open hands"
     },
     {
-      "e": "🤭"
+      "e": "🤭",
+      "n": "face with hand over mouth"
     },
     {
-      "e": "🫢"
+      "e": "🫢",
+      "n": "face with open eyes and hand over mouth"
     },
     {
-      "e": "🫣"
+      "e": "🫣",
+      "n": "face with peeking eye"
     },
     {
-      "e": "🤫"
+      "e": "🤫",
+      "n": "shushing face"
     },
     {
-      "e": "🤔"
+      "e": "🤔",
+      "n": "thinking face"
     },
     {
-      "e": "🫡"
+      "e": "🫡",
+      "n": "saluting face"
     },
     {
-      "e": "🤐"
+      "e": "🤐",
+      "n": "zipper-mouth face"
     },
     {
-      "e": "🤨"
+      "e": "🤨",
+      "n": "face with raised eyebrow"
     },
     {
-      "e": "😐"
+      "e": "😐",
+      "n": "neutral face"
     },
     {
-      "e": "😑"
+      "e": "😑",
+      "n": "expressionless face"
     },
     {
-      "e": "😶"
+      "e": "😶",
+      "n": "face without mouth"
     },
     {
-      "e": "🫥"
+      "e": "🫥",
+      "n": "dotted line face"
     },
     {
-      "e": "😶‍🌫️"
+      "e": "😶‍🌫️",
+      "n": "face in clouds"
     },
     {
-      "e": "😏"
+      "e": "😏",
+      "n": "smirking face"
     },
     {
-      "e": "😒"
+      "e": "😒",
+      "n": "unamused face"
     },
     {
-      "e": "🙄"
+      "e": "🙄",
+      "n": "face with rolling eyes"
     },
     {
-      "e": "😬"
+      "e": "😬",
+      "n": "grimacing face"
     },
     {
-      "e": "😮‍💨"
+      "e": "😮‍💨",
+      "n": "face exhaling"
     },
     {
-      "e": "🤥"
+      "e": "🤥",
+      "n": "lying face"
     },
     {
-      "e": "🫨"
+      "e": "🫨",
+      "n": "shaking face"
     },
     {
-      "e": "😌"
+      "e": "😌",
+      "n": "relieved face"
     },
     {
-      "e": "😔"
+      "e": "😔",
+      "n": "pensive face"
     },
     {
-      "e": "😪"
+      "e": "😪",
+      "n": "sleepy face"
     },
     {
-      "e": "🤤"
+      "e": "🤤",
+      "n": "drooling face"
     },
     {
-      "e": "😴"
+      "e": "😴",
+      "n": "sleeping face"
     },
     {
-      "e": "😷"
+      "e": "😷",
+      "n": "face with medical mask"
     },
     {
-      "e": "🤒"
+      "e": "🤒",
+      "n": "face with thermometer"
     },
     {
-      "e": "🤕"
+      "e": "🤕",
+      "n": "face with head-bandage"
     },
     {
-      "e": "🤢"
+      "e": "🤢",
+      "n": "nauseated face"
     },
     {
-      "e": "🤮"
+      "e": "🤮",
+      "n": "face vomiting"
     },
     {
-      "e": "🤧"
+      "e": "🤧",
+      "n": "sneezing face"
     },
     {
-      "e": "🥵"
+      "e": "🥵",
+      "n": "hot face"
     },
     {
-      "e": "🥶"
+      "e": "🥶",
+      "n": "cold face"
     },
     {
-      "e": "🥴"
+      "e": "🥴",
+      "n": "woozy face"
     },
     {
-      "e": "😵"
+      "e": "😵",
+      "n": "face with crossed-out eyes"
     },
     {
-      "e": "😵‍💫"
+      "e": "😵‍💫",
+      "n": "face with spiral eyes"
     },
     {
-      "e": "🤯"
+      "e": "🤯",
+      "n": "exploding head"
     },
     {
-      "e": "🤠"
+      "e": "🤠",
+      "n": "cowboy hat face"
     },
     {
-      "e": "🥳"
+      "e": "🥳",
+      "n": "partying face"
     },
     {
-      "e": "🥸"
+      "e": "🥸",
+      "n": "disguised face"
     },
     {
-      "e": "😎"
+      "e": "😎",
+      "n": "smiling face with sunglasses"
     },
     {
-      "e": "🤓"
+      "e": "🤓",
+      "n": "nerd face"
     },
     {
-      "e": "🧐"
+      "e": "🧐",
+      "n": "face with monocle"
     },
     {
-      "e": "😕"
+      "e": "😕",
+      "n": "confused face"
     },
     {
-      "e": "🫤"
+      "e": "🫤",
+      "n": "face with diagonal mouth"
     },
     {
-      "e": "😟"
+      "e": "😟",
+      "n": "worried face"
     },
     {
-      "e": "🙁"
+      "e": "🙁",
+      "n": "slightly frowning face"
     },
     {
-      "e": "☹️"
+      "e": "☹️",
+      "n": "frowning face"
     },
     {
-      "e": "😮"
+      "e": "😮",
+      "n": "face with open mouth"
     },
     {
-      "e": "😯"
+      "e": "😯",
+      "n": "hushed face"
     },
     {
-      "e": "😲"
+      "e": "😲",
+      "n": "astonished face"
     },
     {
-      "e": "😳"
+      "e": "😳",
+      "n": "flushed face"
     },
     {
-      "e": "🥺"
+      "e": "🥺",
+      "n": "pleading face"
     },
     {
-      "e": "🥹"
+      "e": "🥹",
+      "n": "face holding back tears"
     },
     {
-      "e": "😦"
+      "e": "😦",
+      "n": "frowning face with open mouth"
     },
     {
-      "e": "😧"
+      "e": "😧",
+      "n": "anguished face"
     },
     {
-      "e": "😨"
+      "e": "😨",
+      "n": "fearful face"
     },
     {
-      "e": "😰"
+      "e": "😰",
+      "n": "anxious face with sweat"
     },
     {
-      "e": "😥"
+      "e": "😥",
+      "n": "sad but relieved face"
     },
     {
-      "e": "😢"
+      "e": "😢",
+      "n": "crying face"
     },
     {
-      "e": "😭"
+      "e": "😭",
+      "n": "loudly crying face"
     },
     {
-      "e": "😱"
+      "e": "😱",
+      "n": "face screaming in fear"
     },
     {
-      "e": "😖"
+      "e": "😖",
+      "n": "confounded face"
     },
     {
-      "e": "😣"
+      "e": "😣",
+      "n": "persevering face"
     },
     {
-      "e": "😞"
+      "e": "😞",
+      "n": "disappointed face"
     },
     {
-      "e": "😓"
+      "e": "😓",
+      "n": "downcast face with sweat"
     },
     {
-      "e": "😩"
+      "e": "😩",
+      "n": "weary face"
     },
     {
-      "e": "😫"
+      "e": "😫",
+      "n": "tired face"
     },
     {
-      "e": "🥱"
+      "e": "🥱",
+      "n": "yawning face"
     },
     {
-      "e": "😤"
+      "e": "😤",
+      "n": "face with steam from nose"
     },
     {
-      "e": "😡"
+      "e": "😡",
+      "n": "enraged face"
     },
     {
-      "e": "😠"
+      "e": "😠",
+      "n": "angry face"
     },
     {
-      "e": "🤬"
+      "e": "🤬",
+      "n": "face with symbols on mouth"
     },
     {
-      "e": "😈"
+      "e": "😈",
+      "n": "smiling face with horns"
     },
     {
-      "e": "👿"
+      "e": "👿",
+      "n": "angry face with horns"
     },
     {
-      "e": "💀"
+      "e": "💀",
+      "n": "skull"
     },
     {
-      "e": "☠️"
+      "e": "☠️",
+      "n": "skull and crossbones"
     },
     {
-      "e": "💩"
+      "e": "💩",
+      "n": "pile of poo"
     },
     {
-      "e": "🤡"
+      "e": "🤡",
+      "n": "clown face"
     },
     {
-      "e": "👹"
+      "e": "👹",
+      "n": "ogre"
     },
     {
-      "e": "👺"
+      "e": "👺",
+      "n": "goblin"
     },
     {
-      "e": "👻"
+      "e": "👻",
+      "n": "ghost"
     },
     {
-      "e": "👽"
+      "e": "👽",
+      "n": "alien"
     },
     {
-      "e": "👾"
+      "e": "👾",
+      "n": "alien monster"
     },
     {
-      "e": "🤖"
+      "e": "🤖",
+      "n": "robot"
     },
     {
-      "e": "😺"
+      "e": "😺",
+      "n": "grinning cat"
     },
     {
-      "e": "😸"
+      "e": "😸",
+      "n": "grinning cat with smiling eyes"
     },
     {
-      "e": "😹"
+      "e": "😹",
+      "n": "cat with tears of joy"
     },
     {
-      "e": "😻"
+      "e": "😻",
+      "n": "smiling cat with heart-eyes"
     },
     {
-      "e": "😼"
+      "e": "😼",
+      "n": "cat with wry smile"
     },
     {
-      "e": "😽"
+      "e": "😽",
+      "n": "kissing cat"
     },
     {
-      "e": "🙀"
+      "e": "🙀",
+      "n": "weary cat"
     },
     {
-      "e": "😿"
+      "e": "😿",
+      "n": "crying cat"
     },
     {
-      "e": "😾"
+      "e": "😾",
+      "n": "pouting cat"
     },
     {
-      "e": "🙈"
+      "e": "🙈",
+      "n": "see-no-evil monkey"
     },
     {
-      "e": "🙉"
+      "e": "🙉",
+      "n": "hear-no-evil monkey"
     },
     {
-      "e": "🙊"
+      "e": "🙊",
+      "n": "speak-no-evil monkey"
     },
     {
-      "e": "💌"
+      "e": "💌",
+      "n": "love letter"
     },
     {
-      "e": "💘"
+      "e": "💘",
+      "n": "heart with arrow"
     },
     {
-      "e": "💝"
+      "e": "💝",
+      "n": "heart with ribbon"
     },
     {
-      "e": "💖"
+      "e": "💖",
+      "n": "sparkling heart"
     },
     {
-      "e": "💗"
+      "e": "💗",
+      "n": "growing heart"
     },
     {
-      "e": "💓"
+      "e": "💓",
+      "n": "beating heart"
     },
     {
-      "e": "💞"
+      "e": "💞",
+      "n": "revolving hearts"
     },
     {
-      "e": "💕"
+      "e": "💕",
+      "n": "two hearts"
     },
     {
-      "e": "💟"
+      "e": "💟",
+      "n": "heart decoration"
     },
     {
-      "e": "❣️"
+      "e": "❣️",
+      "n": "heart exclamation"
     },
     {
-      "e": "💔"
+      "e": "💔",
+      "n": "broken heart"
     },
     {
-      "e": "❤️‍🔥"
+      "e": "❤️‍🔥",
+      "n": "heart on fire"
     },
     {
-      "e": "❤️‍🩹"
+      "e": "❤️‍🩹",
+      "n": "mending heart"
     },
     {
-      "e": "❤️"
+      "e": "❤️",
+      "n": "red heart"
     },
     {
-      "e": "🩷"
+      "e": "🩷",
+      "n": "pink heart"
     },
     {
-      "e": "🧡"
+      "e": "🧡",
+      "n": "orange heart"
     },
     {
-      "e": "💛"
+      "e": "💛",
+      "n": "yellow heart"
     },
     {
-      "e": "💚"
+      "e": "💚",
+      "n": "green heart"
     },
     {
-      "e": "💙"
+      "e": "💙",
+      "n": "blue heart"
     },
     {
-      "e": "🩵"
+      "e": "🩵",
+      "n": "light blue heart"
     },
     {
-      "e": "💜"
+      "e": "💜",
+      "n": "purple heart"
     },
     {
-      "e": "🤎"
+      "e": "🤎",
+      "n": "brown heart"
     },
     {
-      "e": "🖤"
+      "e": "🖤",
+      "n": "black heart"
     },
     {
-      "e": "🩶"
+      "e": "🩶",
+      "n": "grey heart"
     },
     {
-      "e": "🤍"
+      "e": "🤍",
+      "n": "white heart"
     },
     {
-      "e": "💋"
+      "e": "💋",
+      "n": "kiss mark"
     },
     {
-      "e": "💯"
+      "e": "💯",
+      "n": "hundred points"
     },
     {
-      "e": "💢"
+      "e": "💢",
+      "n": "anger symbol"
     },
     {
-      "e": "💥"
+      "e": "💥",
+      "n": "collision"
     },
     {
-      "e": "💫"
+      "e": "💫",
+      "n": "dizzy"
     },
     {
-      "e": "💦"
+      "e": "💦",
+      "n": "sweat droplets"
     },
     {
-      "e": "💨"
+      "e": "💨",
+      "n": "dashing away"
     },
     {
-      "e": "🕳️"
+      "e": "🕳️",
+      "n": "hole"
     },
     {
-      "e": "💬"
+      "e": "💬",
+      "n": "speech balloon"
     },
     {
-      "e": "👁️‍🗨️"
+      "e": "👁️‍🗨️",
+      "n": "eye in speech bubble"
     },
     {
-      "e": "🗨️"
+      "e": "🗨️",
+      "n": "left speech bubble"
     },
     {
-      "e": "🗯️"
+      "e": "🗯️",
+      "n": "right anger bubble"
     },
     {
-      "e": "💭"
+      "e": "💭",
+      "n": "thought balloon"
     },
     {
-      "e": "💤"
+      "e": "💤",
+      "n": "ZZZ"
     }
   ]
 }

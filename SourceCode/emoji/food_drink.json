@@ -3,388 +3,516 @@
   "label_zh": "食物",
   "emojis": [
     {
-      "e": "🍇"
+      "e": "🍇",
+      "n": "grapes"
     },
     {
-      "e": "🍈"
+      "e": "🍈",
+      "n": "melon"
     },
     {
-      "e": "🍉"
+      "e": "🍉",
+      "n": "watermelon"
     },
     {
-      "e": "🍊"
+      "e": "🍊",
+      "n": "tangerine"
     },
     {
-      "e": "🍋"
+      "e": "🍋",
+      "n": "lemon"
     },
     {
-      "e": "🍌"
+      "e": "🍌",
+      "n": "banana"
     },
     {
-      "e": "🍍"
+      "e": "🍍",
+      "n": "pineapple"
     },
     {
-      "e": "🥭"
+      "e": "🥭",
+      "n": "mango"
     },
     {
-      "e": "🍎"
+      "e": "🍎",
+      "n": "red apple"
     },
     {
-      "e": "🍏"
+      "e": "🍏",
+      "n": "green apple"
     },
     {
-      "e": "🍐"
+      "e": "🍐",
+      "n": "pear"
     },
     {
-      "e": "🍑"
+      "e": "🍑",
+      "n": "peach"
     },
     {
-      "e": "🍒"
+      "e": "🍒",
+      "n": "cherries"
     },
     {
-      "e": "🍓"
+      "e": "🍓",
+      "n": "strawberry"
     },
     {
-      "e": "🫐"
+      "e": "🫐",
+      "n": "blueberries"
     },
     {
-      "e": "🥝"
+      "e": "🥝",
+      "n": "kiwi fruit"
     },
     {
-      "e": "🍅"
+      "e": "🍅",
+      "n": "tomato"
     },
     {
-      "e": "🫒"
+      "e": "🫒",
+      "n": "olive"
     },
     {
-      "e": "🥥"
+      "e": "🥥",
+      "n": "coconut"
     },
     {
-      "e": "🥑"
+      "e": "🥑",
+      "n": "avocado"
     },
     {
-      "e": "🍆"
+      "e": "🍆",
+      "n": "eggplant"
     },
     {
-      "e": "🥔"
+      "e": "🥔",
+      "n": "potato"
     },
     {
-      "e": "🥕"
+      "e": "🥕",
+      "n": "carrot"
     },
     {
-      "e": "🌽"
+      "e": "🌽",
+      "n": "ear of corn"
     },
     {
-      "e": "🌶️"
+      "e": "🌶️",
+      "n": "hot pepper"
     },
     {
-      "e": "🫑"
+      "e": "🫑",
+      "n": "bell pepper"
     },
     {
-      "e": "🥒"
+      "e": "🥒",
+      "n": "cucumber"
     },
     {
-      "e": "🥬"
+      "e": "🥬",
+      "n": "leafy green"
     },
     {
-      "e": "🥦"
+      "e": "🥦",
+      "n": "broccoli"
     },
     {
-      "e": "🧄"
+      "e": "🧄",
+      "n": "garlic"
     },
     {
-      "e": "🧅"
+      "e": "🧅",
+      "n": "onion"
     },
     {
-      "e": "🥜"
+      "e": "🥜",
+      "n": "peanuts"
     },
     {
-      "e": "🫘"
+      "e": "🫘",
+      "n": "beans"
     },
     {
-      "e": "🌰"
+      "e": "🌰",
+      "n": "chestnut"
     },
     {
-      "e": "🫚"
+      "e": "🫚",
+      "n": "ginger root"
     },
     {
-      "e": "🫛"
+      "e": "🫛",
+      "n": "pea pod"
     },
     {
-      "e": "🍞"
+      "e": "🍞",
+      "n": "bread"
     },
     {
-      "e": "🥐"
+      "e": "🥐",
+      "n": "croissant"
     },
     {
-      "e": "🥖"
+      "e": "🥖",
+      "n": "baguette bread"
     },
     {
-      "e": "🫓"
+      "e": "🫓",
+      "n": "flatbread"
     },
     {
-      "e": "🥨"
+      "e": "🥨",
+      "n": "pretzel"
     },
     {
-      "e": "🥯"
+      "e": "🥯",
+      "n": "bagel"
     },
     {
-      "e": "🥞"
+      "e": "🥞",
+      "n": "pancakes"
     },
     {
-      "e": "🧇"
+      "e": "🧇",
+      "n": "waffle"
     },
     {
-      "e": "🧀"
+      "e": "🧀",
+      "n": "cheese wedge"
     },
     {
-      "e": "🍖"
+      "e": "🍖",
+      "n": "meat on bone"
     },
     {
-      "e": "🍗"
+      "e": "🍗",
+      "n": "poultry leg"
     },
     {
-      "e": "🥩"
+      "e": "🥩",
+      "n": "cut of meat"
     },
     {
-      "e": "🥓"
+      "e": "🥓",
+      "n": "bacon"
     },
     {
-      "e": "🍔"
+      "e": "🍔",
+      "n": "hamburger"
     },
     {
-      "e": "🍟"
+      "e": "🍟",
+      "n": "french fries"
     },
     {
-      "e": "🍕"
+      "e": "🍕",
+      "n": "pizza"
     },
     {
-      "e": "🌭"
+      "e": "🌭",
+      "n": "hot dog"
     },
     {
-      "e": "🥪"
+      "e": "🥪",
+      "n": "sandwich"
     },
     {
-      "e": "🌮"
+      "e": "🌮",
+      "n": "taco"
     },
     {
-      "e": "🌯"
+      "e": "🌯",
+      "n": "burrito"
     },
     {
-      "e": "🫔"
+      "e": "🫔",
+      "n": "tamale"
     },
     {
-      "e": "🥙"
+      "e": "🥙",
+      "n": "stuffed flatbread"
     },
     {
-      "e": "🧆"
+      "e": "🧆",
+      "n": "falafel"
     },
     {
-      "e": "🥚"
+      "e": "🥚",
+      "n": "egg"
     },
     {
-      "e": "🍳"
+      "e": "🍳",
+      "n": "cooking"
     },
     {
-      "e": "🥘"
+      "e": "🥘",
+      "n": "shallow pan of food"
     },
     {
-      "e": "🍲"
+      "e": "🍲",
+      "n": "pot of food"
     },
     {
-      "e": "🫕"
+      "e": "🫕",
+      "n": "fondue"
     },
     {
-      "e": "🥣"
+      "e": "🥣",
+      "n": "bowl with spoon"
     },
     {
-      "e": "🥗"
+      "e": "🥗",
+      "n": "green salad"
     },
     {
-      "e": "🍿"
+      "e": "🍿",
+      "n": "popcorn"
     },
     {
-      "e": "🧈"
+      "e": "🧈",
+      "n": "butter"
     },
     {
-      "e": "🧂"
+      "e": "🧂",
+      "n": "salt"
     },
     {
-      "e": "🥫"
+      "e": "🥫",
+      "n": "canned food"
     },
     {
-      "e": "🍱"
+      "e": "🍱",
+      "n": "bento box"
     },
     {
-      "e": "🍘"
+      "e": "🍘",
+      "n": "rice cracker"
     },
     {
-      "e": "🍙"
+      "e": "🍙",
+      "n": "rice ball"
     },
     {
-      "e": "🍚"
+      "e": "🍚",
+      "n": "cooked rice"
     },
     {
-      "e": "🍛"
+      "e": "🍛",
+      "n": "curry rice"
     },
     {
-      "e": "🍜"
+      "e": "🍜",
+      "n": "steaming bowl"
     },
     {
-      "e": "🍝"
+      "e": "🍝",
+      "n": "spaghetti"
     },
     {
-      "e": "🍠"
+      "e": "🍠",
+      "n": "roasted sweet potato"
     },
     {
-      "e": "🍢"
+      "e": "🍢",
+      "n": "oden"
     },
     {
-      "e": "🍣"
+      "e": "🍣",
+      "n": "sushi"
     },
     {
-      "e": "🍤"
+      "e": "🍤",
+      "n": "fried shrimp"
     },
     {
-      "e": "🍥"
+      "e": "🍥",
+      "n": "fish cake with swirl"
     },
     {
-      "e": "🥮"
+      "e": "🥮",
+      "n": "moon cake"
     },
     {
-      "e": "🍡"
+      "e": "🍡",
+      "n": "dango"
     },
     {
-      "e": "🥟"
+      "e": "🥟",
+      "n": "dumpling"
     },
     {
-      "e": "🥠"
+      "e": "🥠",
+      "n": "fortune cookie"
     },
     {
-      "e": "🥡"
+      "e": "🥡",
+      "n": "takeout box"
     },
     {
-      "e": "🍦"
+      "e": "🍦",
+      "n": "soft ice cream"
     },
     {
-      "e": "🍧"
+      "e": "🍧",
+      "n": "shaved ice"
     },
     {
-      "e": "🍨"
+      "e": "🍨",
+      "n": "ice cream"
     },
     {
-      "e": "🍩"
+      "e": "🍩",
+      "n": "doughnut"
     },
     {
-      "e": "🍪"
+      "e": "🍪",
+      "n": "cookie"
     },
     {
-      "e": "🎂"
+      "e": "🎂",
+      "n": "birthday cake"
     },
     {
-      "e": "🍰"
+      "e": "🍰",
+      "n": "shortcake"
     },
     {
-      "e": "🧁"
+      "e": "🧁",
+      "n": "cupcake"
     },
     {
-      "e": "🥧"
+      "e": "🥧",
+      "n": "pie"
     },
     {
-      "e": "🍫"
+      "e": "🍫",
+      "n": "chocolate bar"
     },
     {
-      "e": "🍬"
+      "e": "🍬",
+      "n": "candy"
     },
     {
-      "e": "🍭"
+      "e": "🍭",
+      "n": "lollipop"
     },
     {
-      "e": "🍮"
+      "e": "🍮",
+      "n": "custard"
     },
     {
-      "e": "🍯"
+      "e": "🍯",
+      "n": "honey pot"
     },
     {
-      "e": "🍼"
+      "e": "🍼",
+      "n": "baby bottle"
     },
     {
-      "e": "🥛"
+      "e": "🥛",
+      "n": "glass of milk"
     },
     {
-      "e": "☕"
+      "e": "☕",
+      "n": "hot beverage"
     },
     {
-      "e": "🫖"
+      "e": "🫖",
+      "n": "teapot"
     },
     {
-      "e": "🍵"
+      "e": "🍵",
+      "n": "teacup without handle"
     },
     {
-      "e": "🍶"
+      "e": "🍶",
+      "n": "sake"
     },
     {
-      "e": "🍾"
+      "e": "🍾",
+      "n": "bottle with popping cork"
     },
     {
-      "e": "🍷"
+      "e": "🍷",
+      "n": "wine glass"
     },
     {
-      "e": "🍸"
+      "e": "🍸",
+      "n": "cocktail glass"
     },
     {
-      "e": "🍹"
+      "e": "🍹",
+      "n": "tropical drink"
     },
     {
-      "e": "🍺"
+      "e": "🍺",
+      "n": "beer mug"
     },
     {
-      "e": "🍻"
+      "e": "🍻",
+      "n": "clinking beer mugs"
     },
     {
-      "e": "🥂"
+      "e": "🥂",
+      "n": "clinking glasses"
     },
     {
-      "e": "🥃"
+      "e": "🥃",
+      "n": "tumbler glass"
     },
     {
-      "e": "🫗"
+      "e": "🫗",
+      "n": "pouring liquid"
     },
     {
-      "e": "🥤"
+      "e": "🥤",
+      "n": "cup with straw"
     },
     {
-      "e": "🧋"
+      "e": "🧋",
+      "n": "bubble tea"
     },
     {
-      "e": "🧃"
+      "e": "🧃",
+      "n": "beverage box"
     },
     {
-      "e": "🧉"
+      "e": "🧉",
+      "n": "mate"
     },
     {
-      "e": "🧊"
+      "e": "🧊",
+      "n": "ice"
     },
     {
-      "e": "🥢"
+      "e": "🥢",
+      "n": "chopsticks"
     },
     {
-      "e": "🍽️"
+      "e": "🍽️",
+      "n": "fork and knife with plate"
     },
     {
-      "e": "🍴"
+      "e": "🍴",
+      "n": "fork and knife"
     },
     {
-      "e": "🥄"
+      "e": "🥄",
+      "n": "spoon"
     },
     {
-      "e": "🔪"
+      "e": "🔪",
+      "n": "kitchen knife"
     },
     {
-      "e": "🫙"
+      "e": "🫙",
+      "n": "jar"
     },
     {
-      "e": "🏺"
+      "e": "🏺",
+      "n": "amphora"
     }
   ]
 }

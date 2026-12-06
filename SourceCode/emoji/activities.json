@@ -3,259 +3,344 @@
   "label_zh": "活動",
   "emojis": [
     {
-      "e": "🎃"
+      "e": "🎃",
+      "n": "jack-o-lantern"
     },
     {
-      "e": "🎄"
+      "e": "🎄",
+      "n": "Christmas tree"
     },
     {
-      "e": "🎆"
+      "e": "🎆",
+      "n": "fireworks"
     },
     {
-      "e": "🎇"
+      "e": "🎇",
+      "n": "sparkler"
     },
     {
-      "e": "🧨"
+      "e": "🧨",
+      "n": "firecracker"
     },
     {
-      "e": "✨"
+      "e": "✨",
+      "n": "sparkles"
     },
     {
-      "e": "🎈"
+      "e": "🎈",
+      "n": "balloon"
     },
     {
-      "e": "🎉"
+      "e": "🎉",
+      "n": "party popper"
     },
     {
-      "e": "🎊"
+      "e": "🎊",
+      "n": "confetti ball"
     },
     {
-      "e": "🎋"
+      "e": "🎋",
+      "n": "tanabata tree"
     },
     {
-      "e": "🎍"
+      "e": "🎍",
+      "n": "pine decoration"
     },
     {
-      "e": "🎎"
+      "e": "🎎",
+      "n": "Japanese dolls"
     },
     {
-      "e": "🎏"
+      "e": "🎏",
+      "n": "carp streamer"
     },
     {
-      "e": "🎐"
+      "e": "🎐",
+      "n": "wind chime"
     },
     {
-      "e": "🎑"
+      "e": "🎑",
+      "n": "moon viewing ceremony"
     },
     {
-      "e": "🧧"
+      "e": "🧧",
+      "n": "red envelope"
     },
     {
-      "e": "🎀"
+      "e": "🎀",
+      "n": "ribbon"
     },
     {
-      "e": "🎁"
+      "e": "🎁",
+      "n": "wrapped gift"
     },
     {
-      "e": "🎗️"
+      "e": "🎗️",
+      "n": "reminder ribbon"
     },
     {
-      "e": "🎟️"
+      "e": "🎟️",
+      "n": "admission tickets"
     },
     {
-      "e": "🎫"
+      "e": "🎫",
+      "n": "ticket"
     },
     {
-      "e": "🎖️"
+      "e": "🎖️",
+      "n": "military medal"
     },
     {
-      "e": "🏆"
+      "e": "🏆",
+      "n": "trophy"
     },
     {
-      "e": "🏅"
+      "e": "🏅",
+      "n": "sports medal"
     },
     {
-      "e": "🥇"
+      "e": "🥇",
+      "n": "1st place medal"
     },
     {
-      "e": "🥈"
+      "e": "🥈",
+      "n": "2nd place medal"
     },
     {
-      "e": "🥉"
+      "e": "🥉",
+      "n": "3rd place medal"
     },
     {
-      "e": "⚽"
+      "e": "⚽",
+      "n": "soccer ball"
     },
     {
-      "e": "⚾"
+      "e": "⚾",
+      "n": "baseball"
     },
     {
-      "e": "🥎"
+      "e": "🥎",
+      "n": "softball"
     },
     {
-      "e": "🏀"
+      "e": "🏀",
+      "n": "basketball"
     },
     {
-      "e": "🏐"
+      "e": "🏐",
+      "n": "volleyball"
     },
     {
-      "e": "🏈"
+      "e": "🏈",
+      "n": "american football"
     },
     {
-      "e": "🏉"
+      "e": "🏉",
+      "n": "rugby football"
     },
     {
-      "e": "🎾"
+      "e": "🎾",
+      "n": "tennis"
     },
     {
-      "e": "🥏"
+      "e": "🥏",
+      "n": "flying disc"
     },
     {
-      "e": "🎳"
+      "e": "🎳",
+      "n": "bowling"
     },
     {
-      "e": "🏏"
+      "e": "🏏",
+      "n": "cricket game"
     },
     {
-      "e": "🏑"
+      "e": "🏑",
+      "n": "field hockey"
     },
     {
-      "e": "🏒"
+      "e": "🏒",
+      "n": "ice hockey"
     },
     {
-      "e": "🥍"
+      "e": "🥍",
+      "n": "lacrosse"
     },
     {
-      "e": "🏓"
+      "e": "🏓",
+      "n": "ping pong"
     },
     {
-      "e": "🏸"
+      "e": "🏸",
+      "n": "badminton"
     },
     {
-      "e": "🥊"
+      "e": "🥊",
+      "n": "boxing glove"
     },
     {
-      "e": "🥋"
+      "e": "🥋",
+      "n": "martial arts uniform"
     },
     {
-      "e": "🥅"
+      "e": "🥅",
+      "n": "goal net"
     },
     {
-      "e": "⛳"
+      "e": "⛳",
+      "n": "flag in hole"
     },
     {
-      "e": "⛸️"
+      "e": "⛸️",
+      "n": "ice skate"
     },
     {
-      "e": "🎣"
+      "e": "🎣",
+      "n": "fishing pole"
     },
     {
-      "e": "🤿"
+      "e": "🤿",
+      "n": "diving mask"
     },
     {
-      "e": "🎽"
+      "e": "🎽",
+      "n": "running shirt"
     },
     {
-      "e": "🎿"
+      "e": "🎿",
+      "n": "skis"
     },
     {
-      "e": "🛷"
+      "e": "🛷",
+      "n": "sled"
     },
     {
-      "e": "🥌"
+      "e": "🥌",
+      "n": "curling stone"
     },
     {
-      "e": "🎯"
+      "e": "🎯",
+      "n": "bullseye"
     },
     {
-      "e": "🪀"
+      "e": "🪀",
+      "n": "yo-yo"
     },
     {
-      "e": "🪁"
+      "e": "🪁",
+      "n": "kite"
     },
     {
-      "e": "🔫"
+      "e": "🔫",
+      "n": "water pistol"
     },
     {
-      "e": "🎱"
+      "e": "🎱",
+      "n": "pool 8 ball"
     },
     {
-      "e": "🔮"
+      "e": "🔮",
+      "n": "crystal ball"
     },
     {
-      "e": "🪄"
+      "e": "🪄",
+      "n": "magic wand"
     },
     {
-      "e": "🎮"
+      "e": "🎮",
+      "n": "video game"
     },
     {
-      "e": "🕹️"
+      "e": "🕹️",
+      "n": "joystick"
     },
     {
-      "e": "🎰"
+      "e": "🎰",
+      "n": "slot machine"
     },
     {
-      "e": "🎲"
+      "e": "🎲",
+      "n": "game die"
     },
     {
-      "e": "🧩"
+      "e": "🧩",
+      "n": "puzzle piece"
     },
     {
-      "e": "🧸"
+      "e": "🧸",
+      "n": "teddy bear"
     },
     {
-      "e": "🪅"
+      "e": "🪅",
+      "n": "piñata"
     },
     {
-      "e": "🪩"
+      "e": "🪩",
+      "n": "mirror ball"
     },
     {
-      "e": "🪆"
+      "e": "🪆",
+      "n": "nesting dolls"
     },
     {
-      "e": "♠️"
+      "e": "♠️",
+      "n": "spade suit"
     },
     {
-      "e": "♥️"
+      "e": "♥️",
+      "n": "heart suit"
     },
     {
-      "e": "♦️"
+      "e": "♦️",
+      "n": "diamond suit"
     },
     {
-      "e": "♣️"
+      "e": "♣️",
+      "n": "club suit"
     },
     {
-      "e": "♟️"
+      "e": "♟️",
+      "n": "chess pawn"
     },
     {
-      "e": "🃏"
+      "e": "🃏",
+      "n": "joker"
     },
     {
-      "e": "🀄"
+      "e": "🀄",
+      "n": "mahjong red dragon"
     },
     {
-      "e": "🎴"
+      "e": "🎴",
+      "n": "flower playing cards"
     },
     {
-      "e": "🎭"
+      "e": "🎭",
+      "n": "performing arts"
     },
     {
-      "e": "🖼️"
+      "e": "🖼️",
+      "n": "framed picture"
     },
     {
-      "e": "🎨"
+      "e": "🎨",
+      "n": "artist palette"
     },
     {
-      "e": "🧵"
+      "e": "🧵",
+      "n": "thread"
     },
     {
-      "e": "🪡"
+      "e": "🪡",
+      "n": "sewing needle"
     },
     {
-      "e": "🧶"
+      "e": "🧶",
+      "n": "yarn"
     },
     {
-      "e": "🪢"
+      "e": "🪢",
+      "n": "knot"
     }
   ]
 }
